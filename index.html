@@ -4529,9 +4529,6 @@
     .portal-primary-links { display: flex; align-items: stretch; }
     .portal-primary-links > a { display: flex; align-items: center; padding: 0 16px; font-size: 16px; }
     .portal-primary-links > a:hover, .portal-primary-links > a:focus-visible { background: #292929; }
-    .portal-primary-links > a[aria-current="page"] { position: relative; color: #151515; background: #fff; }
-    .portal-primary-links > a[aria-current="page"]::before { content: ""; position: absolute; inset: 0 0 auto; height: 4px; background: #e00; }
-    .portal-primary-links .portal-caret { margin: 7px 0 0 8px; color: #6a6e73; font-size: 10px; }
     .portal-actions { display: flex; margin-left: auto; align-items: stretch; }
     .portal-action { display: grid; min-width: 64px; place-content: center; justify-items: center; gap: 5px; padding: 8px 8px; font-size: 12px; text-align: center; }
     .portal-action:hover, .portal-action:focus-visible { background: #292929; }
@@ -4628,7 +4625,7 @@
           <svg class="portal-hat" viewBox="0 0 96 64" aria-hidden="true"><path fill="#e00" d="M27 15c7-3 12-3 18-2l17 5 6 20c-12 8-36 9-52-1l8-11z"/><path fill="#e00" d="M9 34c9 9 25 14 42 12 15-2 25-8 33-15 3 7-1 14-10 20-13 9-34 13-52 6C10 53 2 46 3 40c0-3 2-5 6-6z"/><path fill="#151515" d="M20 32c13 8 35 10 49 2l2 6c-15 10-41 9-55-2z"/></svg>
           <span class="portal-brand-copy">Red Hat<strong>Customer Portal</strong></span>
         </a>
-        <nav class="portal-primary-links" aria-label="Primary navigation"><a href="#">Products</a><a href="#">Knowledge</a><a href="#">Security</a><a href="#" aria-current="page">Support <span class="portal-caret" aria-hidden="true">▼</span></a></nav>
+        <nav class="portal-primary-links" aria-label="Primary navigation"><a href="#">Products</a><a href="#">Knowledge</a><a href="#">Security</a><a href="#">Support</a></nav>
         <nav class="portal-actions" aria-label="Site tools">
           <a class="portal-action" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><span>Search</span></a>
           <a class="portal-action" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 4 6 4 9s-1 6-4 9M12 3c-3 3-4 6-4 9s1 6 4 9"/></svg><span>English</span></a>
