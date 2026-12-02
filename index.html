@@ -4023,10 +4023,30 @@
     .lightspeed-inline-callout h6 { margin: 0 0 3px; color: inherit; font-size: 16px; }
     .lightspeed-inline-callout p { margin: 0; color: var(--rh-color-text-secondary-on-light, #4d4d4d); font-size: 14px; line-height: 1.4; }
     .lightspeed-inline-callout small { display: block; margin-top: 4px; color: var(--rh-color-text-secondary-on-light, #4d4d4d); }
-    rh-alert.lightspeed-auth-alert { display: block; }
-    rh-alert.lightspeed-auth-alert h5 { margin: 0; font-size: 18px; }
-    rh-alert.lightspeed-auth-alert p { max-width: 840px; margin: 0; line-height: 1.5; }
     .lightspeed-follow-on { margin: 20px 0 24px; }
+    .lightspeed-result-banner {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 22px;
+      padding: 24px 28px;
+      border: 1px solid #6a6e73;
+      background: linear-gradient(105deg, #10051f 0%, #321b4c 100%);
+      color: #fff;
+    }
+    .lightspeed-result-icon { display: grid; width: 48px; height: 48px; place-items: center; border: 2px solid #d2d2d2; border-radius: 12px; }
+    .lightspeed-result-icon svg { width: 27px; height: 27px; }
+    .lightspeed-result-content h5 { margin: 0 0 8px; color: #fff; font-size: 20px; line-height: 1.25; }
+    .lightspeed-result-content p { margin: 0; color: #fff; line-height: 1.45; }
+    .lightspeed-result-content small { display: block; margin-top: 5px; color: #d2d2d2; font-size: 14px; }
+    .lightspeed-result-banner rh-button { white-space: nowrap; }
+    .lightspeed-result-banner rh-button::part(button) { border-color: #ee0000; background: #ee0000; color: #fff; }
+    .lightspeed-result-banner rh-button:hover::part(button) { border-color: #a60000; background: #a60000; }
+
+    @media (max-width: 760px) {
+      .lightspeed-result-banner { grid-template-columns: auto minmax(0, 1fr); padding: 22px; }
+      .lightspeed-result-banner rh-button { grid-column: 1 / -1; justify-self: start; white-space: normal; }
+    }
     .update-selection-panel { padding: 24px; border-left: 4px solid var(--rh-color-brand-red-on-light, #ee0000); background: var(--rhds-surface-subtle); }
     .update-selection-banner { color: var(--rh-color-text-primary-on-light, #151515); }
     .journey-content-section.update-selection-panel .update-selection-banner h5 {
@@ -4701,11 +4721,15 @@
                   <p>Your search found the public CVE assessment and two Red Hat Security Advisories that provide updates for different supported RHEL 10 release streams and architectures.</p>
                 </div>
                 <section class="lightspeed-follow-on" aria-labelledby="lightspeed-inline-title">
-                  <rh-alert class="lightspeed-auth-alert" state="info" variant="alternate">
-                    <h5 slot="header" id="lightspeed-inline-title">Check whether your systems are affected with Red Hat Lightspeed</h5>
-                    <p>Sign in to the Hybrid Cloud Console and use Red Hat Lightspeed to compare CVE-2026-97631 with systems registered to your organization and view available remediation guidance.</p>
-                    <rh-button slot="actions" data-action="sign-in" variant="secondary" type="button" data-external-href="https://console.redhat.com/insights/vulnerability/cves/CVE-2026-97631">Sign in to check systems</rh-button>
-                  </rh-alert>
+                  <aside class="lightspeed-result-banner">
+                    <span class="lightspeed-result-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M5 16h17M17 10l6 6-6 6M9 7l2 4M5 10l4 2M9 25l2-4M5 22l4-2" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    <div class="lightspeed-result-content">
+                      <h5 id="lightspeed-inline-title">Check whether your systems are affected</h5>
+                      <p>Continue to Red Hat Lightspeed to compare this CVE with systems registered to your organization.</p>
+                      <small>Sign-in is required.</small>
+                    </div>
+                    <rh-button data-action="sign-in" type="button" data-external-href="https://console.redhat.com/insights/vulnerability/cves/CVE-2026-97631">Check systems in Lightspeed</rh-button>
+                  </aside>
                 </section>
                 <rh-card class="connected-result-panel">
                   <div class="connected-cve-summary">
@@ -5039,11 +5063,15 @@
                   <p>Critical edk2 security update for Red Hat Enterprise Linux 10, including the related CVEs addressed by this advisory.</p>
                 </div>
                 <section class="lightspeed-follow-on" aria-labelledby="updates-lightspeed-inline-title">
-                  <rh-alert class="lightspeed-auth-alert" state="info" variant="alternate">
-                    <h5 slot="header" id="updates-lightspeed-inline-title">Check whether your systems are affected with Red Hat Lightspeed</h5>
-                    <p>Sign in to the Hybrid Cloud Console and use Red Hat Lightspeed to compare RHSA-2026:96240 with systems registered to your organization and view available remediation guidance.</p>
-                    <rh-button slot="actions" data-action="sign-in" variant="secondary" type="button" data-external-href="https://console.redhat.com/insights/vulnerability">Sign in to check systems</rh-button>
-                  </rh-alert>
+                  <aside class="lightspeed-result-banner">
+                    <span class="lightspeed-result-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M5 16h17M17 10l6 6-6 6M9 7l2 4M5 10l4 2M9 25l2-4M5 22l4-2" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    <div class="lightspeed-result-content">
+                      <h5 id="updates-lightspeed-inline-title">Check whether your systems are affected</h5>
+                      <p>Continue to Red Hat Lightspeed to compare this advisory with systems registered to your organization.</p>
+                      <small>Sign-in is required.</small>
+                    </div>
+                    <rh-button data-action="sign-in" type="button" data-external-href="https://console.redhat.com/insights/vulnerability">Check systems in Lightspeed</rh-button>
+                  </aside>
                 </section>
                 <rh-card class="journey-result-card advisory-result">
                   <div>
