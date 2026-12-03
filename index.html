@@ -1457,8 +1457,9 @@
 
     .latest-cve-header {
       display: grid;
-      grid-template-columns: minmax(0, 1fr);
+      grid-template-columns: minmax(0, 1fr) auto;
       gap: 32px;
+      align-items: start;
       margin-bottom: 32px;
     }
 
@@ -1484,11 +1485,47 @@
       white-space: nowrap;
     }
 
+    @media (max-width: 760px) {
+      .latest-cve-header { grid-template-columns: 1fr; }
+      .latest-cve-actions { grid-row: 2; }
+      .latest-cve-controls { grid-row: 3; }
+    }
+
     .latest-cve-controls {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 24px;
+      gap: 16px;
+      align-items: end;
+      grid-column: 1 / -1;
+      margin-top: 0;
+    }
+
+    .latest-cve-header .latest-cve-filter-label {
+      flex: 0 0 100%;
+      width: 100%;
+      max-width: none;
+      margin: 0 0 -4px;
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    .latest-cve-filter {
+      display: grid;
+      gap: 6px;
+      min-width: 210px;
+      color: var(--rh-color-text-primary-on-light, var(--ink));
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .latest-cve-filter select {
+      min-height: 44px;
+      padding: 0 42px 0 12px;
+      border: 1px solid var(--rh-color-border-subtle-on-light, var(--gray-50));
+      border-radius: 0;
+      background: var(--rh-color-surface-lightest, var(--white));
+      color: var(--rh-color-text-primary-on-light, var(--ink));
+      font: inherit;
     }
 
     .latest-cve-controls button {
@@ -4789,6 +4826,114 @@ rh-card.offering::part(container){height:100%}
 .cve-focused-content > *:not(.search-workspace):not(.latest-cve-section){display:none!important}
 .cve-focused-content .latest-cve-section{background:#fff;border-top:1px solid var(--rh-color-border-subtle-on-light,#d2d2d2);border-bottom:0;padding:64px 32px 72px}
 @media(max-width:620px){.cve-focused-content .latest-cve-section{padding:48px 16px 56px}}
+/* RHDS-aligned CVE listing hierarchy, matched to the approved desktop reference. */
+.cve-focused-content .latest-cve-header{
+  display:block;
+  margin-bottom:48px;
+}
+.cve-focused-content .latest-cve-header h4{
+  font-size:32px;
+  line-height:1.2;
+  letter-spacing:-.01em;
+  font-weight:500;
+}
+.cve-focused-content .latest-cve-header p{
+  max-width:840px;
+  margin-top:22px;
+  font-size:16px;
+  line-height:1.5;
+}
+.cve-focused-content .latest-cve-controls{
+  display:flex;
+  align-items:center;
+  gap:16px;
+  margin-top:28px;
+}
+.cve-focused-content .latest-cve-filter{
+  display:block;
+  min-width:180px;
+  font-size:16px;
+  font-weight:400;
+}
+.cve-focused-content .latest-cve-filter select{
+  width:100%;
+  min-height:44px;
+  padding-inline:12px 40px;
+  border-color:var(--rh-color-border-subtle-on-light,#707070);
+  appearance:none;
+  background-color:var(--rh-color-surface-lightest,#fff);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23151515' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-position:right 14px center;
+  background-repeat:no-repeat;
+  font-size:16px;
+  font-weight:400;
+}
+.cve-focused-content .latest-clear-link{
+  align-self:center;
+  min-height:44px;
+  padding:0;
+  border:0;
+  background:transparent;
+  color:var(--rh-color-interactive-blue-darker,#0066cc);
+  font:inherit;
+  font-size:15px;
+  text-decoration:none;
+  cursor:pointer;
+}
+.cve-focused-content .latest-clear-link:hover{
+  color:var(--rh-color-interactive-blue-darkest,#004080);
+  text-decoration:underline;
+  text-underline-offset:.18em;
+}
+.cve-focused-content .latest-clear-link:focus-visible{
+  outline:2px solid var(--rh-color-interactive-blue-darker,#0066cc);
+  outline-offset:3px;
+}
+.cve-focused-content .latest-cve-actions{
+  display:flex;
+  align-items:center;
+  gap:28px;
+  margin-top:20px;
+  font-size:15px;
+}
+.cve-focused-content .latest-cve-actions a{
+  text-decoration:none;
+}
+.cve-focused-content rh-table.latest-cve-table{
+  border:0;
+  border-radius:0;
+  background:transparent;
+}
+.cve-focused-content rh-table.latest-cve-table thead th{
+  background:transparent;
+  color:var(--rh-color-text-primary-on-light,#151515);
+  font-size:14px;
+}
+.cve-focused-content rh-table.latest-cve-table th,
+.cve-focused-content rh-table.latest-cve-table td{
+  padding:18px 16px;
+}
+.cve-focused-content rh-table.latest-cve-table th:first-child,
+.cve-focused-content rh-table.latest-cve-table td:first-child{
+  padding-left:16px;
+}
+.cve-focused-content .latest-cve-title strong{
+  margin-bottom:2px;
+  color:var(--rh-color-interactive-blue-darker,#0066cc);
+  font-size:16px;
+}
+.cve-focused-content .latest-cve-title a{
+  text-decoration:none;
+  font-size:16px;
+  line-height:1.45;
+}
+@media(max-width:620px){
+  .cve-focused-content .latest-cve-header h4{font-size:28px}
+  .cve-focused-content .latest-cve-controls{align-items:stretch;flex-direction:column}
+  .cve-focused-content .latest-cve-filter{width:100%}
+  .cve-focused-content .latest-clear-link{align-self:flex-start}
+  .cve-focused-content .latest-cve-actions{gap:18px}
+}
 @media(max-width:900px){.approach-page .wide{width:calc(100% - 48px)}.approach-hero-grid{grid-template-columns:1fr}.what-grid,.video-panel{grid-template-columns:1fr}.principles,.steps,.offerings{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.approach-page .wide{width:calc(100% - 32px)}.approach-hero{padding:48px 0}.approach-hero h2{font-size:32px}.approach-section{padding:42px 0}.principles,.steps,.offerings{grid-template-columns:1fr}.approach-cta{align-items:flex-start;flex-direction:column}.approach-cta h2{font-size:28px}}
 </style>
@@ -5038,17 +5183,19 @@ rh-card.offering::part(container){height:100%}
                   <div>
                     <h4>Latest CVE Listings</h4>
                     <p>Review recent vulnerabilities by severity, affected product, status, and update timing before moving into remediation or deeper analysis.</p>
-                    <div class="latest-cve-controls" aria-label="Filter latest CVE listings">
-                      <button type="button" aria-pressed="true">All</button>
-                      <button type="button" aria-pressed="false">Critical</button>
-                      <button type="button" aria-pressed="false">Important</button>
-                      <button type="button" aria-pressed="false">RHEL</button>
-                      <button type="button" aria-pressed="false">OpenShift</button>
-                    </div>
+                  </div>
+                  <div class="latest-cve-controls" aria-label="Filter latest CVE listings">
+                    <label class="latest-cve-filter"><span class="sr-only">Severity</span>
+                      <select data-cve-filter="severity"><option value="all">Severities</option><option value="critical">Critical</option><option value="important">Important</option></select>
+                    </label>
+                    <label class="latest-cve-filter"><span class="sr-only">Product</span>
+                      <select data-cve-filter="product"><option value="all">Product</option><option value="rhel">RHEL</option><option value="openshift">OpenShift</option></select>
+                    </label>
+                    <button class="latest-clear-link" type="button" data-clear-cve-filters>Clear all</button>
                   </div>
                   <div class="latest-cve-actions">
-                    <a href="#">View all CVEs →</a>
-                    <a href="#">Export data →</a>
+                    <a href="#">View all CVEs</a>
+                    <a href="#">Export data</a>
                   </div>
                 </div>
                 <rh-table class="latest-cve-table">
@@ -5491,14 +5638,21 @@ rh-card.offering::part(container){height:100%}
       document.querySelectorAll('.latest-cve-controls').forEach((controls) => {
         const table = controls.closest('.latest-cve-section')?.querySelector('.latest-cve-table');
         const rows = Array.from(table?.querySelectorAll('.latest-cve-row:not(.latest-cve-head)') || []);
-        controls.querySelectorAll('button').forEach((button) => {
-          button.addEventListener('click', () => {
-            controls.querySelectorAll('button').forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
-            const filter = button.textContent.trim().toLowerCase();
-            rows.forEach((row) => {
-              row.hidden = filter !== 'all' && !row.textContent.toLowerCase().includes(filter);
-            });
-          });
+        const severity = controls.querySelector('[data-cve-filter="severity"]');
+        const product = controls.querySelector('[data-cve-filter="product"]');
+        const clear = controls.querySelector('[data-clear-cve-filters]');
+        const applyFilters = () => rows.forEach((row) => {
+          const text = row.textContent.toLowerCase();
+          const severityMatch = severity.value === 'all' || text.includes(severity.value);
+          const productMatch = product.value === 'all' || text.includes(product.value);
+          row.hidden = !(severityMatch && productMatch);
+        });
+        severity?.addEventListener('change', applyFilters);
+        product?.addEventListener('change', applyFilters);
+        clear?.addEventListener('click', () => {
+          severity.value = 'all';
+          product.value = 'all';
+          applyFilters();
         });
       });
 
