@@ -4758,7 +4758,7 @@ rh-card.compliance-result-card p{font-size:14px;line-height:1.45;margin-top:6px}
 .approach-page .section-title{font-size:28px;line-height:1.25;font-weight:500;margin:0 0 12px}
 .approach-page .section-lead{font-size:16px;line-height:1.5}
 .principles{gap:28px 28px}
-.principle{padding:16px 0 22px;border-top:3px solid #ee0000;border-bottom:1px solid #d2d2d2}
+.principle{box-sizing:border-box;min-height:176px;padding:24px;background:#fff;border:1px solid #d2d2d2;border-top:4px solid #ee0000}
 .principle h3{font-size:20px;line-height:1.3;font-weight:500;margin:0 0 8px}
 .principle p{font-size:15px;line-height:1.5;margin:0;color:#4d4d4d}
 .what-grid{gap:72px}
@@ -4785,6 +4785,8 @@ rh-card.offering::part(container){height:100%}
 .approach-cta{min-height:150px;padding:34px 40px;gap:32px}
 .approach-cta h2{max-width:900px;font-size:32px;line-height:1.2;font-weight:500;margin:0}
 .approach-cta-link{min-width:168px;padding:12px 18px;text-align:center}
+/* Keep archived CVE material in source while presenting the focused first-tab experience. */
+.cve-focused-content > *:not(.search-workspace):not(.latest-cve-section){display:none!important}
 @media(max-width:900px){.approach-page .wide{width:calc(100% - 48px)}.approach-hero-grid{grid-template-columns:1fr}.what-grid,.video-panel{grid-template-columns:1fr}.principles,.steps,.offerings{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.approach-page .wide{width:calc(100% - 32px)}.approach-hero{padding:48px 0}.approach-hero h2{font-size:32px}.approach-section{padding:42px 0}.principles,.steps,.offerings{grid-template-columns:1fr}.approach-cta{align-items:flex-start;flex-direction:column}.approach-cta h2{font-size:28px}}
 </style>
@@ -4833,13 +4835,13 @@ rh-card.offering::part(container){height:100%}
           <button type="button" role="tab" aria-selected="true" aria-label="CVE" data-tab-index="0">CVE</button>
           <button type="button" role="tab" aria-selected="false" aria-label="Advisory" data-tab-index="1">Advisory</button>
           <button type="button" role="tab" aria-selected="false" aria-label="Compliance, Governance, and Privacy" data-tab-index="2">Compliance</button>
-          <button type="button" role="tab" aria-selected="false" aria-label="Security Research, Knowledge, and Documentation" data-tab-index="3">Knowledge</button>
-          <button type="button" role="tab" aria-selected="false" aria-label="Products and Solutions" data-tab-index="4">Products &amp; Solutions</button>
+          <button type="button" role="tab" aria-selected="false" aria-label="Products and Solutions" data-tab-index="3">Products &amp; Solutions</button>
+          <button type="button" role="tab" aria-selected="false" aria-label="Security Research, Knowledge, and Documentation" data-tab-index="4">Knowledge</button>
         </div>
         <div class="security-category-tabs">
           <button type="button" class="internal-tab" hidden active>Vulnerabilities &amp; Incident Management</button>
-          <section class="security-tab-panel">
-            <div class="hub-panel">
+          <section class="security-tab-panel cve-focused-panel">
+            <div class="hub-panel cve-focused-content">
               <div class="hub-panel-header">
                 <h3>Vulnerabilities &amp; Incident Management</h3>
                 <p>Each section below maps directly to one vulnerability and incident management content group.</p>
@@ -5360,6 +5362,16 @@ rh-card.offering::part(container){height:100%}
     window.addEventListener('DOMContentLoaded', () => {
       const fallbackTabs = document.querySelector('.security-category-tabs');
       const fallbackTabStrip = document.querySelector('.security-tab-strip');
+      if (fallbackTabs) {
+        const internalTabs = Array.from(fallbackTabs.querySelectorAll(':scope > .internal-tab'));
+        const knowledgeTab = internalTabs.find((tab) => tab.textContent.includes('Security Research'));
+        const productsTab = internalTabs.find((tab) => tab.textContent.includes('Products & Solutions'));
+        if (knowledgeTab && productsTab) {
+          const productsPanel = productsTab.nextElementSibling;
+          fallbackTabs.insertBefore(productsTab, knowledgeTab);
+          fallbackTabs.insertBefore(productsPanel, knowledgeTab);
+        }
+      }
       if (fallbackTabs && fallbackTabStrip && window.customElements?.get('rh-tabs')) {
         const labels = Array.from(fallbackTabStrip.querySelectorAll('[data-tab-index]')).map((item) => item.textContent.trim());
         const panels = Array.from(fallbackTabs.querySelectorAll(':scope > .security-tab-panel'));
