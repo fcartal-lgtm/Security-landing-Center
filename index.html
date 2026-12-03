@@ -2752,76 +2752,94 @@
       color: #d2d2d2;
     }
 
-    .compliance-section {
-      background: var(--rh-color-surface-lighter, var(--gray-20));
+    .compliance-page { background: #fff; }
+    .compliance-hero {
+      min-height: 284px;
+      padding: 48px 0 52px;
+      background: #e7f1f5 url("https://access.redhat.com/compliance/bg.svg") center / cover no-repeat;
     }
-
-    .compliance-cards {
+    .compliance-hero-copy { max-width: 690px; }
+    .compliance-hero h1 { margin: 0 0 16px; font-size: 40px; font-weight: 500; line-height: 1.2; }
+    .compliance-hero p { margin: 0; font-size: 16px; line-height: 1.5; }
+    .compliance-browser {
       display: grid;
-      gap: 0;
-      border-top: 1px solid var(--rh-color-border-subtle-on-light, var(--gray-30));
+      grid-template-columns: 324px minmax(0, 1fr);
+      gap: 32px;
+      width: min(calc(100vw - 64px), 1392px);
+      margin: 80px auto 64px;
     }
-
-    .compliance-card,
-    .compliance-resource-card {
-      border: 0;
-      background: transparent;
+    .compliance-filters {
+      align-self: start;
+      padding: 16px;
+      border: 1px solid #d2d2d2;
     }
-
-    .compliance-card {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) auto;
-      gap: var(--rh-space-xl, 24px);
-      align-items: center;
-      min-height: 0;
-      padding: 24px 0;
-      border-bottom: 1px solid var(--rh-color-border-subtle-on-light, var(--gray-30));
+    .compliance-filter-title { margin: 0 0 8px; padding: 0 0 16px; font-size: 24px; font-weight: 500; }
+    .compliance-filter-count {
+      display: inline-grid; place-items: center; min-width: 24px; height: 24px; margin-left: 6px;
+      border-radius: 999px; background: #0066cc; color: #fff; font-size: 13px; font-weight: 700; vertical-align: 2px;
     }
-
-    .compliance-card h3,
-    .compliance-resource-card h3 {
-      margin: 0;
-      font-size: var(--rh-font-size-heading-sm, 22px);
-      line-height: var(--rh-line-height-heading, 1.22);
+    .compliance-filter-group { border-top: 1px solid #d2d2d2; }
+    .compliance-filter-toggle {
+      display: flex; width: 100%; align-items: center; justify-content: space-between;
+      min-height: 62px; padding: 16px 6px; border: 1px solid transparent; background: transparent; color: #151515;
+      font: 500 18px/1.25 "Red Hat Display", "Red Hat Text", Arial, sans-serif; text-align: left; cursor: pointer;
     }
-
-    .compliance-card-copy {
-      display: grid;
-      gap: 8px;
-      max-width: 760px;
+    .compliance-filter-toggle::after { content: "⌃"; font-size: 20px; line-height: 1; transform: translateY(3px); }
+    .compliance-filter-toggle[aria-expanded="false"]::after { content: "⌄"; transform: translateY(-3px); }
+    .compliance-filter-panel { padding: 0 6px 16px; }
+    .compliance-filter-search, .compliance-keyword {
+      width: 100%; min-height: 40px; border: 1px solid #d1d1d1; background: #fff;
+      padding: 7px 12px; color: #151515; font: inherit;
     }
-
-    .compliance-card p,
-    .compliance-resource-card p {
-      margin: 0;
-      color: var(--rh-color-text-secondary-on-light, var(--gray-70));
+    .compliance-filter-search { margin-bottom: 12px; }
+    .compliance-check-list { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+    .compliance-check-list label { display: grid; grid-template-columns: 18px minmax(0,1fr) auto; gap: 9px; align-items: start; min-height: 28px; cursor: pointer; }
+    .compliance-check-list input { width: 18px; height: 18px; min-height: 18px; margin: 2px 0 0; padding: 0; accent-color: #0066cc; }
+    .compliance-check-list .count { color: #4f5255; font-size: 14px; }
+    .compliance-show-more { margin-top: 10px; border: 0; padding: 4px 0; background: transparent; color: #0066cc; font: 500 14px/1.4 inherit; cursor: pointer; }
+    .compliance-results { min-width: 0; }
+    .compliance-results-toolbar { display: grid; grid-template-columns: minmax(420px, 684px) 1fr; gap: 24px; align-items: center; margin-bottom: 32px; }
+    .compliance-keyword-label { display: block; }
+    .compliance-keyword {
+      padding-left: 44px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236a6e73' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 5h18l-7 8v6l-4 2v-8L3 5Z'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: 12px center;
+      background-size: 22px 22px;
     }
-
-    .compliance-card .cta-link {
-      margin-top: 0;
-      padding-top: 0;
-      white-space: nowrap;
+    .compliance-keyword::placeholder { color: #6a6e73; opacity: 1; }
+    .compliance-pagination { display: flex; align-items: center; justify-content: flex-end; gap: 18px; min-height: 44px; }
+    .compliance-pagination button {
+      display: inline-grid; place-items: center; min-width: 26px; height: 40px; border: 0;
+      padding: 0; background: transparent; color: #151515; font: 400 34px/1 Arial, sans-serif; cursor: pointer;
     }
-
-    .compliance-card-meta {
-      margin-top: 4px;
-      font-weight: 700;
-      font-size: var(--rh-font-size-body-text-sm, 14px);
-      color: var(--rh-color-text-secondary-on-light, var(--gray-70));
+    .compliance-pagination button[disabled] { color: #aab1b7; cursor: not-allowed; }
+    .compliance-pagination .page-input {
+      width: 32px; min-height: 40px; border: 0; padding: 0; background: transparent;
+      color: #151515; font: 400 22px/1 "Red Hat Text", Arial, sans-serif; text-align: center; appearance: textfield;
     }
-
-    .compliance-resource-card {
-      margin-top: 32px;
-      padding-top: 24px;
-      border-top: 1px solid var(--rh-color-border-subtle-on-light, var(--gray-30));
+    .compliance-pagination .page-input::-webkit-inner-spin-button,
+    .compliance-pagination .page-input::-webkit-outer-spin-button { margin: 0; appearance: none; }
+    .compliance-pagination > span { color: #151515; font-size: 22px; line-height: 1; }
+    .compliance-results-status { margin: -18px 0 18px; color: #4f5255; font-size: 14px; }
+    .compliance-card-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 24px; }
+    rh-card.compliance-result-card { position: relative; display: flex; min-height: 224px; height: 224px; }
+    rh-card.compliance-result-card::part(container) { height: 100%; border-color: #d2d2d2; }
+    rh-card.compliance-result-card h2 { margin: 0; padding-right: 32px; font-size: 22px; font-weight: 500; line-height: 1.25; }
+    rh-card.compliance-result-card h2 a { text-decoration: none; }
+    rh-card.compliance-result-card p { margin: 4px 0 0; color: #3c3f42; line-height: 1.5; }
+    .compliance-meta-button {
+      position: absolute; top: 20px; right: 18px; display: grid; place-items: center; width: 30px; height: 30px;
+      border: 0; background: transparent; color: #4f5255; cursor: pointer;
     }
-
-    .compliance-resource-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: var(--rh-space-lg, 16px) var(--rh-space-xl, 24px);
-      margin-top: var(--rh-space-lg, 16px);
+    .compliance-meta-button svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+    .compliance-meta-popover {
+      position: absolute; z-index: 2; top: 52px; right: 16px; width: min(230px, calc(100% - 32px));
+      padding: 12px; border: 1px solid #d2d2d2; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,.14);
+      color: #3c3f42; font-size: 13px;
     }
+    .compliance-empty { grid-column: 1 / -1; padding: 48px 24px; border: 1px solid #d2d2d2; text-align: center; }
+    .compliance-mobile-filters { display: none; }
 
     .footer {
       background: var(--black);
@@ -3127,6 +3145,26 @@
       .compliance-card .cta-link {
         white-space: normal;
       }
+
+      .compliance-browser { grid-template-columns: 240px minmax(0, 1fr); gap: 24px; }
+      .compliance-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 720px) {
+      .compliance-hero { min-height: 0; padding: 36px 24px 40px; background-position: 62% center; }
+      .compliance-hero h1 { font-size: 34px; }
+      .compliance-browser { display: block; width: calc(100vw - 48px); margin: 40px auto 48px; }
+      .compliance-mobile-filters {
+        display: flex; width: 100%; align-items: center; justify-content: space-between; margin-bottom: 24px;
+        padding: 13px 16px; border: 1px solid #6a6e73; background: #fff; color: #151515; font: 500 16px/1.25 inherit;
+      }
+      .compliance-filters { display: none; margin-bottom: 28px; padding: 16px; border: 1px solid #d2d2d2; }
+      .compliance-filters[data-open="true"] { display: block; }
+      .compliance-filter-title { margin-top: 20px; }
+      .compliance-results-toolbar { grid-template-columns: 1fr; align-items: start; }
+      .compliance-pagination { justify-content: flex-start; }
+      .compliance-card-grid { grid-template-columns: 1fr; }
+      rh-card.compliance-result-card { min-height: 190px; }
     }
 
     rh-surface {
@@ -5197,47 +5235,81 @@
 
           <button type="button" class="internal-tab" hidden>Compliance, Governance &amp; Privacy</button>
           <section class="security-tab-panel">
-            <div class="hub-panel">
-              <section class="feature-full">
-                <div><p class="eyebrow">Trust and evidence</p><h4>Compliance, Governance &amp; Privacy</h4><p>Find compliance portals, trust resources, privacy policies, secure development practices, and governance guidance.</p></div>
-              </section>
-              <section class="feature-split rhds-band-light">
-                <div><h4>Red Hat Product Compliance Portal, Vulnerability Scanner Certification, and PCI DSS</h4><p>Access product compliance documentation, scanner certification information, and assurance artifacts.</p></div>
-                <div class="resource-tile-grid two-col">
-                  <rh-card class="resource-tile"><div><strong>Evidence</strong><h5>Red Hat Product Compliance Portal</h5><p>Access product compliance information and supporting evidence.</p></div><a href="#">Open compliance portal →</a></rh-card>
-                  <rh-card class="resource-tile"><div><strong>Certification</strong><h5>Vulnerability Scanner Certification</h5><p>Review certification resources for vulnerability scanning workflows.</p></div><a href="#">View certification →</a></rh-card>
+            <div class="compliance-page" id="compliance-page">
+              <header class="compliance-hero">
+                <div class="compliance-hero-copy">
+                  <h1>Product compliance</h1>
+                  <p>Red Hat achieves a wide range of cybersecurity validations and certifications for our products and services in global markets. As part of our broader commitment to supporting customers, Red Hat also offers compliance automation content for Red Hat Enterprise Linux and Red Hat OpenShift Container Platform for common compliance frameworks. Learn more about our product compliance by exploring this page.</p>
                 </div>
-              </section>
-              <section class="trust-policy-section">
-                <div><p class="section-kicker">Customer assurance</p><h4>Trust Red Hat; Privacy, Terms, Accessibility, and Policies</h4><p>Review Red Hat commitments, terms, privacy practices, accessibility information, and public trust resources.</p></div>
-                <div class="trust-policy-layout">
-                  <div class="trust-feature">
-                    <div><h5>Trust Red Hat</h5><p>Start with assurance, transparency, and public trust resources for customers and prospects evaluating Red Hat.</p></div>
-                    <a href="#">Visit Trust Red Hat →</a>
+              </header>
+              <div class="compliance-browser">
+                <button class="compliance-mobile-filters" type="button" aria-expanded="false" aria-controls="compliance-filter-rail"><span>Filters</span><span class="compliance-mobile-count">0 selected</span></button>
+                <aside class="compliance-filters" id="compliance-filter-rail" aria-label="Filter compliance resources">
+                  <h2 class="compliance-filter-title">Filtered by <span class="compliance-filter-count">0</span></h2>
+                  <section class="compliance-filter-group">
+                    <button class="compliance-filter-toggle" type="button" aria-expanded="true" aria-controls="compliance-products">Products</button>
+                    <div class="compliance-filter-panel" id="compliance-products">
+                      <label class="sr-only" for="compliance-product-search">Search products</label><input class="compliance-filter-search" id="compliance-product-search" type="search" placeholder="Search" />
+                      <ul class="compliance-check-list">
+                        <li><label><input type="checkbox" data-compliance-filter="product" value="rhel"><span>Red Hat Enterprise Linux</span><span class="count">16</span></label></li>
+                        <li><label><input type="checkbox" data-compliance-filter="product" value="rosa"><span>Red Hat OpenShift Service on AWS</span><span class="count">14</span></label></li>
+                        <li><label><input type="checkbox" data-compliance-filter="product" value="openshift-dedicated"><span>Red Hat OpenShift Dedicated</span><span class="count">11</span></label></li>
+                        <li><label><input type="checkbox" data-compliance-filter="product" value="openshift-api"><span>Red Hat OpenShift API Management</span><span class="count">10</span></label></li>
+                        <li><label><input type="checkbox" data-compliance-filter="product" value="ansible-aws"><span>Red Hat Ansible Automation Platform Service on AWS</span><span class="count">9</span></label></li>
+                        <li><label><input type="checkbox" data-compliance-filter="product" value="openshift"><span>Red Hat OpenShift</span><span class="count">8</span></label></li>
+                        <li class="compliance-extra-product" hidden><label><input type="checkbox" data-compliance-filter="product" value="ansible"><span>Red Hat Ansible Automation Platform</span><span class="count">7</span></label></li>
+                        <li class="compliance-extra-product" hidden><label><input type="checkbox" data-compliance-filter="product" value="openshift-ai"><span>Red Hat OpenShift AI</span><span class="count">6</span></label></li>
+                      </ul>
+                      <button class="compliance-show-more" type="button" aria-expanded="false">Show More</button>
+                    </div>
+                  </section>
+                  <section class="compliance-filter-group">
+                    <button class="compliance-filter-toggle" type="button" aria-expanded="true" aria-controls="compliance-industries">Industries</button>
+                    <div class="compliance-filter-panel" id="compliance-industries"><ul class="compliance-check-list">
+                      <li><label><input type="checkbox" data-compliance-filter="industry" value="public"><span>Public Sector</span><span class="count">27</span></label></li>
+                      <li><label><input type="checkbox" data-compliance-filter="industry" value="automotive"><span>Automotive</span><span class="count">13</span></label></li>
+                      <li><label><input type="checkbox" data-compliance-filter="industry" value="energy"><span>Energy</span><span class="count">11</span></label></li>
+                      <li><label><input type="checkbox" data-compliance-filter="industry" value="fsi"><span>FSI</span><span class="count">11</span></label></li>
+                      <li><label><input type="checkbox" data-compliance-filter="industry" value="healthcare"><span>Healthcare</span><span class="count">11</span></label></li>
+                      <li><label><input type="checkbox" data-compliance-filter="industry" value="telco"><span>Telco</span><span class="count">11</span></label></li>
+                    </ul></div>
+                  </section>
+                  <section class="compliance-filter-group">
+                    <button class="compliance-filter-toggle" type="button" aria-expanded="true" aria-controls="compliance-regions">Regions</button>
+                    <div class="compliance-filter-panel" id="compliance-regions"><ul class="compliance-check-list">
+                      <li><label><input type="checkbox" data-compliance-filter="region" value="global"><span>Global</span><span class="count">12</span></label></li>
+                      <li><label><input type="checkbox" data-compliance-filter="region" value="na"><span>NA</span><span class="count">12</span></label></li>
+                      <li><label><input type="checkbox" data-compliance-filter="region" value="emea"><span>EMEA</span><span class="count">10</span></label></li>
+                      <li><label><input type="checkbox" data-compliance-filter="region" value="apac"><span>APAC</span><span class="count">3</span></label></li>
+                    </ul></div>
+                  </section>
+                </aside>
+                <main class="compliance-results">
+                  <div class="compliance-results-toolbar">
+                    <label class="compliance-keyword-label" for="compliance-keyword"><span class="sr-only">Keyword filter</span><input class="compliance-keyword" id="compliance-keyword" type="search" aria-label="Keyword filter" placeholder="Filter by keyword" autocomplete="off"></label>
+                    <nav class="compliance-pagination" aria-label="Compliance result pages"><button type="button" disabled aria-label="Go to first page">«</button><button type="button" disabled aria-label="Go to previous page">‹</button><label class="sr-only" for="compliance-page-number">Page</label><input class="page-input" id="compliance-page-number" type="number" min="1" max="3" value="1"><span>of</span><span>3</span><button type="button" aria-label="Go to next page">›</button><button type="button" aria-label="Go to last page">»</button></nav>
                   </div>
-                  <div class="policy-link-table">
-                    <div class="policy-link-row"><div><h5>Privacy Statement and Terms of Use</h5><p>Legal, privacy, and terms resources for Red Hat sites and services.</p></div><div class="mini-link-list"><a href="#">Privacy statement →</a><a href="#">Terms of use →</a></div></div>
-                    <div class="policy-link-row"><div><h5>Digital accessibility</h5><p>Accessibility information for Red Hat digital experiences and services.</p></div><div class="mini-link-list"><a href="#">Accessibility →</a></div></div>
-                    <div class="policy-link-row"><div><h5>All policies and guidelines</h5><p>A broader collection of policy and governance resources.</p></div><div class="mini-link-list"><a href="#">All policies →</a></div></div>
+                  <p class="compliance-results-status" role="status" aria-live="polite">Showing 15 compliance resources</p>
+                  <div class="compliance-card-grid">
+                    <rh-card class="compliance-result-card" data-products="rhel rosa openshift-dedicated openshift-api openshift" data-industries="healthcare" data-regions="emea"><h2 slot="header"><a href="https://access.redhat.com/compliance/hds">HDS</a></h2><p>The HDS (Hébergeur de Données de Santé) certification is a mandatory requirement in France for entities hosting personal health data.</p></rh-card>
+                    <rh-card class="compliance-result-card" data-products="rhel rosa openshift-dedicated openshift" data-industries="public" data-regions="na"><h2 slot="header"><a href="https://access.redhat.com/compliance/fedramp">FedRAMP</a></h2><p>Federal Risk and Authorization Management Program</p></rh-card>
+                    <rh-card class="compliance-result-card" data-products="rhel openshift" data-industries="public" data-regions="na"><h2 slot="header"><a href="https://access.redhat.com/compliance/nist-sp-800-171">NIST SP 800-171</a></h2><p>National Institute of Standards and Technology Special Publication 800-171 Security and Privacy Controls for Federal Information Systems and Organizations</p></rh-card>
+                    <rh-card class="compliance-result-card" data-products="rhel openshift" data-industries="public" data-regions="na"><h2 slot="header"><a href="https://access.redhat.com/compliance/disa-stig">DISA STIG</a></h2><p>Defense Information Security Agency Security Technical Implementation Guide</p></rh-card>
+                    <rh-card class="compliance-result-card" data-products="rosa openshift-dedicated openshift-api openshift-ai" data-industries="fsi healthcare telco" data-regions="global"><h2 slot="header"><a href="https://access.redhat.com/compliance/iso-42001">ISO 42001</a></h2><p>ISO 42001 provides requirements for an AI management system to ensure responsible development, deployment, and use of AI.</p></rh-card>
+                    <rh-card class="compliance-result-card" data-products="rosa openshift openshift-ai" data-industries="automotive energy fsi healthcare telco" data-regions="emea"><h2 slot="header"><a href="https://access.redhat.com/compliance/eu-ai-act">EU AI Act</a></h2><p>European Union Artificial Intelligence Act</p></rh-card>
+                    <rh-card class="compliance-result-card" data-products="rhel openshift" data-industries="automotive energy" data-regions="global"><h2 slot="header"><a href="https://access.redhat.com/compliance/iec-62443-4-2">IEC 62443-4-2</a></h2><p>IEC 62443-4-2 - Security for Industrial Automation and Control Systems (IACS)</p></rh-card>
+                    <rh-card class="compliance-result-card" data-products="rhel openshift ansible" data-industries="public fsi" data-regions="global"><h2 slot="header"><a href="https://access.redhat.com/compliance/common-criteria">Common Criteria</a></h2><p>The Common Criteria for Information Security Evaluation is an international standard for computer security certification</p></rh-card>
+                    <rh-card class="compliance-result-card" data-products="rhel openshift" data-industries="automotive" data-regions="global"><h2 slot="header"><a href="https://access.redhat.com/compliance/isosae-214342021">ISO/SAE 21434:2021</a></h2><p>ISO/SAE 21434:2021 Road Vehicles - Cybersecurity Engineering</p></rh-card>
+                    <rh-card class="compliance-result-card" data-products="rhel rosa openshift-dedicated openshift-api ansible-aws openshift" data-industries="public healthcare" data-regions="global na emea apac"><h2 slot="header"><a href="https://access.redhat.com/compliance/accessibility">Accessibility</a></h2><p>Accessibility Conformance Reports</p></rh-card>
+                    <rh-card class="compliance-result-card" data-products="rhel openshift" data-industries="public fsi healthcare" data-regions="na"><h2 slot="header"><a href="https://access.redhat.com/compliance/fips">FIPS</a></h2><p>Federal Information Processing Standards</p></rh-card>
+                    <rh-card class="compliance-result-card" data-products="rhel rosa openshift-dedicated openshift" data-industries="healthcare" data-regions="na"><h2 slot="header"><a href="https://access.redhat.com/compliance/hipaa">HIPAA</a></h2><p>Health Insurance Portability and Accountability Act</p></rh-card>
+                    <rh-card class="compliance-result-card" data-products="rhel rosa openshift-dedicated ansible-aws openshift ansible" data-industries="public automotive energy fsi healthcare telco" data-regions="global"><h2 slot="header"><a href="https://access.redhat.com/compliance/cis-benchmarks">CIS Benchmarks</a></h2><p>Center for Internet Security (CIS) Benchmarks</p></rh-card>
+                    <rh-card class="compliance-result-card" data-products="rhel openshift" data-industries="public" data-regions="emea"><h2 slot="header"><a href="https://access.redhat.com/compliance/bsi">BSI</a></h2><p>Bundesamt für Sicherheit in der Informationstechnik (Federal Office for Information Security)</p></rh-card>
+                    <rh-card class="compliance-result-card" data-products="rhel rosa openshift-dedicated openshift-api ansible-aws openshift ansible openshift-ai" data-industries="automotive energy fsi healthcare telco public" data-regions="emea"><h2 slot="header"><a href="https://access.redhat.com/compliance/eu-cyber-resilience-act">EU Cyber Resilience Act</a></h2><p>Requirements for comprehensive cyber resilience throughout product lifecycles</p></rh-card>
                   </div>
-                </div>
-              </section>
-              <section class="feature-full rhds-band-dark">
-                <div><h4>Secure Development Lifecycle, Security Testing, and Supply Chain Assurance</h4><p>Explore Red Hat practices for secure product development, testing, and software supply chain assurance.</p></div>
-                <div class="resource-tile-grid">
-                  <rh-card class="resource-tile"><div><strong>Build securely</strong><h5>Secure Development Lifecycle</h5><p>Understand secure development practices and governance across Product Security.</p></div><a href="#">SDL overview →</a></rh-card>
-                  <rh-card class="resource-tile"><div><strong>Validate</strong><h5>Security testing process</h5><p>Learn how security testing supports product release and maintenance workflows.</p></div><a href="#">Testing process →</a></rh-card>
-                  <rh-card class="resource-tile"><div><strong>Assure</strong><h5>Software supply chain security assurance</h5><p>Resources for supply chain security assurance and software integrity.</p></div><a href="#">Supply chain assurance →</a></rh-card>
-                  <rh-card class="resource-tile"><div><strong>Maturity</strong><h5>Maturity of Software Supply Chain Security Practices</h5><p>Assess supply chain security maturity and benchmark operational practices.</p></div><a href="#">Read maturity guidance →</a></rh-card>
-                </div>
-              </section>
-              <section class="feature-split">
-                <div><h4>EU Cyber Resilience Act, Digital Sovereignty, and Governance Guides</h4><p>Explore regulatory readiness, industry security guidance, digital sovereignty, and governance maturity.</p></div>
-                <div class="resource-tile-grid two-col">
-                  <rh-card class="resource-tile"><div><strong>Regulation</strong><h5>EU Cyber Resilience Act and digital sovereignty</h5><p>Guidance for CRA, digital sovereignty, and sovereign AI readiness.</p></div><a href="#">View regulatory resources →</a></rh-card>
-                  <rh-card class="resource-tile"><div><strong>Governance</strong><h5>Industry and governance guides</h5><p>Compliance management, risk management, financial services security, SDLC security, and CI/CD security.</p></div><a href="#">Browse guides →</a></rh-card>
-                </div>
-              </section>
+                  <nav class="compliance-pagination" aria-label="Compliance result pages bottom" style="margin-top:32px"><button type="button" disabled aria-label="Go to first page">«</button><button type="button" disabled aria-label="Go to previous page">‹</button><label class="sr-only" for="compliance-page-number-bottom">Page</label><input class="page-input" id="compliance-page-number-bottom" type="number" min="1" max="3" value="1"><span>of</span><span>3</span><button type="button" aria-label="Go to next page">›</button><button type="button" aria-label="Go to last page">»</button></nav>
+                </main>
+              </div>
             </div>
           </section>
 
@@ -5420,28 +5492,6 @@
     </main>
   </rh-surface>
 
-  <rh-footer class="security-footer" color-palette="darkest" logo-label="Red Hat home">
-    <span slot="heading">Red Hat Security Center footer</span>
-    <rh-footer-links slot="main-primary">
-      <h2 slot="header">Quick links</h2>
-      <ul><li><a href="#">Downloads</a></li><li><a href="#">Subscriptions</a></li><li><a href="#">Support cases</a></li></ul>
-    </rh-footer-links>
-    <rh-footer-links slot="main-primary">
-      <h2 slot="header">Help</h2>
-      <ul><li><a href="#">Contact us</a></li><li><a href="#">Security FAQ</a></li><li><a href="#">Log-in assistance</a></li></ul>
-    </rh-footer-links>
-    <rh-footer-links slot="main-primary">
-      <h2 slot="header">Site information</h2>
-      <ul><li><a href="#">Trust Red Hat</a></li><li><a href="#">Accessibility</a></li><li><a href="#">Colophon</a></li></ul>
-    </rh-footer-links>
-    <rh-footer-links slot="main-primary">
-      <h2 slot="header">Related sites</h2>
-      <ul><li><a href="#">redhat.com</a></li><li><a href="#">developers.redhat.com</a></li><li><a href="#">cloud.redhat.com</a></li></ul>
-    </rh-footer-links>
-    <rh-footer-universal slot="universal" logo-label="Red Hat home">
-      <rh-footer-copyright slot="secondary-start">Red Hat</rh-footer-copyright>
-    </rh-footer-universal>
-  </rh-footer>
   <script>
     window.addEventListener('DOMContentLoaded', () => {
       const fallbackTabs = document.querySelector('.security-category-tabs');
@@ -5689,6 +5739,96 @@
           if (status) status.textContent = `Copy this advisory URL: ${url}`;
         }
       });
+
+      const compliancePage = document.getElementById('compliance-page');
+      if (compliancePage) {
+        const cards = Array.from(compliancePage.querySelectorAll('.compliance-result-card'));
+        const checkboxes = Array.from(compliancePage.querySelectorAll('[data-compliance-filter]'));
+        const keyword = compliancePage.querySelector('#compliance-keyword');
+        const countBadge = compliancePage.querySelector('.compliance-filter-count');
+        const mobileCount = compliancePage.querySelector('.compliance-mobile-count');
+        const status = compliancePage.querySelector('.compliance-results-status');
+        const cardGrid = compliancePage.querySelector('.compliance-card-grid');
+
+        cards.forEach((card) => {
+          const title = card.querySelector('h2')?.textContent.trim() || 'Compliance resource';
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.className = 'compliance-meta-button';
+          button.setAttribute('aria-label', `Show ${title} metadata`);
+          button.setAttribute('aria-expanded', 'false');
+          button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.5v5.2L13 20.2l7.2-7.2-9.5-9.5H5.5a2 2 0 0 0-2 2Z"/><circle cx="7.6" cy="7.6" r="1.2"/></svg>';
+          const popover = document.createElement('div');
+          popover.className = 'compliance-meta-popover';
+          popover.hidden = true;
+          popover.textContent = `Product, industry, and region information for ${title}.`;
+          button.addEventListener('click', () => {
+            const open = popover.hidden;
+            compliancePage.querySelectorAll('.compliance-meta-popover').forEach((item) => { item.hidden = true; });
+            compliancePage.querySelectorAll('.compliance-meta-button').forEach((item) => item.setAttribute('aria-expanded', 'false'));
+            popover.hidden = !open;
+            button.setAttribute('aria-expanded', String(open));
+          });
+          card.append(button, popover);
+        });
+
+        const applyComplianceFilters = () => {
+          const selected = { product: [], industry: [], region: [] };
+          checkboxes.filter((box) => box.checked).forEach((box) => selected[box.dataset.complianceFilter].push(box.value));
+          const query = keyword?.value.trim().toLowerCase() || '';
+          let visible = 0;
+          cards.forEach((card) => {
+            const matchesQuery = !query || card.textContent.toLowerCase().includes(query);
+            const matchesGroups = Object.entries(selected).every(([group, values]) => !values.length || values.some((value) => (card.dataset[`${group}s`] || '').split(' ').includes(value)));
+            card.hidden = !(matchesQuery && matchesGroups);
+            if (!card.hidden) visible += 1;
+          });
+          const activeCount = checkboxes.filter((box) => box.checked).length;
+          if (countBadge) countBadge.textContent = activeCount;
+          if (mobileCount) mobileCount.textContent = `${activeCount} selected`;
+          if (status) status.textContent = `Showing ${visible} compliance resource${visible === 1 ? '' : 's'}`;
+          let empty = cardGrid?.querySelector('.compliance-empty');
+          if (!visible && cardGrid && !empty) {
+            empty = document.createElement('div');
+            empty.className = 'compliance-empty';
+            empty.innerHTML = '<h2>No matching compliance resources</h2><p>Try removing a filter or using a broader keyword.</p>';
+            cardGrid.append(empty);
+          }
+          if (empty) empty.hidden = visible > 0;
+        };
+        checkboxes.forEach((box) => box.addEventListener('change', applyComplianceFilters));
+        keyword?.addEventListener('input', applyComplianceFilters);
+
+        compliancePage.querySelectorAll('.compliance-filter-toggle').forEach((toggle) => {
+          toggle.addEventListener('click', () => {
+            const expanded = toggle.getAttribute('aria-expanded') === 'true';
+            toggle.setAttribute('aria-expanded', String(!expanded));
+            const panel = document.getElementById(toggle.getAttribute('aria-controls'));
+            if (panel) panel.hidden = expanded;
+          });
+        });
+        const productSearch = compliancePage.querySelector('#compliance-product-search');
+        productSearch?.addEventListener('input', () => {
+          const query = productSearch.value.trim().toLowerCase();
+          compliancePage.querySelectorAll('#compliance-products li').forEach((item) => {
+            const isExtra = item.classList.contains('compliance-extra-product');
+            const showExtras = compliancePage.querySelector('.compliance-show-more')?.getAttribute('aria-expanded') === 'true';
+            item.hidden = !item.textContent.toLowerCase().includes(query) || (isExtra && !showExtras && !query);
+          });
+        });
+        compliancePage.querySelector('.compliance-show-more')?.addEventListener('click', (event) => {
+          const expanded = event.currentTarget.getAttribute('aria-expanded') === 'true';
+          event.currentTarget.setAttribute('aria-expanded', String(!expanded));
+          event.currentTarget.textContent = expanded ? 'Show More' : 'Show Less';
+          compliancePage.querySelectorAll('.compliance-extra-product').forEach((item) => { item.hidden = expanded; });
+        });
+        const mobileFilters = compliancePage.querySelector('.compliance-mobile-filters');
+        mobileFilters?.addEventListener('click', () => {
+          const open = mobileFilters.getAttribute('aria-expanded') === 'true';
+          mobileFilters.setAttribute('aria-expanded', String(!open));
+          compliancePage.querySelector('.compliance-filters')?.setAttribute('data-open', String(!open));
+        });
+      }
 
     });
   </script>
