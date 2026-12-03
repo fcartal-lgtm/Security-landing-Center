@@ -4669,7 +4669,125 @@
       .workflow-table th, .workflow-table td, .workflow-table th:first-child, .workflow-table td:first-child, .workflow-table th:last-child, .workflow-table td:last-child { padding: 0; border: 0; }
       .workflow-table td { margin-top: 12px; }
     }
-  </style>
+
+.page-title{font-size:26px;margin:0 0 26px}.section-title{font-size:28px;margin:0 0 12px}.section-lead{font-size:17px;max-width:800px;margin:0;color:#4d4d4d}.tab-shell.flush{padding-top:0}
+.errata-page{padding:42px 0}.errata-search{display:flex;gap:16px;margin-bottom:24px}.errata-search input{width:470px;max-width:100%;height:38px;border:1px solid #8a8d90;padding:7px 10px}.errata-filters{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:36px}.errata-filter select{width:164px;height:38px;padding:6px 10px;border:1px solid #d2d2d2;background:#fff}.errata-clear{border:0;background:transparent;color:#6a6e73}.errata-table-wrap{overflow:auto}.errata-table{width:100%;min-width:1080px;border-collapse:collapse;font-size:15px}.errata-table th{text-align:left;padding:14px 12px;border-bottom:2px solid #e7e7e7}.errata-table td{vertical-align:top;padding:16px 12px;border-bottom:1px solid #e7e7e7}.sort{border:0;background:none}.severity-pill{display:inline-flex;border:1px solid #d2d2d2;border-radius:999px;padding:2px 9px;font-size:13px}.severity-critical{border-color:#ee0000;color:#a60000}.severity-important{border-color:#f0ab00;color:#795600}.errata-pagination{display:flex;justify-content:flex-end;align-items:center;gap:4px;padding:24px 0;font-size:14px}.errata-pagination a{min-width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}.errata-pagination a[aria-current=page]{background:#06c;color:#fff}.page-number{width:48px;height:32px;border:1px solid #8a8d90;text-align:center}
+.approach-page{margin:0 calc(50% - 50vw)}.approach-page>.wide{width:min(calc(100% - 64px),1376px);margin:auto}.approach-hero{background:#252525;color:#fff;padding:74px 0}.approach-hero-grid{display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:56px}.approach-eyebrow{font-size:19px;font-weight:600;margin:0 0 16px}.approach-hero h2{font-size:38px;margin:0 0 22px}.approach-hero p{font-size:18px;max-width:720px}.security-art svg{max-width:350px}.approach-section{padding:64px 0}.approach-section.alt{background:#f2f2f2}.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.principle{border-top:3px solid #e00;padding-top:16px}.what-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}.video-panel{display:grid;grid-template-columns:1fr 1fr;gap:32px;background:#151515;color:#fff;padding:34px}.video-frame{aspect-ratio:16/9;display:grid;place-items:center;background:#4d4d4d}.steps,.offerings{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:24px;border:1px solid #d2d2d2}.pathway{width:100%;min-width:900px;border-collapse:collapse}.pathway th{background:#151515;color:#fff;padding:14px}.pathway td{padding:16px;border:1px solid #d2d2d2}.pathway-wrap{overflow:auto}.approach-cta{display:flex;justify-content:space-between;align-items:center;background:#e00;color:#fff;padding:38px}.approach-cta-link{background:#fff;color:#151515;padding:10px 18px;text-decoration:none}
+@media(max-width:800px){.compliance-browser{grid-template-columns:1fr}.compliance-grid,.principles,.steps,.offerings{grid-template-columns:1fr}.approach-hero-grid,.what-grid,.video-panel{grid-template-columns:1fr}.errata-search{flex-direction:column}.approach-page>.wide{width:calc(100% - 32px)}}
+
+/* Compliance fidelity polish */
+.compliance-hero{min-height:320px;padding:54px 0 56px;background-size:cover;background-position:center}
+.compliance-hero-copy{max-width:650px}
+.compliance-hero h1{font-size:34px;line-height:1.18;margin-bottom:14px}
+.compliance-hero p{font-size:15px;line-height:1.55}
+.compliance-browser{margin-top:64px;gap:32px}
+.compliance-filter-title{font-size:20px;line-height:1.25;padding-bottom:14px}
+.compliance-filter-toggle{min-height:54px;padding:13px 6px;font-size:16px}
+.compliance-check-list{gap:6px}
+.compliance-check-list label{font-size:14px;min-height:25px}
+.compliance-results-toolbar{margin-bottom:24px;gap:20px}
+.compliance-keyword{min-height:38px;padding:7px 12px 7px 42px;background-position:12px center;background-size:20px 20px}
+.compliance-pagination{gap:8px;min-height:34px;font-size:14px}
+.compliance-pagination button{min-width:28px;width:28px;height:32px;font-size:20px;line-height:1}
+.compliance-pagination .page-input{width:36px;min-height:32px;height:32px;border:1px solid #8a8d90;font-size:14px}
+.compliance-pagination>span{font-size:14px;line-height:1.2}
+.compliance-results-status{margin:-8px 0 16px;font-size:14px}
+.compliance-card-grid{gap:20px}
+rh-card.compliance-result-card{min-height:208px;height:208px}
+rh-card.compliance-result-card h2{font-size:18px;line-height:1.3;padding-right:28px}
+rh-card.compliance-result-card p{font-size:14px;line-height:1.45;margin-top:6px}
+.compliance-meta-button{top:16px;right:14px;width:28px;height:28px}
+@media(max-width:700px){.compliance-hero{min-height:0;padding:38px 20px 240px;background-size:auto 230px;background-position:center bottom}.compliance-hero h1{font-size:30px}.compliance-browser{margin-top:36px}}
+
+/* Advisory fidelity polish */
+.errata-page{padding:40px 0 8px}
+.errata-page .page-title{font-size:24px;line-height:1.25;font-weight:500;margin:0 0 26px}
+.errata-search{display:flex;align-items:stretch;gap:16px;margin-bottom:24px}
+.errata-search input{width:470px;height:38px;min-height:38px;border:1px solid #b8bbbe;border-bottom-color:#737679;padding:7px 10px;font-size:15px}
+.errata-search rh-button{height:38px;align-self:stretch}
+.errata-filters{display:grid;grid-template-columns:214px 142px 142px 170px 170px 120px max-content;align-items:center;gap:16px;margin-bottom:34px}
+.errata-filter{display:block;min-width:0}
+.errata-filter select{display:block;width:100%;height:38px;min-height:38px;border:1px solid #d2d2d2;border-bottom-color:#8a8d90;padding:6px 34px 6px 10px;font-size:15px;background-color:#fff}
+.errata-filter select:disabled{background-color:#d2d2d2;color:#6a6e73}
+.errata-clear{height:38px;padding:0 8px;font-size:14px;white-space:nowrap}
+.errata-table-wrap{border-top:1px solid #d2d2d2;border-bottom:1px solid #d2d2d2}
+.errata-table{font-size:15px;line-height:1.45}
+.errata-table thead th{padding:13px 12px;border-bottom:2px solid #d2d2d2;font-size:14px;font-weight:600;vertical-align:middle}
+.errata-table tbody td{padding:16px 12px;border-bottom:1px solid #d2d2d2;vertical-align:top}
+.errata-table tbody tr:last-child td{border-bottom:0}
+.errata-table th:nth-child(1){width:138px}.errata-table th:nth-child(2){width:300px}.errata-table th:nth-child(3){width:174px}.errata-table th:nth-child(4){width:124px}.errata-table th:nth-child(5){width:280px}.errata-table th:nth-child(6),.errata-table th:nth-child(7){width:125px}
+.errata-table td a{font-weight:500}
+.errata-table .products-cell{line-height:1.5}
+.errata-table .sort{font-size:10px;color:#151515;vertical-align:1px}
+.errata-pagination{justify-content:flex-end;gap:2px;padding:22px 0;font-size:14px}
+.errata-pagination a,.errata-pagination button{min-width:30px;width:30px;height:30px;font-size:14px}
+.errata-pagination .page-number{width:44px;height:30px;font-size:14px}
+.errata-pagination .pagination-label{margin-left:12px}
+@media(max-width:1180px){.errata-filters{grid-template-columns:repeat(3,minmax(150px,1fr)) auto}}
+@media(max-width:700px){.errata-page{padding-top:28px}.errata-search{flex-direction:column}.errata-search input{width:100%}.errata-filters{grid-template-columns:1fr 1fr;gap:10px}.errata-clear{justify-self:start}.errata-pagination{justify-content:flex-start;overflow:auto}}
+
+/* Advisory select alignment */
+.errata-filters{margin-bottom:64px}
+.errata-filter select{
+  appearance:none;
+  -webkit-appearance:none;
+  padding-right:38px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath fill='%23151515' d='M1 1l5 5 5-5z'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;
+  background-position:right 14px center;
+  background-size:12px 8px;
+}
+.errata-filter select:disabled{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath fill='%234d4d4d' d='M1 1l5 5 5-5z'/%3E%3C/svg%3E");
+}
+.errata-table th:last-child{width:150px;min-width:150px;white-space:nowrap}
+.errata-table th:last-child a{color:#151515;text-decoration:none;font-weight:600}
+.errata-table th:last-child .sort{display:inline-flex;align-items:center;margin-left:4px;padding:0;line-height:1}
+
+/* Products and Solutions fidelity polish */
+.approach-page .wide{width:min(calc(100% - 128px),1376px);margin-inline:auto}
+.approach-hero{padding:72px 0 76px}
+.approach-hero-grid{grid-template-columns:minmax(0,1.3fr) minmax(300px,.7fr);gap:64px}
+.approach-eyebrow{font-size:18px;line-height:1.35;font-weight:500;margin-bottom:16px}
+.approach-hero h2{font-size:38px;line-height:1.15;font-weight:400;margin:0 0 22px}
+.approach-hero p{max-width:720px;font-size:17px;line-height:1.55;margin:0}
+.security-art{display:flex;align-items:center;justify-content:center}
+.security-art svg{width:100%;max-width:360px;height:auto}
+.approach-section{padding:58px 0}
+.approach-intro{margin-bottom:30px}
+.approach-page .section-title{font-size:28px;line-height:1.25;font-weight:500;margin:0 0 12px}
+.approach-page .section-lead{font-size:16px;line-height:1.5}
+.principles{gap:28px 28px}
+.principle{padding:16px 0 22px;border-top:3px solid #ee0000;border-bottom:1px solid #d2d2d2}
+.principle h3{font-size:20px;line-height:1.3;font-weight:500;margin:0 0 8px}
+.principle p{font-size:15px;line-height:1.5;margin:0;color:#4d4d4d}
+.what-grid{gap:72px}
+.link-list{margin:0;padding-left:20px}
+.link-list li{margin:8px 0;font-size:16px;line-height:1.45}
+.video-panel{gap:48px;padding:36px}
+.video-panel .section-title{font-size:26px}
+.video-panel p{margin:12px 0 0;font-size:15px}
+.video-play{width:52px;height:52px;border:0;border-radius:50%;background:#fff;font-size:20px}
+.steps{gap:18px}
+.step{display:flex;align-items:flex-start;min-height:112px;padding:22px;border:1px solid #d2d2d2;background:#fff}
+.step h3{font-size:19px;line-height:1.35;font-weight:500;margin:0}
+.offerings{align-items:stretch;gap:20px}
+rh-card.offering{min-height:268px;height:100%}
+rh-card.offering::part(container){height:100%}
+.offering h3{font-size:21px;line-height:1.3;font-weight:500;margin:0}
+.offering p{font-size:15px;line-height:1.5;margin:6px 0 0}
+.pathway{table-layout:fixed;font-size:15px;line-height:1.4}
+.pathway-wrap::before{content:"Security across the Red Hat product pathway";display:block;margin:0 0 24px;font-size:28px;line-height:1.2;font-weight:500;color:#151515}
+.pathway th{width:20%;padding:14px 16px;text-align:left;font-size:15px;font-weight:600}
+.pathway td{width:20%;padding:18px 16px;vertical-align:top;background:#fff}
+.pathway td a{display:block;margin:0 0 10px;overflow-wrap:anywhere}
+.pathway td a:last-child{margin-bottom:0}
+.approach-cta{min-height:150px;padding:34px 40px;gap:32px}
+.approach-cta h2{max-width:900px;font-size:32px;line-height:1.2;font-weight:500;margin:0}
+.approach-cta-link{min-width:168px;padding:12px 18px;text-align:center}
+@media(max-width:900px){.approach-page .wide{width:calc(100% - 48px)}.approach-hero-grid{grid-template-columns:1fr}.what-grid,.video-panel{grid-template-columns:1fr}.principles,.steps,.offerings{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.approach-page .wide{width:calc(100% - 32px)}.approach-hero{padding:48px 0}.approach-hero h2{font-size:32px}.approach-section{padding:42px 0}.principles,.steps,.offerings{grid-template-columns:1fr}.approach-cta{align-items:flex-start;flex-direction:column}.approach-cta h2{font-size:28px}}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#resource-links">Skip to main content</a>
@@ -4716,7 +4834,7 @@
           <button type="button" role="tab" aria-selected="false" aria-label="Advisory" data-tab-index="1">Advisory</button>
           <button type="button" role="tab" aria-selected="false" aria-label="Compliance, Governance, and Privacy" data-tab-index="2">Compliance</button>
           <button type="button" role="tab" aria-selected="false" aria-label="Security Research, Knowledge, and Documentation" data-tab-index="3">Knowledge</button>
-          <button type="button" role="tab" aria-selected="false" aria-label="Products, General Support, and Corporate Navigation" data-tab-index="4">Products &amp; support</button>
+          <button type="button" role="tab" aria-selected="false" aria-label="Products and Solutions" data-tab-index="4">Products &amp; Solutions</button>
         </div>
         <div class="security-category-tabs">
           <button type="button" class="internal-tab" hidden active>Vulnerabilities &amp; Incident Management</button>
@@ -5061,180 +5179,34 @@
             </div>
           </section>
 
-          <button type="button" class="internal-tab" hidden>Security Updates &amp; Advisories</button>
-          <section class="security-tab-panel">
-            <div class="hub-panel">
-              <section class="search-workspace">
-                <div>
-                  <h4>Security Updates, Security Advisories, and Security Bulletins</h4>
-                  <p>Search the supported errata and advisory list view by RHSA ID or keyword. Use product filters to narrow results; packages and products are not standalone result pages.</p>
-                  <div class="search-module">
-                    <div class="search-scope" aria-label="Supported security record list">
-                      <span>Supported list view</span>
-                      <strong>Errata and advisories</strong>
-                    </div>
-                    <label for="updates-search">Search errata and advisories</label>
-                    <div class="search-module-row">
-                      <input id="updates-search" aria-label="Search errata and advisories" placeholder="Search RHSA-2026:0001 or keyword..." />
-                      <select aria-label="Filter errata by product">
-                        <option value="">All products</option>
-                        <option value="rhel">Red Hat Enterprise Linux</option>
-                        <option value="openshift">Red Hat OpenShift</option>
-                        <option value="ansible">Red Hat Ansible Automation Platform</option>
-                      </select>
-                      <rh-button type="button">Search errata</rh-button>
-                    </div>
-                    <div class="search-secondary-actions">
-                      <div class="search-secondary-links">
-                        <a href="https://access.redhat.com/errata">Browse all security advisories ↗</a>
-                        <a class="notification-search-link" href="https://console.redhat.com/settings/notifications" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 8h18c0-1-3-1-3-8"/><path d="M10 21h4"/></svg>Get security notifications ↗</a>
-                      </div>
-                      <p class="mcp-search-note"><span>Prefer a tool?</span><a href="#">For scanners and APIs</a><span class="mcp-search-note-separator" aria-hidden="true">|</span><a href="#">Product Security MCP</a></p>
-                    </div>
-                  </div>
-                </div>
-              </section>
-              <section class="journey-result" id="updates-rhsa-result" hidden aria-labelledby="updates-rhsa-result-title" tabindex="-1">
-                <div class="journey-result-intro">
-                  <p class="eyebrow">Search results</p>
-                  <h4 id="updates-rhsa-result-title">Results for RHSA-2026:96240</h4>
-                  <p>Critical edk2 security update for Red Hat Enterprise Linux 10, including the related CVEs addressed by this advisory.</p>
-                </div>
-                <section class="lightspeed-follow-on" aria-labelledby="updates-lightspeed-inline-title">
-                  <aside class="lightspeed-result-banner">
-                    <span class="lightspeed-result-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M5 16h17M17 10l6 6-6 6M9 7l2 4M5 10l4 2M9 25l2-4M5 22l4-2" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-                    <div class="lightspeed-result-content">
-                      <h5 id="updates-lightspeed-inline-title">Check whether your systems are affected</h5>
-                      <p>Continue to Red Hat Lightspeed to compare this advisory with systems registered to your organization.</p>
-                      <small>Sign-in is required.</small>
-                    </div>
-                    <rh-button data-action="sign-in" type="button" data-external-href="https://console.redhat.com/insights/vulnerability">Check systems in Lightspeed</rh-button>
-                  </aside>
-                </section>
-                <rh-card class="journey-result-card advisory-result">
-                  <div>
-                    <div class="journey-result-severity"><span class="journey-result-severity-label">Security advisory</span><span class="severity severity-critical">Critical</span></div>
-                    <h5>RHSA-2026:96240: Critical edk2 security update</h5>
-                    <p>Review affected products, updated packages, prerequisites, and instructions for applying the update.</p>
-                    <rh-button class="result-primary-cta" variant="secondary" type="button" data-external-href="https://access.redhat.com/errata/RHSA-2026:96240">Open advisory</rh-button>
-                  </div>
-                  <dl class="journey-result-meta">
-                    <div><dt>Product</dt><dd>Red Hat Enterprise Linux 10</dd></div>
-                    <div><dt>Related CVEs</dt><dd>3 CVEs addressed</dd></div>
-                    <div><dt>Updated package</dt><dd>edk2</dd></div>
-                    <div><dt>Update status</dt><dd>Fix available</dd></div>
-                  </dl>
-                </rh-card>
-                <section class="related-cves" aria-labelledby="updates-result-related-cves-title">
-                  <div class="related-cves-header">
-                    <div>
-                      <p class="eyebrow">Connected vulnerability records</p>
-                      <h5 id="updates-result-related-cves-title">CVEs addressed by RHSA-2026:96240</h5>
-                    </div>
-                    <span>3 CVEs addressed</span>
-                  </div>
-                  <p>This advisory delivers the security update for the vulnerabilities below. Open any CVE to review Red Hat’s public assessment and affected-product details.</p>
-                  <ul class="related-cve-list">
-                    <li><a href="https://access.redhat.com/security/cve/cve-2026-97631" target="_blank" rel="noopener noreferrer">CVE-2026-97631 ↗</a><p>TianoCore edk2 firmware vulnerability</p><span class="severity severity-critical">Critical</span></li>
-                    <li><a href="https://access.redhat.com/security/cve/cve-2026-9071" target="_blank" rel="noopener noreferrer">CVE-2026-9071 ↗</a><p>Improper input validation in the edk2 network stack</p><span class="severity severity-important">Important</span></li>
-                    <li><a href="https://access.redhat.com/security/cve/cve-2026-8992" target="_blank" rel="noopener noreferrer">CVE-2026-8992 ↗</a><p>Buffer handling flaw affecting edk2 firmware components</p><span class="severity severity-important">Important</span></li>
-                  </ul>
-                </section>
-              </section>
-              <section class="journey-advisory" id="updates-rhsa-preview" hidden aria-labelledby="updates-rhsa-preview-title" tabindex="-1">
-                <div class="journey-detail-header"><p class="eyebrow">Advisory preview</p><h4 id="updates-rhsa-preview-title">RHSA-2026:96240</h4><p>Critical: edk2 security update for Red Hat Enterprise Linux 10</p></div>
-                <div class="journey-guidance">
-                  <h5>What this advisory provides</h5>
-                  <p>This advisory identifies the affected RHEL release, the updated package, and the guidance required to apply the security fix.</p>
-                  <dl class="journey-summary" aria-label="Advisory summary">
-                    <div><dt>Severity</dt><dd><span class="severity severity-critical">Critical</span></dd></div>
-                    <div><dt>Product</dt><dd>RHEL 10</dd></div>
-                    <div><dt>Updated package</dt><dd>edk2</dd></div>
-                    <div><dt>Status</dt><dd>Update available</dd></div>
-                  </dl>
-                  <section class="related-cves" aria-labelledby="updates-related-cves-title">
-                    <div class="related-cves-header"><h5 id="updates-related-cves-title">CVEs addressed by this advisory</h5><span>3 CVEs addressed</span></div>
-                    <ul class="related-cve-list">
-                      <li><a href="https://access.redhat.com/security/cve/cve-2026-97631" target="_blank" rel="noopener noreferrer">CVE-2026-97631 ↗</a><p>TianoCore edk2 firmware vulnerability</p><span class="severity severity-critical">Critical</span></li>
-                      <li><a href="https://access.redhat.com/security/cve/cve-2026-9071" target="_blank" rel="noopener noreferrer">CVE-2026-9071 ↗</a><p>Improper input validation in the edk2 network stack</p><span class="severity severity-important">Important</span></li>
-                      <li><a href="https://access.redhat.com/security/cve/cve-2026-8992" target="_blank" rel="noopener noreferrer">CVE-2026-8992 ↗</a><p>Buffer handling flaw affecting edk2 firmware components</p><span class="severity severity-important">Important</span></li>
-                    </ul>
-                  </section>
-                  <h5>Updated packages</h5>
-                  <p>Select your RHEL 10 architecture to review the package update available for this advisory.</p>
-                  <div class="journey-filter-row"><label for="updates-architecture-filter">Architecture<select id="updates-architecture-filter"><option>x86_64</option><option>aarch64</option></select></label></div>
-                  <table class="journey-package-table"><thead><tr><th>Product</th><th>Package</th><th>Architecture</th><th>Guidance</th></tr></thead><tbody><tr><td>Red Hat Enterprise Linux 10</td><td>edk2</td><td>x86_64</td><td>Update to the package version provided by RHSA-2026:96240</td></tr></tbody></table>
-                  <section class="journey-solution" aria-labelledby="updates-solution-title">
-                    <h5 id="updates-solution-title">Solution</h5>
-                    <p>Before applying this update, make sure all previously released errata relevant to your system have been applied.</p>
-                    <p>For details on how to apply this update, refer to <a href="https://access.redhat.com/articles/11258" target="_blank" rel="noopener noreferrer">Applying package updates on Red Hat Enterprise Linux ↗</a>.</p>
-                  </section>
-                  <div class="advisory-actions">
-                    <a href="https://access.redhat.com/errata/RHSA-2026:102591" target="_blank" rel="noopener noreferrer">View the full RHSA advisory ↗</a>
-                  </div>
-                  <figure class="lightspeed-banner" aria-label="Continue from this advisory to check connected systems with Red Hat Lightspeed">
-                    <img src="lightspeed-affected-systems-banner.png" alt="Are my systems vulnerable? Access your connected infrastructure and generate Ansible Playbook remediations with Red Hat Lightspeed." />
-                    <a class="lightspeed-banner-action" href="https://console.redhat.com/insights/vulnerability" target="_blank" rel="noopener noreferrer"><span class="sr-only">Check affected systems with Red Hat Lightspeed</span></a>
-                    <div class="lightspeed-banner-mobile">
-                      <h5>Are my systems affected?</h5>
-                      <p>Continue to Red Hat Lightspeed to check this advisory against systems registered to your organization.</p>
-                      <a class="journey-service-button" href="https://console.redhat.com/insights/vulnerability" target="_blank" rel="noopener noreferrer">Check affected systems with Red Hat Lightspeed ↗</a>
-                    </div>
-                  </figure>
-                </div>
-              </section>
-              <rh-alert class="updates-alert" state="warning" variant="alternate" dismissable close-label="Dismiss security alert">
-                <svg class="updates-alert-fallback updates-alert-fallback-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11.13 2.5 1.2 20a1 1 0 0 0 .87 1.5h19.86a1 1 0 0 0 .87-1.5L12.87 2.5a1 1 0 0 0-1.74 0ZM13 18h-2v-2h2v2Zm0-4h-2V8h2v6Z"/></svg>
-                <h4 slot="header" id="security-alert-title">Today’s security alerts</h4>
-                <p>3 critical or important CVE updates may need review. Use filters and product metadata to separate urgent findings from general security information.</p>
-                <rh-button class="updates-alert-action" slot="actions" data-action="review" variant="secondary" type="button" onclick="document.getElementById('latest-security-updates').scrollIntoView({ behavior: 'smooth', block: 'start' }); document.getElementById('latest-security-updates').focus({ preventScroll: true });">Review critical CVEs</rh-button>
-                <button class="updates-alert-fallback updates-alert-fallback-close" type="button" aria-label="Dismiss security alert" onclick="this.closest('rh-alert').remove()">×</button>
-              </rh-alert>
-              <section class="updates-section" id="latest-security-updates" tabindex="-1">
-                <h4>Latest security updates</h4>
-                <p>Recent CVEs, advisories, and bulletins that may require review.</p>
-                <rh-table class="updates-table">
-                  <table aria-label="Latest security updates">
-                    <thead><tr><th scope="col">Finding</th><th scope="col">Severity</th><th scope="col">Product</th><th scope="col">Updated</th></tr></thead>
-                    <tbody>
-                      <tr><th scope="row"><a href="#">Linux Kernel BPF subsystem privilege escalation</a></th><td><span class="severity severity-critical">Critical</span></td><td>RHEL, OpenShift nodes</td><td>Today</td></tr>
-                      <tr><th scope="row"><a href="#">OpenSSL package advisory and errata</a></th><td><span class="severity severity-important">Important</span></td><td>RHEL</td><td>Today</td></tr>
-                      <tr><th scope="row"><a href="#">Container image vulnerability update</a></th><td><span class="severity severity-important">Important</span></td><td>OpenShift</td><td>Yesterday</td></tr>
-                      <tr><th scope="row"><a href="#">Security bulletin with recommended action</a></th><td><span class="severity severity-important">Important</span></td><td>Multiple products</td><td>Nov 10</td></tr>
-                    </tbody>
-                  </table>
-                </rh-table>
-              </section>
-              <section class="policy-spotlight">
-                <div class="policy-spotlight-grid">
-                  <div><p class="section-kicker">Update practices</p><h4>Security Update Policy &amp; Backporting Policies</h4><p>Learn how Red Hat publishes fixes, communicates backports, and identifies package versions that include security remediation.</p></div>
-                  <div class="policy-lane">
-                    <div class="policy-lane-row"><strong>Publish</strong><div><h5>Security update policy</h5><p>Review publication practices, supported products, severity handling, and how security fixes are made available.</p></div><a href="#">Read policy →</a></div>
-                    <div class="policy-lane-row"><strong>Explain</strong><div><h5>Backporting policies</h5><p>Understand why upstream version numbers may differ while still containing the relevant security fixes.</p></div><a href="#">Understand backporting →</a></div>
-                    <div class="policy-lane-row"><strong>Apply</strong><div><h5>Use advisories with package context</h5><p>Connect RHSA, errata, package names, and product metadata before planning remediation.</p></div><a href="#">Browse advisories →</a></div>
-                  </div>
-                </div>
-              </section>
-              <section class="feature-full rhds-band-light">
-                <div><h4>Errata, Notification Preferences, and Security Labs</h4><p>Use these tools to stay informed, configure update preferences, and explore remediation analysis.</p></div>
-                <div class="resource-tile-grid">
-                  <rh-card class="resource-tile"><div><strong>Errata</strong><h5>Review published errata</h5><p>Find package-level changes, fix details, and advisory references.</p></div><a href="#">Browse errata →</a></rh-card>
-                  <rh-card class="resource-tile"><div><strong>Notifications</strong><h5>Set update preferences</h5><p>Configure notifications for products, severities, and update types.</p></div><a href="#">Notification preferences →</a></rh-card>
-                  <rh-card class="resource-tile"><div><strong>Labs</strong><h5>Analyze with security labs</h5><p>Use interactive tools for security analysis and remediation planning.</p></div><a href="#">Open labs →</a></rh-card>
-                </div>
-              </section>
-              <section class="feature-split">
-                <div><h4>Patch Management (and Automation) Guide; Security Hardening in Red Hat Enterprise Linux</h4><p>Apply published updates with patch guidance, automation resources, and RHEL security-hardening practices.</p></div>
-                <div class="resource-tile-grid two-col">
-                  <rh-card class="resource-tile"><div><strong>Remediate</strong><h5>Patch management and automation</h5><p>Guidance for managing patches and automating repeatable security update workflows.</p></div><a href="#">View patch guide →</a></rh-card>
-                  <rh-card class="resource-tile"><div><strong>Reduce risk</strong><h5>Security hardening in RHEL</h5><p>Hardening guidance for reducing exposure in Red Hat Enterprise Linux environments.</p></div><a href="#">View hardening guide →</a></rh-card>
-                </div>
-              </section>
+          <button type="button" class="internal-tab" hidden>Advisory</button>
+<section class="security-tab-panel">
+          <section class="errata-page" aria-labelledby="errata-title">
+            <h2 id="errata-title" class="page-title">Red Hat Product Errata</h2>
+            <form class="errata-search"><label class="sr-only" for="errata-keyword">Filter by keyword</label><input id="errata-keyword" type="search" placeholder="Filter by keyword"><rh-button type="submit">Submit</rh-button></form>
+            <div class="errata-filters" aria-label="Filter errata">
+              <label class="errata-filter"><span class="sr-only">Product</span><select><option>Product</option><option>Red Hat Enterprise Linux</option><option>Red Hat OpenShift</option><option>Red Hat Ansible Automation Platform</option></select></label>
+              <label class="errata-filter"><span class="sr-only">Variant</span><select disabled><option>Variant</option></select></label>
+              <label class="errata-filter"><span class="sr-only">Version</span><select disabled><option>Version</option></select></label>
+              <label class="errata-filter"><span class="sr-only">Architecture</span><select disabled><option>Architecture</option></select></label>
+              <label class="errata-filter"><span class="sr-only">Advisory type</span><select><option>Advisory type</option><option>Security Advisory</option><option>Bug Fix Advisory</option><option>Enhancement Advisory</option></select></label>
+              <label class="errata-filter"><span class="sr-only">Year</span><select><option>Year</option><option>2026</option><option>2025</option></select></label>
+              <button class="errata-clear" type="button" disabled>Clear all</button>
             </div>
+            <div class="errata-table-wrap"><table class="errata-table"><thead><tr><th>Advisory <button class="sort" aria-label="Sort by advisory">◆</button></th><th>Synopsis</th><th>Advisory type <button class="sort" aria-label="Sort by advisory type">◆</button></th><th>Severity <button class="sort" aria-label="Sort by severity">◆</button></th><th>Products <button class="sort" aria-label="Sort by products">◆</button></th><th>Issued date <button class="sort" aria-label="Sort by issued date">◆</button></th><th><a href="#">Updated date</a> <button class="sort" aria-label="Sorted by updated date descending">▼</button></th></tr></thead><tbody>
+              <tr><td><a href="https://access.redhat.com/errata/RHBA-2026:108002">RHBA-2026:108002</a></td><td>Updated RHEL Flatpak container images</td><td>Bug Fix Advisory</td><td><span class="severity-pill">None</span></td><td class="products-cell">Red Hat Enterprise Linux for ARM 64; IBM z Systems; Power little endian; x86_64</td><td>12/2/26</td><td>12/2/26</td></tr>
+              <tr><td><a href="https://access.redhat.com/errata/RHSA-2026:103450">RHSA-2026:103450</a></td><td>Critical: Satellite 6 Client Update</td><td>Security Advisory</td><td><span class="severity-pill severity-critical">Critical</span></td><td class="products-cell">Red Hat Enterprise Linux for x86_64 — Extended Update Support, AUS, SAP Solutions, ARM 64, TUS, and ELS</td><td>11/24/26</td><td>12/2/26</td></tr>
+              <tr><td><a href="https://access.redhat.com/errata/RHBA-2026:108001">RHBA-2026:108001</a></td><td>rhel-els container image update</td><td>Bug Fix Advisory</td><td><span class="severity-pill">None</span></td><td class="products-cell">Red Hat Enterprise Linux Extended Update Support</td><td>12/2/26</td><td>12/2/26</td></tr>
+              <tr><td><a href="https://access.redhat.com/errata/RHBA-2026:108000">RHBA-2026:108000</a></td><td>New Application Stream container and ubi8 container images</td><td>Bug Fix Advisory</td><td><span class="severity-pill">None</span></td><td class="products-cell">Red Hat Enterprise Linux for ARM 64, IBM z Systems, Power little endian, and x86_64</td><td>12/2/26</td><td>12/2/26</td></tr>
+              <tr><td><a href="https://access.redhat.com/errata/RHBA-2026:107998">RHBA-2026:107998</a></td><td>New Application Stream and ubi10 container images</td><td>Bug Fix Advisory</td><td><span class="severity-pill">None</span></td><td class="products-cell">Red Hat Enterprise Linux for ARM 64, IBM z Systems, Power little endian, and x86_64</td><td>12/2/26</td><td>12/2/26</td></tr>
+              <tr><td><a href="https://access.redhat.com/errata/RHSA-2026:107991">RHSA-2026:107991</a></td><td>Important: Red Hat Advanced Cluster Management for Kubernetes v2.13.15 security update</td><td>Security Advisory</td><td><span class="severity-pill severity-important">Important</span></td><td class="products-cell">Red Hat Advanced Cluster Management for Kubernetes</td><td>12/2/26</td><td>12/2/26</td></tr>
+            </tbody></table></div>
+            <nav class="errata-pagination" aria-label="Errata result pages"><a href="#" aria-current="page">1</a><a href="#">2</a><a href="#">3</a><a href="#">4</a><a href="#">5</a><span>…</span><a href="#">1000</a><a href="#" aria-label="Next page">›</a><a href="#" aria-label="Last page">»</a><span class="pagination-label">Page</span><label class="sr-only" for="errata-page">Page number</label><input class="page-number" id="errata-page" type="number" min="1" max="1000" value="1"><span>of <a href="#">1000</a></span></nav>
+          </section>
           </section>
 
-          <button type="button" class="internal-tab" hidden>Compliance, Governance &amp; Privacy</button>
-          <section class="security-tab-panel">
+          <button type="button" class="internal-tab" hidden>Compliance</button>
+<section class="security-tab-panel">
             <div class="compliance-page" id="compliance-page">
               <header class="compliance-hero">
                 <div class="compliance-hero-copy">
@@ -5364,126 +5336,18 @@
             </div>
           </section>
 
-          <button type="button" class="internal-tab" hidden>Products, General Support &amp; Corporate Navigation</button>
-          <section class="security-tab-panel">
-            <div class="hub-panel">
-              <section class="hub-hero-band">
-                <div><p class="eyebrow">Products and support</p><h4>Products, General Support &amp; Corporate Navigation</h4><p>Find Red Hat products, subscriptions, downloads, support resources, ecosystem links, and services.</p></div>
-                <div class="hub-search-module">
-                  <div class="search-scope" aria-label="Search scope">
-                    <span>Navigation search</span>
-                    <strong>Products and support destinations</strong>
-                  </div>
-                  <label for="product-search">Find product and support destinations</label>
-                  <div class="hub-search-module-row">
-                    <input id="product-search" aria-label="Find product and support destinations" placeholder="Search RHEL, OpenShift, downloads, support cases, Lightwell..." />
-                    <rh-button type="button">Find destinations</rh-button>
-                  </div>
-                  <p class="mcp-search-note"><span>Prefer a tool?</span><a href="#">For scanners and APIs</a><span class="mcp-search-note-separator" aria-hidden="true">|</span><a href="#">Product Security MCP</a></p>
-                  <div class="search-hints" aria-label="Product search guidance">
-                    <span>Navigation only</span>
-                    <span>Use CVE or errata search for security records</span>
-                  </div>
-                </div>
-              </section>
-              <section class="offering-security-section" aria-labelledby="offering-security-title">
-                <div class="offering-security-intro">
-                  <p class="section-kicker">Security in Red Hat offerings</p>
-                  <h4 id="offering-security-title">Connect security tasks to the right Red Hat offering</h4>
-                  <p>Explore featured Red Hat offerings, then compare the broader portfolio by security workflow.</p>
-                </div>
-                <div class="offering-security-grid">
-                  <rh-card class="offering-security-card">
-                    <div class="offering-brand"><img class="official-redhat-logo" src="https://www.redhat.com/rhdc/managed-files/Logo-Red_Hat-A-Standard-RGB.svg" alt="Red Hat"><h5>Enterprise Linux</h5></div>
-                    <p>The leading enterprise Linux operating system, certified across clouds and vendors. Built-in tools help teams support compliance and increase security.</p>
-                    <a href="#">Learn more →</a>
-                  </rh-card>
-                  <rh-card class="offering-security-card">
-                    <div class="offering-brand"><img class="official-redhat-logo" src="https://www.redhat.com/rhdc/managed-files/Logo-Red_Hat-A-Standard-RGB.svg" alt="Red Hat"><h5>OpenShift</h5></div>
-                    <p>An enterprise-ready Kubernetes container platform with automated operations for hybrid cloud and multicloud deployments, including built-in policy and control capabilities.</p>
-                    <a href="#">Learn more →</a>
-                  </rh-card>
-                  <rh-card class="offering-security-card">
-                    <div class="offering-brand"><img class="official-redhat-logo" src="https://www.redhat.com/rhdc/managed-files/Logo-Red_Hat-A-Standard-RGB.svg" alt="Red Hat"><h5><span>Ansible Automation</span><span>Platform</span></h5></div>
-                    <p>A platform for consistent enterprise-wide automation that helps reduce risk from misconfiguration and manual errors with access control, logging, and auditing.</p>
-                    <a href="#">Learn more →</a>
-                  </rh-card>
-                </div>
-                <div class="offering-workflows" aria-labelledby="offering-workflows-title">
-                  <div class="offering-workflows-header">
-                    <p class="section-kicker">More Red Hat offerings</p>
-                    <h5 id="offering-workflows-title">Explore offerings by security workflow</h5>
-                    <p>Compare Red Hat products, services, and support paths by the security outcome your team needs to achieve.</p>
-                  </div>
-                  <rh-table class="workflow-rh-table">
-                  <table class="workflow-table">
-                    <thead><tr><th scope="col">Workflow</th><th scope="col">Helps teams</th><th scope="col">Related Red Hat offerings</th></tr></thead>
-                    <tbody>
-                      <tr><th scope="row">Assess and prioritize</th><td>Understand exposure, prioritize findings, and connect security data to next steps.</td><td><div class="workflow-links"><a href="#">Red Hat Lightspeed</a><a href="#">Lightwell</a><a href="#">Security Advisories</a></div></td></tr>
-                      <tr><th scope="row">Run and secure platforms</th><td>Operate supported platforms with security updates, policies, and controls.</td><td><div class="workflow-links"><a href="#">Red Hat Enterprise Linux</a><a href="#">Red Hat OpenShift</a><a href="#">Advanced Cluster Security</a></div></td></tr>
-                      <tr><th scope="row">Manage and automate</th><td>Patch, remediate, manage lifecycle, and automate repeatable security operations.</td><td><div class="workflow-links"><a href="#">Red Hat Satellite</a><a href="#">Ansible Automation Platform</a><a href="#">Advanced Cluster Management</a></div></td></tr>
-                      <tr><th scope="row">Plan and validate</th><td>Get help with architecture, implementation, training, trust, and compliance readiness.</td><td><div class="workflow-links"><a href="#">Red Hat Consulting</a><a href="#">Red Hat Training</a><a href="#">Compliance resources</a></div></td></tr>
-                    </tbody>
-                  </table>
-                  </rh-table>
-                </div>
-              </section>
-              <section class="feature-full lightwell-feature">
-                <div class="lightwell-panel">
-                  <div class="lightwell-copy">
-                    <div class="lightwell-brand"><span class="lightwell-mark" aria-hidden="true"></span><strong>Lightwell</strong></div>
-                    <h5>Secure your supply chain at scale</h5>
-                    <p>Lightwell helps teams match vulnerable open-source packages to trusted remediation intelligence, so security teams can focus on the work that matters.</p>
-                    <div class="match-card" aria-label="Lightwell package match analysis">
-                      <div class="match-ring"><div class="match-ring-inner"><strong>37%</strong><span>matched</span></div></div>
-                      <div class="match-list">
-                        <div><strong>118</strong> <span>exact package matches</span></div>
-                        <div><strong>195</strong> <span>partial package matches</span></div>
-                        <div><strong>534</strong> <span>packages without a match</span></div>
-                      </div>
-                    </div>
-                    <div class="lightwell-links">
-                      <a href="#">View match analysis →</a>
-                      <a href="#">Learn more →</a>
-                    </div>
-                  </div>
-                  <div class="lightwell-lens" aria-hidden="true">
-                    <div class="lens-glow"></div>
-                    <div class="lens-layer"></div>
-                    <div class="lens-layer"></div>
-                    <div class="lens-layer"></div>
-                    <div class="lens-layer"></div>
-                    <div class="lens-layer"></div>
-                  </div>
-                </div>
-              </section>
-              <section class="artifact-access-section">
-                <div class="artifact-access-grid">
-                  <div><p class="section-kicker">Access and manage</p><h4>Downloads, Package Context, Containers, Subscriptions, and Hybrid Cloud Console</h4><p>Access product artifacts, package context, container content, subscription management, and connected infrastructure tools.</p></div>
-                  <div class="artifact-table">
-                    <div class="artifact-row"><strong>Downloads</strong><div><h5>Product downloads</h5><p>Access installers, images, and supported product assets.</p></div><a href="#">Downloads →</a></div>
-                    <div class="artifact-row"><strong>Packages</strong><div><h5>Package context in security records</h5><p>Review affected packages, versions, and product context inside CVE or errata records.</p></div><a href="#">View package context →</a></div>
-                    <div class="artifact-row"><strong>Containers</strong><div><h5>Container content</h5><p>Find Red Hat container images and related metadata.</p></div><a href="#">Containers →</a></div>
-                    <div class="artifact-row"><strong>Manage</strong><div><h5>Subscriptions and Hybrid Cloud Console</h5><p>Manage subscriptions and connected infrastructure destinations.</p></div><div class="mini-link-list"><a href="#">Subscriptions →</a><a href="#">Hybrid Cloud Console →</a></div></div>
-                  </div>
-                </div>
-              </section>
-              <section class="feature-split">
-                <div><h4>Customer Support and Community Support</h4><p>Get official support, find troubleshooting resources, and connect with community discussions and accelerator programs.</p></div>
-                <div class="resource-tile-grid two-col">
-                  <rh-card class="resource-tile"><div><strong>Customer support</strong><h5>Support cases and troubleshooting</h5><p>Open support cases or find troubleshooting resources for product issues.</p></div><a href="#">Get support →</a></rh-card>
-                  <rh-card class="resource-tile"><div><strong>Community support</strong><h5>Discussions and Accelerator Program</h5><p>Connect with community resources and guided programs.</p></div><a href="#">Join community →</a></rh-card>
-                </div>
-              </section>
-              <section class="feature-full rhds-band-dark">
-                <div><h4>Ecosystem, Corporate Links, Industries, and Services</h4><p>Explore Red Hat ecosystem resources, industry solutions, consulting, training, and services.</p></div>
-                <div class="resource-tile-grid">
-                  <rh-card class="resource-tile"><div><strong>Ecosystem</strong><h5>Developer, Partner Connect, catalog</h5><p>Developer resources, partner destinations, and ecosystem catalog links.</p></div><a href="#">Explore ecosystem →</a></rh-card>
-                  <rh-card class="resource-tile"><div><strong>Industries</strong><h5>Automotive, financial services, healthcare, public sector</h5><p>Industry-specific solution entry points and security contexts.</p></div><a href="#">Browse industries →</a></rh-card>
-                  <rh-card class="resource-tile"><div><strong>Services</strong><h5>Consulting, TAM, services for AI, Academy</h5><p>Services, product trials, education, and account support paths.</p></div><a href="#">View services →</a></rh-card>
-                </div>
-              </section>
-            </div>
+          <button type="button" class="internal-tab" hidden>Products &amp; Solutions</button>
+<section class="security-tab-panel">
+          <article class="approach-page" aria-labelledby="approach-title">
+            <header class="approach-hero"><div class="wide approach-hero-grid"><div><p class="approach-eyebrow">Security</p><h2 id="approach-title">Red Hat product security</h2><p>Red Hat believes that everyone, everywhere, is entitled to quality information needed to mitigate security and privacy risks, as well as the access to do so. We strive to protect communities of customers, contributors, and partners from digital security threats. We believe open source principles are the best way to achieve this.</p></div><div class="security-art" aria-hidden="true"><svg viewBox="0 0 400 310"><g fill="#eee"><circle cx="200" cy="150" r="105"/><circle cx="110" cy="175" r="55"/><circle cx="285" cy="170" r="68"/></g><path fill="#fff" stroke="#ee0000" stroke-width="12" d="M200 75l75 25v70c0 55-33 92-75 111-42-19-75-56-75-111v-70z"/><path fill="#d2d2d2" d="M200 88v177c35-18 61-49 61-94v-61z"/><g fill="#ee0000" font-family="monospace" font-size="20" font-weight="700"><text x="65" y="115">1 0 1</text><text x="280" y="115">0 1</text><text x="72" y="245">0 1 0</text></g></svg></div></div></header>
+            <section class="approach-section wide"><div class="approach-intro"><h2 class="section-title">Red Hat’s security principles</h2><p class="section-lead">Our open source security principles are baked into our products, services, and support.</p></div><div class="principles"><div class="principle"><h3>Defense in depth</h3><p>Failure or compromise of a single layer or component should not compromise the system as a whole.</p></div><div class="principle"><h3>Separation of duty</h3><p>No one person, entity, or system identity should have full control or access to every element.</p></div><div class="principle"><h3>Secure by design</h3><p>Security is not an add-on, afterthought, or checklist.</p></div><div class="principle"><h3>Secure by default</h3><p>Reasonable security controls should be enabled and unnecessary services disabled.</p></div><div class="principle"><h3>Least privilege</h3><p>Access should include only the resources required for the expected task.</p></div><div class="principle"><h3>Transparency</h3><p>Security issues and data should be freely available when reasonable.</p></div><div class="principle"><h3>Understand the threat</h3><p>Effective defense considers the actual threat so appropriate responses are used.</p></div></div></section>
+            <section class="approach-section alt"><div class="wide what-grid"><div><h2 class="section-title">What we do</h2><ul class="link-list"><li><a href="https://www.redhat.com/en/red-hat-eu-cyber-resilience-act">Red Hat and the EU Cyber Resilience Act</a></li><li><a href="https://www.redhat.com/en/solutions/compliance-approach">Compliance and certification</a></li><li><a href="https://access.redhat.com/security/vulnerability-management">Incident response</a></li><li><a href="https://www.redhat.com/en/solutions/security-and-compliance-approach">Hybrid cloud security</a></li><li><a href="https://www.redhat.com/en/topics/security/red-hat-sdl">Secure software development practices</a></li><li><a href="https://www.redhat.com/en/solutions/product-pathway-security">Security in the Red Hat product pathway</a></li><li><a href="https://www.redhat.com/en/technologies/cloud-computing/openshift/security">Enhance security with Red Hat OpenShift</a></li></ul></div><div><h3 class="section-title">Additional information</h3><ul class="link-list"><li><a href="https://access.redhat.com/security/publications">Product Security publications</a></li><li><a href="https://www.redhat.com/en/blog/channel/security">Security blogs</a></li><li><a href="https://access.redhat.com/security/data">Security data</a></li><li><a href="https://access.redhat.com/security/glossary">Security glossary</a></li></ul></div></div></section>
+            <section class="approach-section wide"><div class="video-panel"><div><h2 class="section-title">Learn about Red Hat’s approach to security and compliance</h2><p>The job is never done. Video duration: 2:21</p></div><div class="video-frame"><button class="video-play" type="button" aria-label="Play the video">▶</button></div></div></section>
+            <section class="approach-section alt"><div class="wide"><div class="approach-intro"><h2 class="section-title">Security in open source software</h2></div><div class="steps"><div class="step"><h3>Upstream community leadership</h3></div><div class="step"><h3>Review, track, and select packages for release</h3></div><div class="step"><h3>Static code analysis</h3></div><div class="step"><h3>Security hardening and quality assurance testing</h3></div><div class="step"><h3>Secure distribution of digitally signed packages</h3></div><div class="step"><h3>Continuous security updates</h3></div></div></div></section>
+            <section class="approach-section wide"><div class="approach-intro"><h2 class="section-title">Security in Red Hat offerings</h2></div><div class="offerings"><rh-card class="offering"><h3 slot="header"><a href="https://access.redhat.com/products/red-hat-enterprise-linux/">Red Hat Enterprise Linux</a></h3><p>The leading enterprise Linux operating system, certified across clouds and vendors. Built-in tools help ensure compliance and increase security.</p><a slot="footer" href="https://access.redhat.com/products/red-hat-enterprise-linux/">Learn more</a></rh-card><rh-card class="offering"><h3 slot="header"><a href="https://www.redhat.com/en/technologies/cloud-computing/openshift">Red Hat OpenShift</a></h3><p>An enterprise Kubernetes platform with automated operations and built-in capabilities for security policies and controls.</p><a slot="footer" href="https://www.redhat.com/en/technologies/cloud-computing/openshift">Learn more</a></rh-card><rh-card class="offering"><h3 slot="header"><a href="https://www.redhat.com/en/technologies/management/ansible">Red Hat Ansible Automation Platform</a></h3><p>Reduce risks from misconfigurations and manual errors while integrating security into automation.</p><a slot="footer" href="https://www.redhat.com/en/technologies/management/ansible">Learn more</a></rh-card></div></section>
+            <section class="approach-section alt"><div class="wide pathway-wrap"><table class="pathway"><thead><tr><th>Design</th><th>Build</th><th>Run</th><th>Manage</th><th>Adapt</th></tr></thead><tbody><tr><td><a href="#">Red Hat Consulting</a><a href="#">Red Hat Services</a><a href="#">Red Hat Training</a></td><td><a href="#">Red Hat OpenShift Container Platform</a><a href="#">Application Services</a><a href="#">3scale API Management</a></td><td><a href="#">Red Hat Enterprise Linux</a><a href="#">RHEL CoreOS</a><a href="#">OpenStack Services on OpenShift</a></td><td><a href="#">Advanced Cluster Management</a><a href="#">Ansible Automation Platform</a><a href="#">Red Hat Satellite</a></td><td><a href="#">Red Hat Lightspeed</a><a href="#">Red Hat Security Advisories</a></td></tr></tbody></table></div></section>
+            <section class="wide approach-section"><div class="approach-cta"><h2>Learn more about Red Hat’s approach to security</h2><a class="approach-cta-link" href="https://www.redhat.com/en/contact">Talk to a Red Hatter</a></div></section>
+          </article>
           </section>
         </div>
       </div>
@@ -5832,5 +5696,5 @@
 
     });
   </script>
-</body>
+<script>document.addEventListener('DOMContentLoaded',()=>{document.querySelector('.errata-search')?.addEventListener('submit',e=>e.preventDefault());});</script></body>
 </html>
