@@ -5089,7 +5089,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 }
 .cve-focused-content .latest-cve-section{
   margin-inline:calc(50% - 50vw);
-  padding-inline:max(32px,calc((100vw - 1440px)/2 + 32px));
+  padding-inline:32px;
   padding-top:52px;
   padding-bottom:48px;
 }
@@ -5114,11 +5114,13 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 }
 .cve-focused-content .vulnerability-resource-section{
   margin-inline:calc(50% - 50vw);
-  padding:32px max(32px,calc((100vw - 1440px)/2 + 32px));
+  padding:32px;
 }
 .cve-focused-content rh-card.vulnerability-resource-card{border:0}
 @media(max-width:760px){
   .cve-focused-content .search-workspace{margin-inline:calc(50% - 50vw + 16px);padding-inline:16px}
+  .cve-focused-content .latest-cve-section{padding-inline:16px}
+  .cve-focused-content .vulnerability-resource-section{padding-inline:16px}
   .cve-focused-content .search-module-row{grid-template-columns:1fr}
   .cve-focused-content .search-module-row rh-button{width:100%}
   .cve-focused-content .search-module-row rh-button::part(button){width:100%}
