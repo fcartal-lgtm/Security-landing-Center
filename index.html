@@ -4823,7 +4823,7 @@ rh-card.offering::part(container){height:100%}
 .approach-cta h2{max-width:900px;font-size:32px;line-height:1.2;font-weight:500;margin:0}
 .approach-cta-link{min-width:168px;padding:12px 18px;text-align:center}
 /* Keep archived CVE material in source while presenting the focused first-tab experience. */
-.cve-focused-content > *:not(.search-workspace):not(.latest-cve-section){display:none!important}
+.cve-focused-content > *:not(.search-workspace):not(.journey-result):not(.latest-cve-section):not(.vulnerability-resource-section){display:none!important}
 .cve-focused-content .latest-cve-section{background:#fff;border-top:1px solid var(--rh-color-border-subtle-on-light,#d2d2d2);border-bottom:0;padding:64px 32px 72px}
 @media(max-width:620px){.cve-focused-content .latest-cve-section{padding:48px 16px 56px}}
 /* RHDS-aligned CVE listing hierarchy, matched to the approved desktop reference. */
@@ -4934,34 +4934,50 @@ rh-card.offering::part(container){height:100%}
   .cve-focused-content .latest-clear-link{align-self:flex-start}
   .cve-focused-content .latest-cve-actions{gap:18px}
 }
+rh-navigation-primary.security-navigation:not(:defined){display:flex;align-items:center;gap:18px;min-height:84px;padding-inline:max(32px,calc((100vw - 1440px)/2));color:#151515;background:#fff;border-bottom:1px solid #d2d2d2;box-shadow:0 2px 4px rgb(21 21 21/12%)}
+rh-navigation-primary.security-navigation:not(:defined)::before{content:"Red Hat";margin-right:auto;color:#151515;font-weight:700}
+rh-navigation-primary.security-navigation:not(:defined) rh-navigation-primary-item{display:block}
+rh-navigation-primary.security-navigation:not(:defined) a{display:block;padding:12px 10px;color:#151515;text-decoration:none}
+.security-navigation .nav-chevron{margin-left:6px;color:#4d4d4d;font-size:12px}
+.security-navigation .summit-mark{display:block;width:58px;height:30px}
+.security-navigation .utility-icon-link{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0}
+.security-navigation .utility-icon-link svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.vulnerability-resource-section{padding:64px 32px 80px;background:#fff}
+.vulnerability-resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+rh-card.vulnerability-resource-card{height:100%;border-top:4px solid var(--rh-color-brand-red-on-light,#ee0000)}
+.vulnerability-resource-card h4{margin:0;font-size:24px;line-height:1.25;font-weight:500}
+.vulnerability-resource-card p{font-size:16px;line-height:1.55;color:var(--rh-color-text-secondary-on-light,#4d4d4d)}
+.vulnerability-resource-card a[slot="footer"]{font-weight:700;text-decoration:none}
+.lightwell-feature{padding:44px 0;background:#1d1538}
+.lightwell-feature-card{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(260px,.55fr);gap:48px;align-items:center;padding:38px 48px;border:1px solid #6a6e73;border-radius:16px;background:#151515;color:#fff}
+.lightwell-feature-card .feature-kicker{margin:0 0 22px;font-size:16px;color:#d2d2d2}
+.lightwell-feature-card h2{margin:0;font-size:34px;line-height:1.15;font-weight:500}
+.lightwell-feature-card p{max-width:760px;margin:22px 0 28px;font-size:19px;line-height:1.5;color:#fff}
+.lightwell-feature-card a{color:#92c5f9;font-size:17px;font-weight:700;text-decoration:none}
+.lightwell-brand{display:flex;align-items:center;justify-content:center;gap:24px;font-size:54px;font-weight:300;letter-spacing:.01em}
+.lightwell-mark{position:relative;width:74px;height:74px;background:linear-gradient(135deg,#f2f2f2 0 49%,transparent 50%)}
+.lightwell-mark::after{content:"";position:absolute;right:0;bottom:0;width:42px;height:42px;background:linear-gradient(45deg,#fff 0 48%,#ee0000 52% 100%)}
+@media(max-width:900px){.vulnerability-resource-grid{grid-template-columns:1fr}.lightwell-feature-card{grid-template-columns:1fr}.lightwell-brand{justify-content:flex-start}}
+@media(max-width:620px){.vulnerability-resource-section{padding:48px 16px 56px}.lightwell-feature-card{padding:28px 24px}.lightwell-feature-card h2{font-size:28px}.lightwell-feature-card p{font-size:17px}.lightwell-brand{font-size:38px}}
 @media(max-width:900px){.approach-page .wide{width:calc(100% - 48px)}.approach-hero-grid{grid-template-columns:1fr}.what-grid,.video-panel{grid-template-columns:1fr}.principles,.steps,.offerings{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.approach-page .wide{width:calc(100% - 32px)}.approach-hero{padding:48px 0}.approach-hero h2{font-size:32px}.approach-section{padding:42px 0}.principles,.steps,.offerings{grid-template-columns:1fr}.approach-cta{align-items:flex-start;flex-direction:column}.approach-cta h2{font-size:28px}}
 </style>
 </head>
 <body>
   <a class="skip-link" href="#resource-links">Skip to main content</a>
-  <header class="portal-header">
-    <div class="portal-header-inner">
-      <nav class="portal-utility" aria-label="Customer Portal utilities">
-        <a href="#">Subscriptions</a><a href="#">Downloads</a><a href="https://console.redhat.com/">Red Hat Console</a><a href="#">Get Support</a>
-      </nav>
-      <div class="portal-main">
-        <a class="portal-brand" href="#" aria-label="Red Hat Customer Portal home">
-          <svg class="portal-hat" viewBox="0 0 96 64" aria-hidden="true"><path fill="#e00" d="M27 15c7-3 12-3 18-2l17 5 6 20c-12 8-36 9-52-1l8-11z"/><path fill="#e00" d="M9 34c9 9 25 14 42 12 15-2 25-8 33-15 3 7-1 14-10 20-13 9-34 13-52 6C10 53 2 46 3 40c0-3 2-5 6-6z"/><path fill="#151515" d="M20 32c13 8 35 10 49 2l2 6c-15 10-41 9-55-2z"/></svg>
-          <span class="portal-brand-copy">Red Hat<strong>Customer Portal</strong></span>
-        </a>
-        <nav class="portal-primary-links" aria-label="Primary navigation"><a href="#">Products</a><a href="#">Knowledge</a><a href="#">Security</a><a href="#">Support</a></nav>
-        <nav class="portal-actions" aria-label="Site tools">
-          <a class="portal-action" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><span>Search</span></a>
-          <a class="portal-action" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 4 6 4 9s-1 6-4 9M12 3c-3 3-4 6-4 9s1 6 4 9"/></svg><span>English</span></a>
-          <a class="portal-action portal-action-grid" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="5" r="1.5"/><circle cx="12" cy="5" r="1.5"/><circle cx="19" cy="5" r="1.5"/><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/><circle cx="5" cy="19" r="1.5"/><circle cx="12" cy="19" r="1.5"/><circle cx="19" cy="19" r="1.5"/></svg><span>All Red Hat</span></a>
-          <a class="portal-action" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/></svg><span>Log In</span></a>
-        </nav>
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="portal-mobile-menu">Menu</button>
-        <nav class="nav-links" id="portal-mobile-menu" aria-label="Mobile navigation"><a href="#">Products</a><a href="#">Knowledge</a><a href="#">Security</a><a href="#">Support</a><a href="#">Search</a><a href="#">English</a><a href="#">All Red Hat</a><a href="#">Log In</a></nav>
-      </div>
-    </div>
-  </header>
+  <rh-navigation-primary class="security-navigation" accessible-label="Primary navigation" color-palette="lightest" logo-label="Red Hat home">
+    <rh-navigation-primary-item><a href="#">Products <span class="nav-chevron" aria-hidden="true">⌄</span></a></rh-navigation-primary-item>
+    <rh-navigation-primary-item><a href="#">Solutions <span class="nav-chevron" aria-hidden="true">⌄</span></a></rh-navigation-primary-item>
+    <rh-navigation-primary-item><a href="#">Security <span class="nav-chevron" aria-hidden="true">⌄</span></a></rh-navigation-primary-item>
+    <rh-navigation-primary-item><a href="#">Learn <span class="nav-chevron" aria-hidden="true">⌄</span></a></rh-navigation-primary-item>
+    <rh-navigation-primary-item><a href="#">What’s new <span class="nav-chevron" aria-hidden="true">⌄</span></a></rh-navigation-primary-item>
+    <rh-navigation-primary-item slot="event"><a href="#" aria-label="Red Hat Summit"><svg class="summit-mark" viewBox="0 0 116 60" role="img" aria-hidden="true"><path fill="#e00" d="M4 5h108v42H68L58 57 48 47H4z"/><text x="58" y="20" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">Red Hat</text><text x="58" y="36" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">Summit</text></svg></a></rh-navigation-primary-item>
+    <rh-navigation-primary-item slot="links"><a href="https://console.redhat.com/">Console</a></rh-navigation-primary-item>
+    <rh-navigation-primary-item slot="links"><a href="#">Docs</a></rh-navigation-primary-item>
+    <rh-navigation-primary-item slot="links"><a href="#">Support</a></rh-navigation-primary-item>
+    <rh-navigation-primary-item slot="links"><a class="utility-icon-link" href="#" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></a></rh-navigation-primary-item>
+    <rh-navigation-primary-item slot="links"><a class="utility-icon-link" href="#" aria-label="Account"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0z"/></svg></a></rh-navigation-primary-item>
+  </rh-navigation-primary>
 
   <rh-surface color-palette="darkest">
     <header class="hero">
@@ -5209,6 +5225,28 @@ rh-card.offering::part(container){height:100%}
                     </tbody>
                   </table>
                 </rh-table>
+              </section>
+              <section class="vulnerability-resource-section" aria-label="Vulnerability services">
+                <div class="vulnerability-resource-grid">
+                  <rh-card class="vulnerability-resource-card">
+                    <h4 slot="header">Notifications</h4>
+                    <p>Receive email notifications for security updates, bug fixes, and enhancements, also known as errata.</p>
+                    <p>Manage the products and update types included in your subscriptions.</p>
+                    <a slot="footer" href="https://console.redhat.com/settings/notifications" target="_blank" rel="noopener noreferrer">Notification preferences →</a>
+                  </rh-card>
+                  <rh-card class="vulnerability-resource-card">
+                    <h4 slot="header">Report a new vulnerability</h4>
+                    <p>Suspected security vulnerabilities in a Red Hat product or service should be sent to <a href="mailto:secalert@redhat.com">secalert@redhat.com</a>.</p>
+                    <p>Your correspondence with us will be kept in the strictest confidence.</p>
+                    <a slot="footer" href="https://access.redhat.com/security/team/contact/">Contact Product Security →</a>
+                  </rh-card>
+                  <rh-card class="vulnerability-resource-card">
+                    <h4 slot="header">Report an Information Security incident</h4>
+                    <p>Incident reports should be sent to <a href="mailto:infosec@redhat.com">infosec@redhat.com</a>.</p>
+                    <p>Your correspondence with us will be kept in the strictest confidence.</p>
+                    <a slot="footer" href="mailto:infosec@redhat.com">Contact Information Security →</a>
+                  </rh-card>
+                </div>
               </section>
               <section class="security-approach" aria-labelledby="security-approach-title">
                 <div class="security-approach-intro">
@@ -5490,6 +5528,17 @@ rh-card.offering::part(container){height:100%}
           <button type="button" class="internal-tab" hidden>Products &amp; Solutions</button>
 <section class="security-tab-panel">
           <article class="approach-page" aria-labelledby="approach-title">
+            <section class="lightwell-feature" aria-labelledby="lightwell-title">
+              <div class="wide lightwell-feature-card">
+                <div>
+                  <p class="feature-kicker">Featured product</p>
+                  <h2 id="lightwell-title">Lightwell</h2>
+                  <p>Move more quickly from vulnerability discovery, to remediation, to proactive protection, with infrastructure built on trust and backed by IBM and Red Hat.</p>
+                  <a href="#">Get details on the offering →</a>
+                </div>
+                <div class="lightwell-brand" aria-label="Lightwell"><span class="lightwell-mark" aria-hidden="true"></span><span>Lightwell</span></div>
+              </div>
+            </section>
             <header class="approach-hero"><div class="wide approach-hero-grid"><div><p class="approach-eyebrow">Security</p><h2 id="approach-title">Red Hat product security</h2><p>Red Hat believes that everyone, everywhere, is entitled to quality information needed to mitigate security and privacy risks, as well as the access to do so. We strive to protect communities of customers, contributors, and partners from digital security threats. We believe open source principles are the best way to achieve this.</p></div><div class="security-art" aria-hidden="true"><svg viewBox="0 0 400 310"><g fill="#eee"><circle cx="200" cy="150" r="105"/><circle cx="110" cy="175" r="55"/><circle cx="285" cy="170" r="68"/></g><path fill="#fff" stroke="#ee0000" stroke-width="12" d="M200 75l75 25v70c0 55-33 92-75 111-42-19-75-56-75-111v-70z"/><path fill="#d2d2d2" d="M200 88v177c35-18 61-49 61-94v-61z"/><g fill="#ee0000" font-family="monospace" font-size="20" font-weight="700"><text x="65" y="115">1 0 1</text><text x="280" y="115">0 1</text><text x="72" y="245">0 1 0</text></g></svg></div></div></header>
             <section class="approach-section wide"><div class="approach-intro"><h2 class="section-title">Red Hat’s security principles</h2><p class="section-lead">Our open source security principles are baked into our products, services, and support.</p></div><div class="principles"><div class="principle"><h3>Defense in depth</h3><p>Failure or compromise of a single layer or component should not compromise the system as a whole.</p></div><div class="principle"><h3>Separation of duty</h3><p>No one person, entity, or system identity should have full control or access to every element.</p></div><div class="principle"><h3>Secure by design</h3><p>Security is not an add-on, afterthought, or checklist.</p></div><div class="principle"><h3>Secure by default</h3><p>Reasonable security controls should be enabled and unnecessary services disabled.</p></div><div class="principle"><h3>Least privilege</h3><p>Access should include only the resources required for the expected task.</p></div><div class="principle"><h3>Transparency</h3><p>Security issues and data should be freely available when reasonable.</p></div><div class="principle"><h3>Understand the threat</h3><p>Effective defense considers the actual threat so appropriate responses are used.</p></div></div></section>
             <section class="approach-section alt"><div class="wide what-grid"><div><h2 class="section-title">What we do</h2><ul class="link-list"><li><a href="https://www.redhat.com/en/red-hat-eu-cyber-resilience-act">Red Hat and the EU Cyber Resilience Act</a></li><li><a href="https://www.redhat.com/en/solutions/compliance-approach">Compliance and certification</a></li><li><a href="https://access.redhat.com/security/vulnerability-management">Incident response</a></li><li><a href="https://www.redhat.com/en/solutions/security-and-compliance-approach">Hybrid cloud security</a></li><li><a href="https://www.redhat.com/en/topics/security/red-hat-sdl">Secure software development practices</a></li><li><a href="https://www.redhat.com/en/solutions/product-pathway-security">Security in the Red Hat product pathway</a></li><li><a href="https://www.redhat.com/en/technologies/cloud-computing/openshift/security">Enhance security with Red Hat OpenShift</a></li></ul></div><div><h3 class="section-title">Additional information</h3><ul class="link-list"><li><a href="https://access.redhat.com/security/publications">Product Security publications</a></li><li><a href="https://www.redhat.com/en/blog/channel/security">Security blogs</a></li><li><a href="https://access.redhat.com/security/data">Security data</a></li><li><a href="https://access.redhat.com/security/glossary">Security glossary</a></li></ul></div></div></section>
