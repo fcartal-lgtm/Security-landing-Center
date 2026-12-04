@@ -5017,6 +5017,101 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 .vulnerability-resource-card h4{margin:0;font-size:20px;line-height:1.25;font-weight:500}
 .vulnerability-resource-card p{font-size:15px;line-height:1.5;color:var(--rh-color-text-primary-on-light,#151515)}
 .vulnerability-resource-card a[slot="footer"]{font-weight:700;text-decoration:none}
+/* Vulnerabilities tab: align the rendered body with Figma frame 5207:666. */
+.cve-focused-content .search-workspace{
+  padding:42px 32px 32px;
+  border-bottom:0;
+  background:var(--rh-color-surface-lighter,#f2f2f2);
+}
+.cve-focused-content .search-workspace h4{
+  font-size:32px;
+  line-height:1.2;
+  font-weight:500;
+  letter-spacing:-.01em;
+}
+.cve-focused-content .search-workspace p{
+  max-width:660px;
+  margin-top:22px;
+  font-size:16px;
+  line-height:1.5;
+}
+.cve-focused-content .search-module{
+  width:min(100%,852px);
+  margin-top:34px;
+  padding:30px 24px 24px;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+}
+.cve-focused-content .search-module-row{
+  grid-template-columns:minmax(0,1fr) 168px auto;
+  gap:16px;
+}
+.cve-focused-content .search-module input,
+.cve-focused-content .product-select-trigger{
+  min-height:38px;
+  height:38px;
+  padding-inline:12px;
+  border-color:var(--rh-color-border-subtle-on-light,#8a8d90);
+  border-width:1px;
+  border-bottom-color:var(--rh-color-border-strong-on-light,#4d4d4d);
+  font-size:15px;
+}
+.cve-focused-content .search-module-row rh-button::part(button){
+  min-height:38px;
+  height:38px;
+  padding-inline:18px;
+}
+.cve-focused-content .product-select-menu{
+  max-height:300px;
+  top:calc(100% + 2px);
+}
+.cve-focused-content .search-secondary-actions{
+  margin-top:18px;
+  padding-top:0;
+  border-top:0;
+}
+.cve-focused-content .search-secondary-links{gap:28px}
+.cve-focused-content .search-secondary-links a{
+  font-size:14px;
+  font-weight:400;
+  text-decoration:none;
+}
+.cve-focused-content .latest-cve-section{
+  margin-inline:calc(50% - 50vw);
+  padding-inline:max(32px,calc((100vw - 1440px)/2 + 32px));
+  padding-top:52px;
+  padding-bottom:48px;
+}
+.cve-focused-content .latest-cve-header{margin-bottom:36px}
+.cve-focused-content .latest-cve-header p{max-width:720px}
+.cve-focused-content .latest-cve-controls{margin-top:24px}
+.cve-focused-content rh-table.latest-cve-table th,
+.cve-focused-content rh-table.latest-cve-table td{padding-block:16px}
+.cve-focused-content .latest-cve-table .severity{
+  border-radius:999px;
+  padding:6px 10px;
+  font-size:13px;
+  font-weight:500;
+}
+.cve-focused-content .latest-cve-table .severity-critical{
+  background:#b80000;
+  color:#fff;
+}
+.cve-focused-content .latest-cve-table .severity-important{
+  background:#f9c642;
+  color:#5f4700;
+}
+.cve-focused-content .vulnerability-resource-section{
+  margin-inline:calc(50% - 50vw);
+  padding:32px max(32px,calc((100vw - 1440px)/2 + 32px));
+}
+.cve-focused-content rh-card.vulnerability-resource-card{border:0}
+@media(max-width:760px){
+  .cve-focused-content .search-module-row{grid-template-columns:1fr}
+  .cve-focused-content .search-module-row rh-button{width:100%}
+  .cve-focused-content .search-module-row rh-button::part(button){width:100%}
+}
 .lightwell-feature{padding:44px 0;background:#fff}
 .lightwell-feature-card{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(260px,.55fr);gap:48px;align-items:center;padding:38px 48px;border:1px solid #6a6e73;border-radius:16px;background:#151515;color:#fff}
 .lightwell-feature-card .feature-kicker{margin:0 0 22px;font-size:16px;color:#d2d2d2}
@@ -5083,7 +5178,6 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                   <h4>Red Hat CVE Database</h4>
                   <p>Search by CVE or RHSA ID. Product filters can narrow the results, but package and product names are not currently available as search terms.</p>
                   <div class="search-module">
-                    <label for="cve-search">Search</label>
                     <div class="search-module-row">
                       <input id="cve-search" aria-label="Search CVEs" placeholder="Search CVE-2026-97631 or RHSA-2026:96240..." />
                       <select aria-label="Filter CVEs by product">
@@ -5105,9 +5199,9 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                     </div>
                     <div class="search-secondary-actions">
                       <div class="search-secondary-links">
-                        <a href="https://access.redhat.com/security/security-updates/security-advisories">Security advisories ↗</a>
-                        <a href="https://access.redhat.com/security/security-updates/cve">CVE database ↗</a>
-                        <a href="https://access.redhat.com/security/vulnerabilities">Security Bulletins ↗</a>
+                        <a href="https://access.redhat.com/security/security-updates/security-advisories">Security advisories</a>
+                        <a href="https://access.redhat.com/security/security-updates/cve">CVE database</a>
+                        <a href="https://access.redhat.com/security/vulnerabilities">Security Bulletins</a>
                       </div>
                     </div>
                   </div>
