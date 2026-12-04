@@ -5019,7 +5019,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 .vulnerability-resource-card a[slot="footer"]{font-weight:700;text-decoration:none}
 /* Vulnerabilities tab: align the rendered body with Figma frame 5207:666. */
 .cve-focused-content .search-workspace{
-  margin-inline:32px;
+  margin-inline:calc(50% - 50vw + 32px);
   padding:42px 32px 32px;
   border-bottom:0;
   background:var(--rh-color-surface-lighter,#f2f2f2);
@@ -5118,7 +5118,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 }
 .cve-focused-content rh-card.vulnerability-resource-card{border:0}
 @media(max-width:760px){
-  .cve-focused-content .search-workspace{margin-inline:16px;padding-inline:16px}
+  .cve-focused-content .search-workspace{margin-inline:calc(50% - 50vw + 16px);padding-inline:16px}
   .cve-focused-content .search-module-row{grid-template-columns:1fr}
   .cve-focused-content .search-module-row rh-button{width:100%}
   .cve-focused-content .search-module-row rh-button::part(button){width:100%}
