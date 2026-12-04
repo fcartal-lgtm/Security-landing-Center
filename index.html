@@ -1294,6 +1294,27 @@
       --rh-space-md: 16px;
     }
 
+    .product-select-control {
+      position: relative;
+      min-width: 0;
+    }
+
+    .product-select-control rh-select { display: block; }
+
+    .product-select-control::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      right: 18px;
+      width: 10px;
+      height: 10px;
+      border-right: 2px solid #4d4d4d;
+      border-bottom: 2px solid #4d4d4d;
+      transform: translateY(-65%) rotate(45deg);
+      pointer-events: none;
+      z-index: 2;
+    }
+
     .search-module-row rh-button,
     .hub-search-module-row rh-button { height: 100%; }
 
@@ -5022,6 +5043,15 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                         <option value="rhel">Red Hat Enterprise Linux</option>
                         <option value="openshift">Red Hat OpenShift</option>
                         <option value="ansible">Red Hat Ansible Automation Platform</option>
+                        <option value="acm">Red Hat Advanced Cluster Management for Kubernetes</option>
+                        <option value="acs">Red Hat Advanced Cluster Security for Kubernetes</option>
+                        <option value="ceph">Red Hat Ceph Storage</option>
+                        <option value="eap">JBoss Enterprise Application Platform</option>
+                        <option value="hardened-images">Red Hat Hardened Images</option>
+                        <option value="openjdk">Red Hat builds of OpenJDK</option>
+                        <option value="openstack">Red Hat OpenStack Platform</option>
+                        <option value="quay">Red Hat Quay</option>
+                        <option value="satellite">Red Hat Satellite</option>
                       </select>
                       <rh-button type="button">Search CVEs</rh-button>
                     </div>
@@ -5613,7 +5643,10 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
             rhSelect.append(rhOption);
           });
           rhSelect.setAttribute('value', selectedValue);
-          select.replaceWith(rhSelect);
+          const wrapper = document.createElement('div');
+          wrapper.className = 'product-select-control';
+          select.replaceWith(wrapper);
+          wrapper.append(rhSelect);
         });
       }
 
