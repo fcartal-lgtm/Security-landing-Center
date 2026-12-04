@@ -4942,11 +4942,11 @@ rh-navigation-primary.security-navigation:not(:defined) a{display:block;padding:
 .security-navigation .summit-mark{display:block;width:58px;height:30px}
 .security-navigation .utility-icon-link{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0}
 .security-navigation .utility-icon-link svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.vulnerability-resource-section{padding:64px 32px 80px;background:#fff}
+.vulnerability-resource-section{padding:40px 32px;background:#f2f2f2}
 .vulnerability-resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-rh-card.vulnerability-resource-card{height:100%;border-top:4px solid var(--rh-color-brand-red-on-light,#ee0000)}
-.vulnerability-resource-card h4{margin:0;font-size:24px;line-height:1.25;font-weight:500}
-.vulnerability-resource-card p{font-size:16px;line-height:1.55;color:var(--rh-color-text-secondary-on-light,#4d4d4d)}
+rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-border-subtle-on-light,#d2d2d2);background:#fff}
+.vulnerability-resource-card h4{margin:0;font-size:20px;line-height:1.25;font-weight:500}
+.vulnerability-resource-card p{font-size:15px;line-height:1.5;color:var(--rh-color-text-primary-on-light,#151515)}
 .vulnerability-resource-card a[slot="footer"]{font-weight:700;text-decoration:none}
 .lightwell-feature{padding:44px 0;background:#fff}
 .lightwell-feature-card{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(260px,.55fr);gap:48px;align-items:center;padding:38px 48px;border:1px solid #6a6e73;border-radius:16px;background:#151515;color:#fff}
@@ -5231,20 +5231,20 @@ rh-card.vulnerability-resource-card{height:100%;border-top:4px solid var(--rh-co
                   <rh-card class="vulnerability-resource-card">
                     <h4 slot="header">Notifications</h4>
                     <p>Receive email notifications for security updates, bug fixes, and enhancements, also known as errata.</p>
-                    <p>Manage the products and update types included in your subscriptions.</p>
+                    <p>Errata notifications are controlled based on your method of subscription management.</p>
                     <a slot="footer" href="https://console.redhat.com/settings/notifications" target="_blank" rel="noopener noreferrer">Notification preferences →</a>
                   </rh-card>
                   <rh-card class="vulnerability-resource-card">
                     <h4 slot="header">Report a new vulnerability</h4>
                     <p>Suspected security vulnerabilities in a Red Hat product or service should be sent to <a href="mailto:secalert@redhat.com">secalert@redhat.com</a>.</p>
                     <p>Your correspondence with us will be kept in the strictest confidence.</p>
-                    <a slot="footer" href="https://access.redhat.com/security/team/contact/">Contact Product Security →</a>
+                    <a slot="footer" href="https://access.redhat.com/security/team/contact/">Contacting Product Security →</a>
                   </rh-card>
                   <rh-card class="vulnerability-resource-card">
                     <h4 slot="header">Report an Information Security incident</h4>
                     <p>Incident reports should be sent to <a href="mailto:infosec@redhat.com">infosec@redhat.com</a>.</p>
                     <p>Your correspondence with us will be kept in the strictest confidence.</p>
-                    <a slot="footer" href="mailto:infosec@redhat.com">Contact Information Security →</a>
+                    <a slot="footer" href="mailto:infosec@redhat.com">Contacting Information Security →</a>
                   </rh-card>
                 </div>
               </section>
