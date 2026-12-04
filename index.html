@@ -1301,8 +1301,7 @@
 
     .product-select-control rh-select { display: block; }
 
-    .product-select-control::after {
-      content: "";
+    .product-select-chevron {
       position: absolute;
       top: 50%;
       right: 18px;
@@ -5647,6 +5646,10 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
           wrapper.className = 'product-select-control';
           select.replaceWith(wrapper);
           wrapper.append(rhSelect);
+          const chevron = document.createElement('span');
+          chevron.className = 'product-select-chevron';
+          chevron.setAttribute('aria-hidden', 'true');
+          wrapper.append(chevron);
         });
       }
 
