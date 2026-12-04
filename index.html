@@ -5058,6 +5058,15 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
   border-bottom-color:var(--rh-color-border-strong-on-light,#4d4d4d);
   font-size:15px;
 }
+.cve-focused-content .search-module input{
+  min-width:0;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+.cve-focused-content .search-module input::placeholder{
+  text-overflow:ellipsis;
+}
 .cve-focused-content .search-module-row rh-button::part(button){
   min-height:38px;
   height:38px;
