@@ -1299,20 +1299,69 @@
       min-width: 0;
     }
 
-    .product-select-control rh-select { display: block; }
+    .product-select-trigger {
+      width: 100%;
+      min-height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 0 18px;
+      border: 1px solid var(--rh-color-border-subtle-on-light, #8a8d90);
+      background: #fff;
+      color: #151515;
+      font: inherit;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .product-select-trigger:focus-visible { outline: 3px solid #73bcf7; outline-offset: 2px; }
+
+    .product-select-menu {
+      position: absolute;
+      z-index: 20;
+      top: calc(100% + 4px);
+      left: 0;
+      right: 0;
+      max-height: 320px;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      border: 1px solid #8a8d90;
+      background: #fff;
+      box-shadow: 0 4px 10px rgba(21, 21, 21, .18);
+    }
+
+    .product-select-menu[hidden] { display: none; }
+
+    .product-select-option {
+      width: 100%;
+      display: block;
+      padding: 12px 16px;
+      border: 0;
+      background: #fff;
+      color: #151515;
+      font: inherit;
+      line-height: 1.35;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .product-select-option:hover,
+    .product-select-option:focus-visible { background: #f2f2f2; }
+
+    .product-select-option[aria-selected="true"] { font-weight: 600; background: #f2f2f2; }
 
     .product-select-chevron {
-      position: absolute;
-      top: 50%;
-      right: 18px;
+      flex: 0 0 auto;
       width: 10px;
       height: 10px;
       border-right: 2px solid #4d4d4d;
       border-bottom: 2px solid #4d4d4d;
-      transform: translateY(-65%) rotate(45deg);
+      transform: translateY(-3px) rotate(45deg);
       pointer-events: none;
-      z-index: 2;
     }
+
+    .product-select-trigger[aria-expanded="true"] .product-select-chevron { transform: translateY(3px) rotate(225deg); }
 
     .search-module-row rh-button,
     .hub-search-module-row rh-button { height: 100%; }
@@ -5627,31 +5676,56 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
         fallbackTabs.replaceWith(rhTabs);
       }
 
-      if (window.customElements?.get('rh-select')) {
-        document.querySelectorAll('.search-module select').forEach((select) => {
-          const rhSelect = document.createElement('rh-select');
-          rhSelect.setAttribute('accessible-label', select.getAttribute('aria-label') || 'Select an option');
-          const selectedOption = select.options[select.selectedIndex] || select.options[0];
-          const selectedValue = selectedOption?.textContent || 'All products';
-          Array.from(select.options).forEach((option) => {
-            const rhOption = document.createElement('rh-option');
-            rhOption.setAttribute('value', option.textContent);
-            rhOption.setAttribute('label', option.textContent);
-            rhOption.textContent = option.textContent;
-            rhOption.toggleAttribute('selected', option.selected);
-            rhSelect.append(rhOption);
+      document.querySelectorAll('.search-module select').forEach((select, selectIndex) => {
+        const options = Array.from(select.options);
+        const wrapper = document.createElement('div');
+        wrapper.className = 'product-select-control';
+        const trigger = document.createElement('button');
+        trigger.type = 'button';
+        trigger.className = 'product-select-trigger';
+        trigger.setAttribute('aria-expanded', 'false');
+        trigger.setAttribute('aria-haspopup', 'listbox');
+        trigger.setAttribute('aria-label', select.getAttribute('aria-label') || 'Filter by product');
+        const value = document.createElement('span');
+        value.textContent = options[select.selectedIndex]?.textContent || 'All products';
+        const chevron = document.createElement('span');
+        chevron.className = 'product-select-chevron';
+        chevron.setAttribute('aria-hidden', 'true');
+        trigger.append(value, chevron);
+        const menu = document.createElement('div');
+        menu.className = 'product-select-menu';
+        menu.id = `product-select-menu-${selectIndex}`;
+        menu.setAttribute('role', 'listbox');
+        menu.hidden = true;
+        trigger.setAttribute('aria-controls', menu.id);
+        options.forEach((option, optionIndex) => {
+          const item = document.createElement('button');
+          item.type = 'button';
+          item.className = 'product-select-option';
+          item.setAttribute('role', 'option');
+          item.setAttribute('aria-selected', String(optionIndex === select.selectedIndex));
+          item.textContent = option.textContent;
+          item.addEventListener('click', () => {
+            value.textContent = option.textContent;
+            menu.querySelectorAll('[role="option"]').forEach((entry) => entry.setAttribute('aria-selected', String(entry === item)));
+            menu.hidden = true;
+            trigger.setAttribute('aria-expanded', 'false');
+            trigger.focus();
           });
-          rhSelect.setAttribute('value', selectedValue);
-          const wrapper = document.createElement('div');
-          wrapper.className = 'product-select-control';
-          select.replaceWith(wrapper);
-          wrapper.append(rhSelect);
-          const chevron = document.createElement('span');
-          chevron.className = 'product-select-chevron';
-          chevron.setAttribute('aria-hidden', 'true');
-          wrapper.append(chevron);
+          menu.append(item);
         });
-      }
+        trigger.addEventListener('click', () => {
+          const willOpen = menu.hidden;
+          menu.hidden = !willOpen;
+          trigger.setAttribute('aria-expanded', String(willOpen));
+          if (willOpen) menu.querySelector('[aria-selected="true"]')?.scrollIntoView({ block: 'nearest' });
+        });
+        trigger.addEventListener('keydown', (event) => {
+          if (event.key === 'Escape') { menu.hidden = true; trigger.setAttribute('aria-expanded', 'false'); }
+        });
+        select.replaceWith(wrapper);
+        wrapper.append(trigger, menu);
+      });
 
       const navToggle = document.querySelector('.nav-toggle');
       const navLinks = document.querySelector('.nav-links');
