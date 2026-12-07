@@ -4817,8 +4817,8 @@ rh-card.compliance-result-card p{font-size:14px;line-height:1.45;margin-top:6px}
 /* Advisory fidelity polish */
 .errata-page{padding:40px 0 8px}
 .errata-page .page-title{font-size:24px;line-height:1.25;font-weight:500;margin:0 0 26px}
-.errata-notification{display:flex;max-width:860px;align-items:center;justify-content:space-between;gap:20px;margin:-6px 0 24px;padding:14px 16px;border:1px solid var(--rh-color-border-subtle-on-light,#c7c7c7);border-radius:var(--rh-border-radius-default,3px);background:var(--rh-color-surface-lighter,#f2f2f2)}
-.errata-notification p{margin:0;font-size:15px;line-height:1.45}
+.errata-notification{display:flex;max-width:820px;align-items:center;flex-wrap:wrap;gap:10px 16px;margin:-8px 0 22px;padding:0}
+.errata-notification p{margin:0;font-size:14px;line-height:1.4}
 .errata-notification strong{font-weight:500}
 .errata-notification rh-button{flex:0 0 auto;white-space:nowrap}
 .errata-search{display:flex;align-items:stretch;gap:16px;margin-bottom:24px}
@@ -4843,7 +4843,7 @@ rh-card.compliance-result-card p{font-size:14px;line-height:1.45;margin-top:6px}
 .errata-pagination .page-number{width:44px;height:30px;font-size:14px}
 .errata-pagination .pagination-label{margin-left:12px}
 @media(max-width:1180px){.errata-filters{grid-template-columns:repeat(3,minmax(150px,1fr)) auto}}
-@media(max-width:700px){.errata-page{padding-top:28px}.errata-notification{align-items:flex-start;flex-direction:column}.errata-search{flex-direction:column}.errata-search input{width:100%}.errata-filters{grid-template-columns:1fr 1fr;gap:10px}.errata-clear{justify-self:start}.errata-pagination{justify-content:flex-start;overflow:auto}}
+@media(max-width:700px){.errata-page{padding-top:28px}.errata-notification{align-items:center}.errata-search{flex-direction:column}.errata-search input{width:100%}.errata-filters{grid-template-columns:1fr 1fr;gap:10px}.errata-clear{justify-self:start}.errata-pagination{justify-content:flex-start;overflow:auto}}
 
 /* Advisory select alignment */
 .errata-filters{margin-bottom:64px}
@@ -5601,7 +5601,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
           <section class="errata-page" aria-labelledby="errata-title">
             <h2 id="errata-title" class="page-title">Red Hat Product Errata</h2>
             <aside class="errata-notification" aria-label="Errata notifications">
-              <p><strong>Get errata notifications.</strong> Sign in to choose which security updates, bug fixes, and enhancements you receive by email.</p>
+              <p><strong>Get errata notifications.</strong> Sign in to manage security update emails.</p>
               <rh-button variant="secondary" type="button" data-external-href="https://console.redhat.com/settings/notifications">Manage notifications</rh-button>
             </aside>
             <form class="errata-search"><label class="sr-only" for="errata-keyword">Filter by keyword</label><input id="errata-keyword" type="search" placeholder="Filter by keyword"><rh-button type="submit">Submit</rh-button></form>
