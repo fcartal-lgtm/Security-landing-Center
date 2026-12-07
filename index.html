@@ -4817,10 +4817,9 @@ rh-card.compliance-result-card p{font-size:14px;line-height:1.45;margin-top:6px}
 /* Advisory fidelity polish */
 .errata-page{padding:40px 0 8px}
 .errata-page .page-title{font-size:24px;line-height:1.25;font-weight:500;margin:0 0 26px}
-.errata-notification{display:flex;width:100%;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 20px;margin:-8px 0 22px;padding:10px 16px;border-block:1px solid var(--rh-color-border-subtle-on-light,#d2d2d2);background:var(--rh-color-surface-lighter,#f7f7f7)}
-.errata-notification p{margin:0;font-size:14px;line-height:1.4}
-.errata-notification strong{font-weight:500}
-.errata-notification rh-button{flex:0 0 auto;white-space:nowrap}
+.errata-search-toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px 32px;margin-bottom:24px}
+.errata-search-toolbar .errata-search{margin-bottom:0}
+.errata-notification-link{flex:0 0 auto;font-size:14px;white-space:nowrap}
 .errata-search{display:flex;align-items:stretch;gap:16px;margin-bottom:24px}
 .errata-search input{width:470px;height:38px;min-height:38px;border:1px solid #b8bbbe;border-bottom-color:#737679;padding:7px 10px;font-size:15px}
 .errata-search rh-button{height:38px;align-self:stretch}
@@ -4843,7 +4842,7 @@ rh-card.compliance-result-card p{font-size:14px;line-height:1.45;margin-top:6px}
 .errata-pagination .page-number{width:44px;height:30px;font-size:14px}
 .errata-pagination .pagination-label{margin-left:12px}
 @media(max-width:1180px){.errata-filters{grid-template-columns:repeat(3,minmax(150px,1fr)) auto}}
-@media(max-width:700px){.errata-page{padding-top:28px}.errata-notification{align-items:center}.errata-search{flex-direction:column}.errata-search input{width:100%}.errata-filters{grid-template-columns:1fr 1fr;gap:10px}.errata-clear{justify-self:start}.errata-pagination{justify-content:flex-start;overflow:auto}}
+@media(max-width:700px){.errata-page{padding-top:28px}.errata-search-toolbar{align-items:flex-start;flex-direction:column}.errata-search{width:100%;flex-direction:column}.errata-search input{width:100%}.errata-filters{grid-template-columns:1fr 1fr;gap:10px}.errata-clear{justify-self:start}.errata-pagination{justify-content:flex-start;overflow:auto}}
 
 /* Advisory select alignment */
 .errata-filters{margin-bottom:64px}
@@ -5600,11 +5599,10 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 <section class="security-tab-panel">
           <section class="errata-page" aria-labelledby="errata-title">
             <h2 id="errata-title" class="page-title">Red Hat Product Errata</h2>
-            <aside class="errata-notification" aria-label="Errata notifications">
-              <p><strong>Get errata notifications.</strong> Sign in to manage security update emails.</p>
-              <rh-button variant="secondary" type="button" data-external-href="https://console.redhat.com/settings/notifications">Manage notifications</rh-button>
-            </aside>
-            <form class="errata-search"><label class="sr-only" for="errata-keyword">Filter by keyword</label><input id="errata-keyword" type="search" placeholder="Filter by keyword"><rh-button type="submit">Submit</rh-button></form>
+            <div class="errata-search-toolbar">
+              <form class="errata-search"><label class="sr-only" for="errata-keyword">Filter by keyword</label><input id="errata-keyword" type="search" placeholder="Filter by keyword"><rh-button type="submit">Submit</rh-button></form>
+              <a class="errata-notification-link" href="https://console.redhat.com/settings/notifications">Notification preferences</a>
+            </div>
             <div class="errata-filters" aria-label="Filter errata">
               <label class="errata-filter"><span class="sr-only">Product</span><select><option>Product</option><option>Red Hat Enterprise Linux</option><option>Red Hat OpenShift</option><option>Red Hat Ansible Automation Platform</option></select></label>
               <label class="errata-filter"><span class="sr-only">Variant</span><select disabled><option>Variant</option></select></label>
