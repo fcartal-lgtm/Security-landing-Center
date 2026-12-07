@@ -5147,6 +5147,30 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 @media(max-width:620px){.vulnerability-resource-section{padding:48px 16px 56px}.lightwell-feature-card{padding:28px 24px}.lightwell-feature-card h2{font-size:28px}.lightwell-feature-card p{font-size:17px}.lightwell-brand{font-size:38px}}
 @media(max-width:900px){.approach-page .wide{width:calc(100% - 48px)}.approach-hero-grid{grid-template-columns:1fr}.what-grid,.video-panel{grid-template-columns:1fr}.principles,.steps,.offerings{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.approach-page .wide{width:calc(100% - 32px)}.approach-hero{padding:48px 0}.approach-hero h2{font-size:32px}.approach-section{padding:42px 0}.principles,.steps,.offerings{grid-template-columns:1fr}.approach-cta{align-items:flex-start;flex-direction:column}.approach-cta h2{font-size:28px}}
+.support-docs-page{width:min(100% - 64px,1200px);margin:0 auto;color:var(--rh-color-text-primary-on-light,#151515)}
+.support-docs-header{max-width:800px;padding:56px 0 48px}
+.support-docs-header .eyebrow{margin:0 0 12px;color:var(--rh-color-text-secondary-on-light,#4d4d4d);font-size:14px;font-weight:500;letter-spacing:.04em;text-transform:uppercase}
+.support-docs-header h2{margin:0;font-size:40px;line-height:1.15;font-weight:500}
+.support-docs-header>p:last-child{margin:20px 0 0;color:var(--rh-color-text-secondary-on-light,#4d4d4d);font-size:18px;line-height:1.55}
+.support-docs-primary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;padding:0 0 56px}
+.support-docs-section{padding:32px;border:1px solid var(--rh-color-border-subtle-on-light,#d2d2d2);border-top:4px solid var(--rh-color-brand-red-on-light,#ee0000);background:#fff}
+.support-docs-section h3,.support-docs-compliance h3,.support-docs-references h3{margin:0;font-size:28px;line-height:1.2;font-weight:500}
+.support-link-list{display:grid;gap:14px;margin:24px 0 0;padding:0;list-style:none}
+.support-link-list a{color:var(--rh-color-interactive-blue-darker,#0066cc);font-weight:500;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.support-link-list a:hover{text-decoration-thickness:2px}
+.support-docs-compliance{display:grid;grid-template-columns:minmax(220px,.65fr) minmax(0,1.35fr);gap:56px;margin-inline:calc(50% - 50vw);padding:56px max(32px,calc((100vw - 1200px)/2));background:var(--rh-color-surface-lighter,#f2f2f2)}
+.support-docs-compliance .section-kicker{margin:0 0 10px;color:var(--rh-color-text-secondary-on-light,#4d4d4d);font-size:14px;font-weight:500;text-transform:uppercase;letter-spacing:.04em}
+.support-docs-copy p{margin:0 0 18px;color:var(--rh-color-text-secondary-on-light,#4d4d4d);font-size:16px;line-height:1.6}
+.support-link-list-inline{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 32px;margin-top:28px}
+.support-docs-references{padding:56px 0 72px}
+.support-docs-section-heading{max-width:720px;margin-bottom:32px}
+.support-docs-section-heading p{margin:14px 0 0;color:var(--rh-color-text-secondary-on-light,#4d4d4d);line-height:1.55}
+.support-docs-reference-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.support-reference-group{padding:28px;border:1px solid var(--rh-color-border-subtle-on-light,#d2d2d2);background:#fff}
+.support-reference-group h4{margin:0;font-size:20px;line-height:1.3;font-weight:500}
+.support-reference-group h4 a{color:var(--rh-color-interactive-blue-darker,#0066cc)}
+.support-reference-group p{margin:16px 0 0;color:var(--rh-color-text-secondary-on-light,#4d4d4d);font-size:15px;line-height:1.55}
+@media(max-width:800px){.support-docs-page{width:calc(100% - 32px)}.support-docs-header{padding:40px 0 36px}.support-docs-header h2{font-size:32px}.support-docs-primary,.support-docs-reference-grid,.support-docs-compliance{grid-template-columns:1fr}.support-docs-compliance{gap:28px;padding-inline:16px}.support-link-list-inline{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -5672,54 +5696,16 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
             </div>
           </section>
 
-          <button type="button" class="internal-tab" hidden>Security Research, Knowledge &amp; Documentation</button>
+          <button type="button" class="internal-tab" hidden>Support &amp; Documentation</button>
           <section class="security-tab-panel">
-            <div class="hub-panel">
-              <section class="hub-hero-band">
-                <div><p class="eyebrow">Knowledge hub</p><h4>Security Research, Knowledge &amp; Documentation</h4><p>Search security topics or browse curated documentation, research, learning paths, and practical guidance.</p></div>
-                <div class="hub-search-module"><div class="search-scope" aria-label="Search scope"><span>Knowledge search</span><strong>Documentation and learning</strong></div><label for="knowledge-search">Search security knowledge</label><div class="hub-search-module-row"><input id="knowledge-search" aria-label="Search security knowledge" placeholder="Search Zero Trust, SELinux, Kubernetes security, API security..." /><rh-button type="button">Search</rh-button></div><p class="mcp-search-note"><span>Prefer a tool?</span><a href="#">For scanners and APIs</a><span class="mcp-search-note-separator" aria-hidden="true">|</span><a href="#">Product Security MCP</a></p></div>
-              </section>
-              <section class="feature-split">
-                <div><h4>Product Security Overview, Publications, Security Blog, and Security Glossary</h4><p>Core publishing and reference destinations for Red Hat Product Security.</p></div>
-                <div class="resource-tile-grid two-col">
-                  <rh-card class="resource-tile"><div><strong>Overview</strong><h5>Product Security Overview</h5><p>Learn how Red Hat Product Security organizes guidance, advisories, and practices.</p></div><a href="#">Open overview →</a></rh-card>
-                  <rh-card class="resource-tile"><div><strong>Reference</strong><h5>Publications, blog, and glossary</h5><p>Browse publications, security blog posts, and glossary definitions.</p></div><a href="#">Browse references →</a></rh-card>
-                </div>
-              </section>
-              <section class="feature-full rhds-band-light">
-                <div><h4>Security Guides &amp; Latest Knowledgebase Content</h4><p>Browse practical security guides and recent support content.</p></div>
-                <div class="updates-table" role="table" aria-label="Latest knowledgebase content">
-                  <div class="updates-table-row updates-table-head" role="row"><div role="columnheader">Content</div><div role="columnheader">Type</div><div role="columnheader">Product</div><div role="columnheader">Updated</div></div>
-                  <div class="updates-table-row" role="row"><a href="#" role="cell">Unable to checkpoint a container with TCP connection</a><span role="cell">Solution</span><span role="cell">OpenShift</span><span role="cell">4 hours ago</span></div>
-                  <div class="updates-table-row" role="row"><a href="#" role="cell">What does fixed status mean for security vulnerabilities?</a><span role="cell">Article</span><span role="cell">Multiple products</span><span role="cell">Yesterday</span></div>
-                  <div class="updates-table-row" role="row"><a href="#" role="cell">Security guide updates for RHEL</a><span role="cell">Guide</span><span role="cell">RHEL</span><span role="cell">This week</span></div>
-                </div>
-              </section>
-              <section class="feature-full">
-                <div><h4>Architecture &amp; Concept Guides</h4><p>Explore security architecture, platform protection, identity, and automation concepts.</p></div>
-                <div class="resource-tile-grid">
-                  <rh-card class="resource-tile"><div><strong>Architecture</strong><h5>Zero Trust, DevSecOps, hybrid cloud</h5><p>Architecture concepts for distributed and hybrid environments.</p></div><a href="#">Browse architecture →</a></rh-card>
-                  <rh-card class="resource-tile"><div><strong>Platform</strong><h5>Container, Kubernetes, SELinux</h5><p>Security concepts for Linux, containers, and Kubernetes.</p></div><a href="#">Browse platform guides →</a></rh-card>
-                  <rh-card class="resource-tile"><div><strong>Identity and automation</strong><h5>API security, IAM, RBAC, SPIFFE/SPIRE</h5><p>Identity, access, and automation concepts for modern systems.</p></div><a href="#">Browse identity guides →</a></rh-card>
-                </div>
-              </section>
-              <section class="feature-split rhds-band-dark">
-                <div><h4>E-Books, Reports, Media, Case Studies, and Interactive Learning</h4><p>Discover research reports, customer stories, interactive learning, webinars, and hands-on labs.</p></div>
-                <div class="resource-tile-grid two-col">
-                  <rh-card class="resource-tile"><div><strong>Reports</strong><h5>E-books, reports, and assessments</h5><p>Hybrid cloud security, Kubernetes security, open source security signals, and assessment content.</p></div><a href="#">Browse reports →</a></rh-card>
-                  <rh-card class="resource-tile"><div><strong>Learn by doing</strong><h5>Architecture Center, Learning Hub, labs, demos, webinars, Command Line Heroes, and case studies</h5><p>Hands-on labs, interactive demos, webinars, videos, podcasts, customer case studies, and guided learning paths.</p></div><a href="#">Explore learning →</a></rh-card>
-                </div>
-              </section>
-              <section class="feature-full">
-                <div class="lifecycle-training-layout">
-                  <div><p class="section-kicker">Plan and learn</p><h4>Product life cycles, security tools, and training</h4><p>Plan supported deployments, use product-specific analysis tools, and build security skills through training and certification.</p></div>
-                  <div class="lifecycle-path">
-                    <div class="lifecycle-path-row"><span class="lifecycle-number">1</span><div><h5>Check product life cycles</h5><p>Confirm support status before planning remediation, upgrades, or long-term maintenance.</p></div><a href="#">Product life cycles →</a></div>
-                    <div class="lifecycle-path-row"><span class="lifecycle-number">2</span><div><h5>Use Red Hat security tools</h5><p>Run product-specific analysis and guided tooling for security and support scenarios.</p></div><a href="#">Explore security tools →</a></div>
-                    <div class="lifecycle-path-row"><span class="lifecycle-number">3</span><div><h5>Build skills with training</h5><p>Find courses, certifications, and skill assessments for security-related Red Hat workflows.</p></div><a href="#">Training and certification →</a></div>
-                  </div>
-                </div>
-              </section>
+            <div class="support-docs-page">
+              <header class="support-docs-header"><p class="eyebrow">Security resources</p><h2>Support &amp; Documentation</h2><p>Find Red Hat product security publications, vulnerability policies, compliance guidance, lifecycle information, and security data.</p></header>
+              <div class="support-docs-primary" aria-label="Support and documentation categories">
+                <section class="support-docs-section" aria-labelledby="publications-title"><h3 id="publications-title">Publications &amp; blogs</h3><ul class="support-link-list"><li><a href="https://access.redhat.com/security/publications">Product Security Publications</a></li><li><a href="https://www.redhat.com/en/blog/channel/security">Security Blogs</a></li></ul></section>
+                <section class="support-docs-section" aria-labelledby="vulnerability-title"><h3 id="vulnerability-title">Vulnerability</h3><ul class="support-link-list"><li><a href="https://access.redhat.com/security/lifecycle-security-update-policy">Security Update Policy</a></li><li><a href="https://access.redhat.com/articles/red_hat_cna_vulnerability_disclosure_policy">Vulnerability Disclosure Policy</a></li><li><a href="https://access.redhat.com/articles/2968471">Incident response plan</a></li><li><a href="https://access.redhat.com/security/updates/classification/">Severity ratings</a></li><li><a href="https://access.redhat.com/security/vulnerability-management">Vulnerability management</a></li></ul></section>
+              </div>
+              <section class="support-docs-compliance" aria-labelledby="support-compliance-title"><div><p class="section-kicker">Security assurance</p><h3 id="support-compliance-title">Compliance</h3></div><div class="support-docs-copy"><p>The Product Security Compliance (PSC) group brings together several functions to accelerate security requirement implementation and compliance framework achievement. PSC participates in the validation phase of the Secure Development Lifecycle (SDLC) to prove successful requirement implementation.</p><p>PSC also coordinates security certification and attestation efforts across Red Hat service and product portfolios. This includes attaining security certifications across the Global Engineering portfolio to support Red Hat in all regions and sales markets.</p><p>PSC conducts critical analysis that informs security decisions across Product Security and Global Engineering by developing tools and solutions that automate security and compliance functions. This work differentiates Red Hat from other open source vendors by including requirements definitions for products and improvements in security metadata.</p><ul class="support-link-list support-link-list-inline"><li><a href="https://access.redhat.com/security/PCI_DSS_guidance">Articles on PCI DSS</a></li><li><a href="https://access.redhat.com/en/compliance">Red Hat Product Compliance Portal</a></li></ul></div></section>
+              <section class="support-docs-references" aria-labelledby="additional-resources-title"><div class="support-docs-section-heading"><h3 id="additional-resources-title">Additional security resources</h3><p>Development practices, product planning information, machine-readable security data, and reference material.</p></div><div class="support-docs-reference-grid"><article class="support-reference-group"><h4><a href="https://access.redhat.com/articles/red_hat_sdl">Secure Development Lifecycle overview</a></h4><p>Red Hat’s industry-aligned SDL practices help produce trustworthy software by hardening code and supply chain infrastructure through scanning, testing, threat models, and weakness patterns.</p><ul class="support-link-list"><li><a href="https://access.redhat.com/articles/software%20_supply_chain_security_assurance">Software supply chain assurance</a></li><li><a href="https://access.redhat.com/security_testing_sdl_practice">Secure testing process</a></li></ul></article><article class="support-reference-group"><h4>Plan and reference</h4><ul class="support-link-list"><li><a href="https://access.redhat.com/product-life-cycles/update_policies">Product Life Cycles</a></li><li><a href="http://www.redhat.com/security/data">Security data</a></li><li><a href="https://access.redhat.com/security/glossary">Security Glossary</a></li><li><a href="https://access.redhat.com/security/overview/">Product Security Overview</a></li></ul></article><article class="support-reference-group"><h4>Security data access</h4><p>Access Red Hat security data directly or through machine-readable endpoints.</p><ul class="support-link-list"><li><a href="https://security.access.redhat.com/data/">Security data files</a></li><li><a href="https://access.redhat.com/hydra/rest/securitydata">Security data API</a></li></ul></article></div></section>
             </div>
           </section>
 
@@ -5760,7 +5746,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
       const fallbackTabStrip = document.querySelector('.security-tab-strip');
       if (fallbackTabs) {
         const internalTabs = Array.from(fallbackTabs.querySelectorAll(':scope > .internal-tab'));
-        const knowledgeTab = internalTabs.find((tab) => tab.textContent.includes('Security Research'));
+        const knowledgeTab = internalTabs.find((tab) => tab.textContent.includes('Security Research') || tab.textContent.includes('Support & Documentation'));
         const productsTab = internalTabs.find((tab) => tab.textContent.includes('Products & Solutions'));
         if (knowledgeTab && productsTab) {
           const productsPanel = productsTab.nextElementSibling;
