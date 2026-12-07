@@ -4817,6 +4817,10 @@ rh-card.compliance-result-card p{font-size:14px;line-height:1.45;margin-top:6px}
 /* Advisory fidelity polish */
 .errata-page{padding:40px 0 8px}
 .errata-page .page-title{font-size:24px;line-height:1.25;font-weight:500;margin:0 0 26px}
+.errata-notification{display:block;max-width:760px;margin:-6px 0 28px}
+.errata-notification h3[slot="header"]{margin:0;font-size:18px;line-height:1.3;font-weight:500}
+.errata-notification p{margin:0;max-width:620px;font-size:15px;line-height:1.5}
+.errata-notification rh-button{white-space:nowrap}
 .errata-search{display:flex;align-items:stretch;gap:16px;margin-bottom:24px}
 .errata-search input{width:470px;height:38px;min-height:38px;border:1px solid #b8bbbe;border-bottom-color:#737679;padding:7px 10px;font-size:15px}
 .errata-search rh-button{height:38px;align-self:stretch}
@@ -5590,6 +5594,11 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 <section class="security-tab-panel">
           <section class="errata-page" aria-labelledby="errata-title">
             <h2 id="errata-title" class="page-title">Red Hat Product Errata</h2>
+            <rh-alert class="errata-notification" state="neutral" variant="inline">
+              <h3 slot="header">Get errata notifications</h3>
+              <p>Sign in to choose which Red Hat security updates, bug fixes, and enhancements you receive by email.</p>
+              <rh-button slot="actions" variant="secondary" type="button" data-external-href="https://console.redhat.com/settings/notifications">Manage notifications</rh-button>
+            </rh-alert>
             <form class="errata-search"><label class="sr-only" for="errata-keyword">Filter by keyword</label><input id="errata-keyword" type="search" placeholder="Filter by keyword"><rh-button type="submit">Submit</rh-button></form>
             <div class="errata-filters" aria-label="Filter errata">
               <label class="errata-filter"><span class="sr-only">Product</span><select><option>Product</option><option>Red Hat Enterprise Linux</option><option>Red Hat OpenShift</option><option>Red Hat Ansible Automation Platform</option></select></label>
