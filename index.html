@@ -1338,6 +1338,28 @@
       box-shadow: 0 4px 10px rgba(21, 21, 21, .18);
     }
 
+    .product-select-search-wrap {
+      position: sticky;
+      z-index: 1;
+      top: 0;
+      padding: 12px;
+      border-bottom: 1px solid var(--rh-color-border-subtle-on-light, #d2d2d2);
+      background: #fff;
+    }
+
+    .product-select-search {
+      box-sizing: border-box;
+      width: 100%;
+      min-height: 38px;
+      padding: 8px 10px;
+      border: 1px solid var(--rh-color-border-subtle-on-light, #8a8d90);
+      border-bottom-color: var(--rh-color-border-strong-on-light, #4d4d4d);
+      font: inherit;
+      font-size: 14px;
+    }
+
+    .product-select-empty { padding: 12px 16px; color: #4d4d4d; font-size: 14px; }
+
     .product-select-menu[hidden] { display: none; }
 
     .product-select-option {
@@ -5830,7 +5852,42 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
         fallbackTabs.replaceWith(rhTabs);
       }
 
+      const cveProductNames = [
+        'AWS Load Balancer Operator', 'Cert Manager support for Red Hat OpenShift', 'Cluster Observability Operator',
+        'Convert2RHEL', 'Cost Management', 'Cryostat', 'Custom Metric Autoscaler', 'DevWorkspace Operator',
+        'External DNS Operator', 'External Secrets Operator for Red Hat OpenShift', 'Gatekeeper', 'Helm CLI',
+        'JBoss Enterprise Web Server', 'Kernel Module Management', 'Kube Descheduler Operator',
+        'Logging Subsystem for Red Hat OpenShift', 'Logical Volume Manager Storage', 'Migration Toolkit for Applications',
+        'Migration Toolkit for Virtualization', 'Multicluster Global Hub', 'Network Observability',
+        'OpenShift API for Data Protection', 'OpenShift Compliance Operator', 'OpenShift File Integrity Operator',
+        'OpenShift Security Profiles Operator', 'Red Hat 3scale API Management Platform', 'Red Hat AI Inference Server',
+        'Red Hat AMQ Broker', 'Red Hat AMQ Streams', 'Red Hat Ansible Automation Platform', 'Red Hat Build of Apache Camel',
+        'Red Hat Build of Podman Desktop', 'Red Hat Build of Quarkus', 'Red Hat Certificate System', 'Red Hat CloudForms',
+        'Red Hat Connectivity Link', 'Red Hat Container Native Virtualization', 'Red Hat Developer Hub',
+        'Red Hat Developer Tools', 'Red Hat Directory Server', 'Red Hat Discovery', 'Red Hat Edge Manager',
+        'Red Hat Enterprise Linux AI', 'Red Hat Fuse', 'Red Hat Gluster Storage', 'Red Hat Integration',
+        'Red Hat JBoss Core Services', 'Red Hat JBoss Data Grid', 'Red Hat JBoss Middleware',
+        'Red Hat Lightspeed for Runtimes', 'Red Hat Migration Toolkit', 'Red Hat OpenShift AI',
+        'Red Hat OpenShift Application Runtimes', 'Red Hat OpenShift Builds', 'Red Hat OpenShift Container Platform',
+        'Red Hat OpenShift Data Foundation', 'Red Hat OpenShift Dev Spaces', 'Red Hat OpenShift GitOps',
+        'Red Hat OpenShift Lightspeed', 'Red Hat OpenShift Pipelines', 'Red Hat OpenShift Service Mesh',
+        'Red Hat OpenShift Serverless', 'Red Hat OpenShift Virtualization', 'Red Hat OpenShift for Windows Containers',
+        'Red Hat OpenStack Services on OpenShift', 'Red Hat Quay', 'Red Hat Service Interconnect',
+        'Red Hat Single Sign-On', 'Red Hat Software Collections', 'Red Hat Trusted Application Pipeline',
+        'Red Hat Trusted Artifact Signer', 'Red Hat Update Infrastructure', 'Red Hat Virtualization',
+        'Red Hat build of Keycloak', 'Red Hat builds of OpenJDK', 'mirror registry for Red Hat OpenShift',
+        'multicluster engine for Kubernetes', '.NET on Red Hat Enterprise Linux'
+      ];
+
       document.querySelectorAll('.search-module select').forEach((select, selectIndex) => {
+        const existingProductNames = new Set(Array.from(select.options, option => option.textContent.trim().toLowerCase()));
+        cveProductNames.forEach((productName) => {
+          if (existingProductNames.has(productName.toLowerCase())) return;
+          const option = document.createElement('option');
+          option.value = productName.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+          option.textContent = productName;
+          select.append(option);
+        });
         const options = Array.from(select.options);
         const wrapper = document.createElement('div');
         wrapper.className = 'product-select-control';
@@ -5852,6 +5909,15 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
         menu.setAttribute('role', 'listbox');
         menu.hidden = true;
         trigger.setAttribute('aria-controls', menu.id);
+        const searchWrap = document.createElement('div');
+        searchWrap.className = 'product-select-search-wrap';
+        const searchInput = document.createElement('input');
+        searchInput.type = 'search';
+        searchInput.className = 'product-select-search';
+        searchInput.placeholder = 'Search products';
+        searchInput.setAttribute('aria-label', 'Search products');
+        searchWrap.append(searchInput);
+        menu.append(searchWrap);
         options.forEach((option, optionIndex) => {
           const item = document.createElement('button');
           item.type = 'button';
@@ -5868,11 +5934,29 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
           });
           menu.append(item);
         });
+        const emptyMessage = document.createElement('div');
+        emptyMessage.className = 'product-select-empty';
+        emptyMessage.textContent = 'No products found';
+        emptyMessage.hidden = true;
+        menu.append(emptyMessage);
+        searchInput.addEventListener('input', () => {
+          const query = searchInput.value.trim().toLowerCase();
+          let visibleCount = 0;
+          menu.querySelectorAll('.product-select-option').forEach((entry) => {
+            const matches = entry.textContent.toLowerCase().includes(query);
+            entry.hidden = !matches;
+            if (matches) visibleCount += 1;
+          });
+          emptyMessage.hidden = visibleCount !== 0;
+        });
         trigger.addEventListener('click', () => {
           const willOpen = menu.hidden;
           menu.hidden = !willOpen;
           trigger.setAttribute('aria-expanded', String(willOpen));
-          if (willOpen) menu.querySelector('[aria-selected="true"]')?.scrollIntoView({ block: 'nearest' });
+          if (willOpen) {
+            searchInput.focus();
+            menu.scrollTop = 0;
+          }
         });
         trigger.addEventListener('keydown', (event) => {
           if (event.key === 'Escape') { menu.hidden = true; trigger.setAttribute('aria-expanded', 'false'); }
