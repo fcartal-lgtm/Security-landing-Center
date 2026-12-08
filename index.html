@@ -4194,15 +4194,15 @@
     .connected-advisories > p { margin: 0 0 16px; font-size: 16px; line-height: 24px; }
     .advisory-choice-list { display: grid; gap: 12px; }
     rh-card.advisory-choice { display: block; }
-    rh-card.advisory-choice::part(container) { box-sizing: border-box; display: grid; grid-template-columns: minmax(240px,.7fr) minmax(460px,1.3fr) auto; gap: 20px; align-items: center; width: 100%; min-height: 134px; padding: 32px; border-color: var(--rhds-border); border-left: 1px solid var(--rhds-border); box-shadow: none; }
+    rh-card.advisory-choice::part(container) { box-sizing: border-box; display: grid; grid-template-columns: minmax(240px,.7fr) minmax(0,1.3fr) auto; gap: 20px; align-items: center; width: 100%; min-height: 134px; padding: 32px; border-color: var(--rhds-border); border-left: 1px solid var(--rhds-border); box-shadow: none; }
     rh-card.advisory-choice::part(header),
     rh-card.advisory-choice::part(body),
     rh-card.advisory-choice::part(footer) { margin: 0; padding: 0; }
     rh-card.advisory-choice h6 { margin: 0 0 8px; font-size: 18px; font-weight: 500; line-height: 27px; }
     rh-card.advisory-choice p { margin: 0; color: var(--rh-color-text-primary-on-light, #151515); font-size: 16px; line-height: 24px; }
-    .advisory-choice-meta { display: grid; grid-template-columns: repeat(3, minmax(110px, 1fr)); gap: 12px 20px; }
-    .advisory-choice-meta span { font-size: 14px; }
-    .advisory-choice-meta strong { display: block; color: var(--rh-color-text-primary-on-light, #151515); }
+    .advisory-choice-meta { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 20px; width: 100%; min-width: 0; }
+    .advisory-choice-meta span { min-width: 0; font-size: 14px; }
+    .advisory-choice-meta strong { display: block; overflow-wrap: anywhere; color: var(--rh-color-text-primary-on-light, #151515); }
     .lightspeed-inline-callout { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 16px; align-items: center; margin-top: 12px; padding: 16px 18px; border: 1px solid var(--rhds-border); border-radius: var(--rhds-radius); background: var(--rhds-surface-subtle); color: var(--rh-color-text-primary-on-light, #151515); }
     .lightspeed-inline-icon { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--rhds-border); border-radius: 50%; color: var(--rh-color-icon-subtle, #4d4d4d); background: var(--rhds-surface); }
     .lightspeed-inline-icon svg { width: 20px; height: 20px; }
