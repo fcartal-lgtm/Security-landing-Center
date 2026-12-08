@@ -4143,14 +4143,12 @@
     .connected-result-panel {
       display: block;
       overflow: hidden;
-      border: 1px solid var(--rhds-border);
-      border-left: 4px solid var(--rh-color-status-danger, #b1380b);
-      background: var(--rhds-surface);
-      box-shadow: var(--rhds-shadow-sm);
     }
+    .connected-result-panel::part(container) { padding: 0; border-color: var(--rhds-border); border-left: 4px solid var(--rh-color-status-danger, #b1380b); box-shadow: var(--rhds-shadow-sm); }
 
     .connected-cve-summary { padding: 28px 32px 24px; }
-    .connected-cve-summary h5 { margin: 8px 0 10px; font-size: var(--type-subsection); }
+    .connected-cve-heading { display: block; padding: 28px 32px 0; }
+    .connected-cve-heading h5 { margin: 8px 0 10px; font-size: var(--type-subsection); }
     .connected-cve-summary > p { max-width: 850px; margin: 0; line-height: 1.5; }
     .connected-cve-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 18px; }
     .connected-cve-actions strong { font-size: 14px; }
@@ -4158,18 +4156,17 @@
     .connected-result-meta div { display: grid; gap: 5px; }
     .connected-result-meta dt { color: var(--rh-color-text-secondary-on-light, #4d4d4d); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
     .connected-result-meta dd { margin: 0; font-weight: 700; }
-    .connected-advisories { padding: 24px 32px 28px; border-top: 1px solid var(--rhds-border); background: var(--rhds-surface-subtle); }
+    rh-surface.connected-advisories { display: block; padding: 24px 32px 28px; border-top: 1px solid var(--rhds-border); }
     .connected-advisories-header { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; margin-bottom: 14px; }
     .connected-advisories-header h5 { margin: 0; font-size: var(--type-subsection); }
     .connected-advisories-header span { font-size: 14px; font-weight: 700; }
     .connected-advisories > p { margin: 0 0 18px; }
     .advisory-choice-list { display: grid; gap: 12px; }
-    .advisory-choice { display: grid; grid-template-columns: minmax(220px, .8fr) minmax(220px, 1fr) auto; gap: 20px; align-items: center; padding: 18px 20px; border: 1px solid var(--rhds-border); border-left: 4px solid var(--rh-color-brand-red-on-light, #ee0000); background: #fff; }
-    .advisory-choice h6 { margin: 0 0 5px; font-size: 18px; }
-    .advisory-choice p { margin: 0; color: var(--rh-color-text-secondary-on-light, #4d4d4d); font-size: 14px; line-height: 1.4; }
-    .advisory-choice-meta { display: flex; flex-wrap: wrap; gap: 8px 20px; }
-    .advisory-choice-meta span { font-size: 14px; }
-    .advisory-choice-meta strong { display: block; color: var(--rh-color-text-primary-on-light, #151515); }
+    rh-card.advisory-choice { display: block; }
+    rh-card.advisory-choice::part(container) { min-height: 0; border-color: var(--rhds-border); box-shadow: none; }
+    rh-card.advisory-choice h6 { margin: 0; font-size: 18px; line-height: 1.35; }
+    rh-card.advisory-choice p { margin: 0; color: var(--rh-color-text-secondary-on-light, #4d4d4d); font-size: 14px; line-height: 1.5; }
+    rh-card.advisory-choice rh-cta { display: inline-block; }
     .lightspeed-inline-callout { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 16px; align-items: center; margin-top: 12px; padding: 16px 18px; border: 1px solid var(--rhds-border); border-radius: var(--rhds-radius); background: var(--rhds-surface-subtle); color: var(--rh-color-text-primary-on-light, #151515); }
     .lightspeed-inline-icon { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--rhds-border); border-radius: 50%; color: var(--rh-color-icon-subtle, #4d4d4d); background: var(--rhds-surface); }
     .lightspeed-inline-icon svg { width: 20px; height: 20px; }
@@ -4654,10 +4651,10 @@
 
       .related-cve-list li { grid-template-columns: 1fr; gap: 8px; }
 
+      .connected-cve-heading,
       .connected-cve-summary,
       .connected-advisories { padding: 24px; }
       .connected-advisories-header { align-items: flex-start; flex-direction: column; gap: 6px; }
-      .advisory-choice { grid-template-columns: 1fr; gap: 12px; }
       .lightspeed-inline-callout { grid-template-columns: auto 1fr; }
       .lightspeed-inline-callout rh-button { grid-column: 1 / -1; }
       .update-option-grid { grid-template-columns: 1fr; }
@@ -5282,35 +5279,40 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                   </aside>
                 </section>
                 <rh-card class="connected-result-panel">
-                  <div class="connected-cve-summary">
-                    <div class="journey-result-severity"><span class="journey-result-severity-label">Red Hat severity</span><span class="severity severity-critical">Critical</span></div>
+                  <div class="connected-cve-heading" slot="header">
+                    <div class="journey-result-severity">
+                      <span class="journey-result-severity-label">Red Hat severity</span>
+                      <rh-tag color="red" size="compact">Critical</rh-tag>
+                    </div>
                     <h5>CVE-2026-97631: TianoCore edk2 firmware vulnerability</h5>
+                  </div>
+                  <div class="connected-cve-summary">
                     <p>Read Red Hat’s complete public assessment, including affected products, packages, and resolution guidance.</p>
                     <div class="connected-cve-actions">
-                      <rh-button variant="secondary" type="button" data-external-href="https://access.redhat.com/security/cve/cve-2026-97631">Open CVE details</rh-button>
+                      <rh-cta variant="secondary" href="https://access.redhat.com/security/cve/cve-2026-97631">Open CVE details</rh-cta>
                       <strong>Fixes are available in 2 advisories</strong>
                     </div>
-                  <dl class="connected-result-meta">
-                    <div><dt>Affected product</dt><dd>Red Hat Enterprise Linux</dd></div>
-                    <div><dt>Affected package</dt><dd>edk2</dd></div>
-                  </dl>
+                    <dl class="connected-result-meta">
+                      <div><dt>Affected product</dt><dd>Red Hat Enterprise Linux</dd></div>
+                      <div><dt>Affected package</dt><dd>edk2</dd></div>
+                    </dl>
                   </div>
-                  <div class="connected-advisories" aria-labelledby="available-advisories-title">
+                  <rh-surface class="connected-advisories" color-palette="lighter" aria-labelledby="available-advisories-title">
                     <div class="connected-advisories-header"><h5 id="available-advisories-title">Available advisories</h5><span>2 fixes available</span></div>
                     <p>Choose the advisory that matches your RHEL release stream and system architecture.</p>
                     <div class="advisory-choice-list">
-                      <article class="advisory-choice">
-                        <div><h6>RHSA-2026:96240</h6><p>Critical edk2 security update</p></div>
-                        <div class="advisory-choice-meta"><span>Product<strong>RHEL 10.2 EUS</strong></span><span>Architecture<strong>x86_64</strong></span></div>
-                        <rh-button type="button" variant="tertiary" data-external-href="https://access.redhat.com/errata/RHSA-2026:96240">Open advisory</rh-button>
-                      </article>
-                      <article class="advisory-choice">
-                        <div><h6>RHSA-2026:100687</h6><p>Critical edk2 security update</p></div>
-                        <div class="advisory-choice-meta"><span>Product<strong>RHEL 10</strong></span><span>Architectures<strong>x86_64, aarch64, ppc64le, s390x</strong></span></div>
-                        <rh-button type="button" variant="tertiary" data-external-href="https://access.redhat.com/errata/RHSA-2026:100687">Open advisory</rh-button>
-                      </article>
+                      <rh-card class="advisory-choice" color-palette="lightest">
+                        <h6 slot="header">RHSA-2026:96240</h6>
+                        <p>Critical edk2 security update</p>
+                        <rh-cta slot="footer" href="https://access.redhat.com/errata/RHSA-2026:96240">Open advisory</rh-cta>
+                      </rh-card>
+                      <rh-card class="advisory-choice" color-palette="lightest">
+                        <h6 slot="header">RHSA-2026:100687</h6>
+                        <p>Critical edk2 security update</p>
+                        <rh-cta slot="footer" href="https://access.redhat.com/errata/RHSA-2026:100687">Open advisory</rh-cta>
+                      </rh-card>
                     </div>
-                  </div>
+                  </rh-surface>
                 </rh-card>
               </section>
               <section class="journey-detail" id="journey-cve-detail" hidden aria-labelledby="journey-detail-title" tabindex="-1">
