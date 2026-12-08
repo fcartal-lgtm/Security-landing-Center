@@ -4198,12 +4198,12 @@
     rh-card.advisory-choice::part(header),
     rh-card.advisory-choice::part(body),
     rh-card.advisory-choice::part(footer) { margin: 0; padding: 0; }
-    rh-card.advisory-choice h6 { margin: 0 0 8px; font-size: 18px; font-weight: 500; line-height: 27px; }
-    rh-card.advisory-choice p { margin: 0; color: var(--rh-color-text-primary-on-light, #151515); font-size: 16px; line-height: 24px; }
+    rh-card.advisory-choice h6 { margin: 0 0 6px; font-size: var(--rh-font-size-body-text-md, 1rem); font-weight: 500; line-height: 1.5; }
+    rh-card.advisory-choice p { margin: 0; color: var(--rh-color-text-primary-on-light, #151515); font-size: var(--rh-font-size-body-text-sm, .875rem); line-height: 1.5; }
     .advisory-choice-meta { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 20px; width: 100%; min-width: 0; }
-    .advisory-choice-meta span { min-width: 0; font-size: 14px; }
-    .advisory-choice-meta strong { display: block; overflow-wrap: anywhere; color: var(--rh-color-text-primary-on-light, #151515); }
-    .advisory-architecture-more { display: inline-block; margin-top: 4px; color: var(--rh-color-interactive-blue-darker, #0066cc); font-size: 13px; font-weight: 400; line-height: 1.35; text-decoration: none; }
+    .advisory-choice-meta span { min-width: 0; font-size: var(--rh-font-size-body-text-sm, .875rem); line-height: 1.5; }
+    .advisory-choice-meta strong { display: block; overflow-wrap: anywhere; color: var(--rh-color-text-primary-on-light, #151515); font-size: inherit; font-weight: 600; }
+    .advisory-architecture-more { display: inline-block; margin-top: 4px; color: var(--rh-color-interactive-blue-darker, #0066cc); font-size: var(--rh-font-size-body-text-sm, .875rem); font-weight: 400; line-height: 1.5; text-decoration: none; }
     .advisory-architecture-more:hover { text-decoration: underline; text-underline-offset: .18em; }
     .lightspeed-inline-callout { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 16px; align-items: center; margin-top: 12px; padding: 16px 18px; border: 1px solid var(--rhds-border); border-radius: var(--rhds-radius); background: var(--rhds-surface-subtle); color: var(--rh-color-text-primary-on-light, #151515); }
     .lightspeed-inline-icon { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--rhds-border); border-radius: 50%; color: var(--rh-color-icon-subtle, #4d4d4d); background: var(--rhds-surface); }
@@ -5363,12 +5363,12 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                     <div class="advisory-choice-list">
                       <rh-card class="advisory-choice" color-palette="lightest">
                         <div slot="header"><h6>RHSA-2026:96240</h6><p>Critical edk2 security update</p></div>
-                        <div class="advisory-choice-meta"><span>Product<strong>RHEL 10.2 EUS</strong></span><span>Architecture<strong>x86_64</strong></span><span>Fix availability<strong>Available · November 12, 2026</strong></span></div>
+                        <div class="advisory-choice-meta"><span>Product<strong>RHEL 10.2 EUS</strong></span><span>Architectures<strong>x86_64</strong></span><span>Fix availability<strong>Available · November 12, 2026</strong></span></div>
                       <rh-button slot="footer" variant="secondary" type="button" data-external-href="https://access.redhat.com/errata/RHSA-2026:96240">Open advisory</rh-button>
                       </rh-card>
                       <rh-card class="advisory-choice" color-palette="lightest">
                         <div slot="header"><h6>RHSA-2026:100687</h6><p>Critical edk2 security update</p></div>
-                        <div class="advisory-choice-meta"><span>Product<strong>RHEL 10</strong></span><span>Architectures<strong>x86_64, aarch64, ppc64le</strong><a class="advisory-architecture-more" href="https://access.redhat.com/errata/RHSA-2026:100687" target="_blank" rel="noopener noreferrer" aria-label="View all 40 architectures for RHSA-2026:100687">View all 40 architectures</a></span><span>Fix availability<strong>Available · November 18, 2026</strong></span></div>
+                        <div class="advisory-choice-meta"><span>Product<strong>RHEL 10</strong></span><span>Architectures<strong>x86_64, aarch64, ppc64le</strong><a class="advisory-architecture-more" href="https://access.redhat.com/errata/RHSA-2026:100687" target="_blank" rel="noopener noreferrer" aria-label="View all 4 architectures for RHSA-2026:100687">View all 4 architectures</a></span><span>Fix availability<strong>Available · November 18, 2026</strong></span></div>
                       <rh-button slot="footer" variant="secondary" type="button" data-external-href="https://access.redhat.com/errata/RHSA-2026:100687">Open advisory</rh-button>
                       </rh-card>
                     </div>
