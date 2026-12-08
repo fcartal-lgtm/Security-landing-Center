@@ -4108,6 +4108,8 @@
       border-bottom: 1px solid var(--rhds-border);
     }
 
+    .journey-result { border-bottom: 0; }
+
     .journey-result[hidden],
     .journey-detail[hidden] {
       display: none;
@@ -5123,8 +5125,8 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
   text-decoration:none;
 }
 .cve-focused-content .latest-cve-section{
-  margin-inline:calc(50% - 50vw);
-  padding-inline:32px;
+  margin-inline:0;
+  padding-inline:0;
   padding-top:52px;
   padding-bottom:48px;
 }
@@ -5154,7 +5156,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 .cve-focused-content rh-card.vulnerability-resource-card{border:0}
 @media(max-width:760px){
   .cve-focused-content .search-workspace{margin-inline:calc(50% - 50vw + 16px);padding-inline:16px}
-  .cve-focused-content .latest-cve-section{padding-inline:16px}
+  .cve-focused-content .latest-cve-section{padding-inline:0}
   .cve-focused-content .vulnerability-resource-section{padding-inline:16px}
   .cve-focused-content .search-module-row{grid-template-columns:1fr}
   .cve-focused-content .search-module-row rh-button{width:100%}
