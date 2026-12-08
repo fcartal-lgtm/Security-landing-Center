@@ -5125,8 +5125,8 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
   text-decoration:none;
 }
 .cve-focused-content .latest-cve-section{
-  margin-inline:0;
-  padding-inline:0;
+  margin-inline:calc(50% - 50vw);
+  padding-inline:32px;
   padding-top:52px;
   padding-bottom:48px;
 }
@@ -5156,11 +5156,23 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 .cve-focused-content rh-card.vulnerability-resource-card{border:0}
 @media(max-width:760px){
   .cve-focused-content .search-workspace{margin-inline:calc(50% - 50vw + 16px);padding-inline:16px}
-  .cve-focused-content .latest-cve-section{padding-inline:0}
+  .cve-focused-content .latest-cve-section{padding-inline:16px}
   .cve-focused-content .vulnerability-resource-section{padding-inline:16px}
   .cve-focused-content .search-module-row{grid-template-columns:1fr}
   .cve-focused-content .search-module-row rh-button{width:100%}
   .cve-focused-content .search-module-row rh-button::part(button){width:100%}
+}
+
+/* Keep the three primary Vulnerabilities sections on the same 32px page grid. */
+.cve-focused-content .journey-result {
+  margin-inline: calc(50% - 50vw + 32px);
+  border-bottom: 0 !important;
+}
+
+@media (max-width: 760px) {
+  .cve-focused-content .journey-result {
+    margin-inline: calc(50% - 50vw + 16px);
+  }
 }
 .lightwell-feature{padding:44px 0;background:#fff}
 .lightwell-feature-card{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(260px,.55fr);gap:48px;align-items:center;padding:38px 48px;border:1px solid #6a6e73;border-radius:16px;background:#151515;color:#fff}
