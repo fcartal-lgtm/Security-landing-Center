@@ -5165,13 +5165,14 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 
 /* Keep the three primary Vulnerabilities sections on the same 32px page grid. */
 .cve-focused-content .journey-result {
-  margin-inline: calc(50% - 50vw + 32px);
+  margin-inline: calc(50% - 50vw);
+  padding-inline: 32px;
   border-bottom: 0 !important;
 }
 
 @media (max-width: 760px) {
   .cve-focused-content .journey-result {
-    margin-inline: calc(50% - 50vw + 16px);
+    padding-inline: 16px;
   }
 }
 .lightwell-feature{padding:44px 0;background:#fff}
