@@ -4953,7 +4953,7 @@ rh-card.offering::part(container){height:100%}
 .approach-cta h2{max-width:900px;font-size:32px;line-height:1.2;font-weight:500;margin:0}
 .approach-cta-link{min-width:168px;padding:12px 18px;text-align:center}
 /* Keep archived CVE material in source while presenting the focused first-tab experience. */
-.cve-focused-content > *:not(.search-workspace):not(.journey-result):not(.latest-cve-section):not(.vulnerability-resource-section){display:none!important}
+.cve-focused-content > *:not(.vulnerability-lightspeed-section):not(.search-workspace):not(.journey-result):not(.latest-cve-section):not(.vulnerability-resource-section):not(.vulnerability-lightwell-section){display:none!important}
 .cve-focused-content .latest-cve-section{background:#fff;border-top:0;border-bottom:0;padding:64px 32px 72px}
 @media(max-width:620px){.cve-focused-content .latest-cve-section{padding:48px 16px 56px}}
 /* RHDS-aligned CVE listing hierarchy, matched to the approved desktop reference. */
@@ -5144,10 +5144,21 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 }
 .cve-focused-content .search-secondary-links{gap:28px}
 .cve-focused-content .search-secondary-links a{
+  display:inline-flex;
+  align-items:center;
+  min-height:24px;
   font-size:14px;
   font-weight:400;
+  line-height:1.5;
   text-decoration:none;
+  white-space:nowrap;
 }
+.cve-focused-content .vulnerability-lightspeed-section{
+  margin-inline:calc(50% - 50vw);
+  padding:40px 32px 0;
+  background:var(--rh-color-surface-lightest,#fff);
+}
+.cve-focused-content .vulnerability-lightspeed-section .lightspeed-result-banner{margin:0}
 .cve-focused-content .latest-cve-section{
   margin-inline:calc(50% - 50vw);
   padding-inline:32px;
@@ -5178,10 +5189,17 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
   padding:32px;
 }
 .cve-focused-content rh-card.vulnerability-resource-card{border:0}
+.cve-focused-content .vulnerability-lightwell-section{
+  margin-inline:calc(50% - 50vw);
+  padding:44px 32px;
+}
+.cve-focused-content .vulnerability-lightwell-section .wide{width:100%;margin-inline:auto}
 @media(max-width:760px){
+  .cve-focused-content .vulnerability-lightspeed-section{padding:32px 16px 0}
   .cve-focused-content .search-workspace{margin-inline:calc(50% - 50vw + 16px);padding-inline:16px}
   .cve-focused-content .latest-cve-section{padding-inline:16px}
   .cve-focused-content .vulnerability-resource-section{padding-inline:16px}
+  .cve-focused-content .vulnerability-lightwell-section{padding:32px 16px}
   .cve-focused-content .search-module-row{grid-template-columns:1fr}
   .cve-focused-content .search-module-row rh-button{width:100%}
   .cve-focused-content .search-module-row rh-button::part(button){width:100%}
@@ -5411,6 +5429,13 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                 <h3>Vulnerabilities &amp; Incident Management</h3>
                 <p>Each section below maps directly to one vulnerability and incident management content group.</p>
               </div>
+              <section class="vulnerability-lightspeed-section" aria-labelledby="vulnerability-lightspeed-title">
+                <aside class="lightspeed-result-banner">
+                  <span class="lightspeed-result-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M5 16h17M17 10l6 6-6 6M9 7l2 4M5 10l4 2M9 25l2-4M5 22l4-2" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                  <div class="lightspeed-result-content"><h5 id="vulnerability-lightspeed-title">Check whether your systems are affected</h5><p>Continue to Red Hat Lightspeed to compare vulnerabilities with systems registered to your organization.</p><small>Sign-in is required.</small></div>
+                  <rh-button data-action="sign-in" type="button" data-external-href="https://console.redhat.com/insights/vulnerability">Check systems in Lightspeed</rh-button>
+                </aside>
+              </section>
               <section class="search-workspace">
                 <div>
                   <h4>Red Hat CVE Database</h4>
@@ -5612,15 +5637,6 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                     <h4>Latest CVE Listings</h4>
                     <p>Review recent vulnerabilities by severity, affected product, status, and update timing before moving into remediation or deeper analysis.</p>
                   </div>
-                  <div class="latest-cve-controls" aria-label="Filter latest CVE listings">
-                    <label class="latest-cve-filter"><span class="sr-only">Severity</span>
-                      <select data-cve-filter="severity"><option value="all">Severities</option><option value="critical">Critical</option><option value="important">Important</option></select>
-                    </label>
-                    <label class="latest-cve-filter"><span class="sr-only">Product</span>
-                      <select data-cve-filter="product"><option value="all">Product</option><option value="rhel">RHEL</option><option value="openshift">OpenShift</option></select>
-                    </label>
-                    <button class="latest-clear-link" type="button" data-clear-cve-filters>Clear all</button>
-                  </div>
                   <div class="latest-cve-actions">
                     <a href="#">View all CVEs</a>
                     <a href="#">Export data</a>
@@ -5659,6 +5675,12 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                     <a slot="footer" href="mailto:infosec@redhat.com">Contacting Information Security →</a>
                   </rh-card>
                 </div>
+              </section>
+              <section class="lightwell-feature portfolio-lightwell vulnerability-lightwell-section" aria-labelledby="portfolio-lightwell-title">
+                <rh-surface color-palette="darkest" class="wide lightwell-feature-card">
+                  <div class="lightwell-copy"><p class="feature-kicker">Featured offering</p><h2 id="portfolio-lightwell-title">Move from vulnerability discovery to remediation</h2><p>Lightwell helps teams move toward proactive protection with infrastructure built on trust and backed by IBM and Red Hat.</p><rh-cta variant="secondary" href="https://www.redhat.com/en/solutions/security-approach">Learn about Lightwell</rh-cta></div>
+                  <div class="lightwell-brand" aria-label="Lightwell"><span class="lightwell-mark" aria-hidden="true"></span><span>Lightwell</span></div>
+                </rh-surface>
               </section>
               <section class="security-approach" aria-labelledby="security-approach-title">
                 <div class="security-approach-intro">
@@ -5933,13 +5955,6 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                 <div><h2 id="portfolio-video-title">Learn about Red Hat’s approach to security and compliance</h2><p>The job is never done. Video duration: 2:21.</p></div>
                 <a class="video-frame" href="https://www.redhat.com/en/solutions/security-approach" aria-label="Watch Red Hat’s approach to security and compliance"><span class="video-play" aria-hidden="true">▶</span></a>
               </div>
-            </section>
-
-            <section class="lightwell-feature portfolio-lightwell" aria-labelledby="portfolio-lightwell-title">
-              <rh-surface color-palette="darkest" class="wide lightwell-feature-card">
-                <div class="lightwell-copy"><p class="feature-kicker">Featured offering</p><h2 id="portfolio-lightwell-title">Move from vulnerability discovery to remediation</h2><p>Lightwell helps teams move toward proactive protection with infrastructure built on trust and backed by IBM and Red Hat.</p><rh-cta variant="secondary" href="https://www.redhat.com/en/solutions/security-approach">Learn about Lightwell</rh-cta></div>
-                <div class="lightwell-brand" aria-label="Lightwell"><span class="lightwell-mark" aria-hidden="true"></span><span>Lightwell</span></div>
-              </rh-surface>
             </section>
 
             <section class="portfolio-section wide" aria-labelledby="portfolio-principles-title">
