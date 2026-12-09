@@ -5259,14 +5259,14 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     .portfolio-video-panel p { margin: 0; color: var(--rh-color-text-secondary-on-light, #4d4d4d); }
     .portfolio-video-panel .video-frame { min-height: 220px; }
     .portfolio-video-panel a.video-frame { text-decoration: none; }
-    .portfolio-lightwell { padding-block: 24px; background: #fff; }
+    .portfolio-lightwell { padding-block: 44px; background: #fff; }
     .portfolio-lightwell + .portfolio-section { padding-top: 32px; }
-    .portfolio-lightwell .lightwell-feature-card { grid-template-columns: minmax(220px, .55fr) minmax(0, 1.45fr); gap: 40px; min-height: 0; padding: 28px 32px; border: 0; border-radius: 0; }
-    .portfolio-lightwell .lightwell-brand { justify-content: flex-start; gap: 18px; font-size: 2.5rem; }
-    .portfolio-lightwell .lightwell-mark { width: 64px; height: 64px; }
-    .portfolio-lightwell .feature-kicker { margin: 0 0 8px; font-size: .875rem; }
-    .portfolio-lightwell h2 { margin: 0; font-size: 1.625rem; font-weight: 500; }
-    .portfolio-lightwell p { margin: 10px 0 16px; max-width: 720px; font-size: 1rem; line-height: 1.5; }
+    .portfolio-lightwell .lightwell-feature-card { grid-template-columns: minmax(0, 1.45fr) minmax(260px, .55fr); gap: 48px; min-height: 0; padding: 38px 48px; border: 1px solid #6a6e73; border-radius: 16px; background: #151515; }
+    .portfolio-lightwell .lightwell-brand { justify-content: center; gap: 24px; font-size: 3.375rem; }
+    .portfolio-lightwell .lightwell-mark { width: 74px; height: 74px; }
+    .portfolio-lightwell .feature-kicker { margin: 0 0 22px; font-size: 1rem; }
+    .portfolio-lightwell h2 { margin: 0; font-size: 2.125rem; line-height: 1.15; font-weight: 500; }
+    .portfolio-lightwell p { margin: 22px 0 28px; max-width: 760px; font-size: 1.1875rem; line-height: 1.5; }
     .portfolio-section { padding-block: 48px; }
     .portfolio-section-heading { display: block; margin-bottom: 28px; }
     .portfolio-section-heading h2, .portfolio-split h2 { margin: 6px 0 0; font-size: 2rem; line-height: 1.2; }
@@ -5332,6 +5332,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
       .portfolio-sdl-surface .portfolio-resource-list h3 { grid-column: auto; }
       .portfolio-intro { padding-block: 48px; }
       .portfolio-lightwell .lightwell-feature-card { grid-template-columns: 1fr; gap: 20px; }
+      .portfolio-lightwell .lightwell-brand { justify-content: flex-start; }
     }
     @media (max-width: 640px) {
       .portfolio-security-page .wide { width: calc(100% - 32px); }
@@ -5915,10 +5916,17 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
               </div>
             </rh-surface>
 
+            <section class="portfolio-video-section wide" aria-labelledby="portfolio-video-title">
+              <div class="portfolio-video-panel">
+                <div><h2 id="portfolio-video-title">Learn about Red Hat’s approach to security and compliance</h2><p>The job is never done. Video duration: 2:21.</p></div>
+                <a class="video-frame" href="https://www.redhat.com/en/solutions/security-approach" aria-label="Watch Red Hat’s approach to security and compliance"><span class="video-play" aria-hidden="true">▶</span></a>
+              </div>
+            </section>
+
             <section class="lightwell-feature portfolio-lightwell" aria-labelledby="portfolio-lightwell-title">
               <rh-surface color-palette="darkest" class="wide lightwell-feature-card">
-                <div class="lightwell-brand" aria-label="Lightwell"><span class="lightwell-mark" aria-hidden="true"></span><span>Lightwell</span></div>
                 <div class="lightwell-copy"><p class="feature-kicker">Featured offering</p><h2 id="portfolio-lightwell-title">Move from vulnerability discovery to remediation</h2><p>Lightwell helps teams move toward proactive protection with infrastructure built on trust and backed by IBM and Red Hat.</p><rh-cta variant="secondary" href="https://www.redhat.com/en/solutions/security-approach">Learn about Lightwell</rh-cta></div>
+                <div class="lightwell-brand" aria-label="Lightwell"><span class="lightwell-mark" aria-hidden="true"></span><span>Lightwell</span></div>
               </rh-surface>
             </section>
 
@@ -5948,13 +5956,6 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
               <div class="portfolio-info-grid">
                 <div><h2 id="portfolio-work-title">What we do</h2><ul class="portfolio-link-list"><li><a href="https://www.redhat.com/en/red-hat-eu-cyber-resilience-act">Red Hat and the EU Cyber Resilience Act</a></li><li><a href="https://www.redhat.com/en/solutions/compliance-approach">Compliance and certification</a></li><li><a href="https://access.redhat.com/security/vulnerability-management">Incident response</a></li><li><a href="https://www.redhat.com/en/solutions/security-and-compliance-approach">Hybrid cloud security</a></li><li><a href="https://www.redhat.com/en/topics/security/red-hat-sdl">Secure software development practices</a></li><li><a href="https://www.redhat.com/en/solutions/product-pathway-security">Security in the Red Hat product pathway</a></li><li><a href="https://www.redhat.com/en/technologies/cloud-computing/openshift/security">Enhance security with Red Hat OpenShift</a></li></ul></div>
                 <rh-card color-palette="lighter" class="portfolio-info-card"><h3 slot="header">Additional information</h3><ul class="portfolio-link-list"><li>Latest publications<ul class="portfolio-link-list"><li><a href="https://www.forbes.com/councils/forbestechcouncil/people/vincentdanen/">Forbes Technology Council articles</a></li><li><a href="https://openssf.org/blog/2024/11/01/red-hats-collaboration-with-the-openssf-and-osv-dev-yields-results-red-hat-security-data-now-available-in-the-osv-format/">Red Hat’s collaboration with the OpenSSF and OSV.dev yields results</a></li></ul></li><li><a href="https://access.redhat.com/security/publications">Product Security publications</a></li><li><a href="https://www.redhat.com/en/blog/channel/security">Security blogs</a></li><li><a href="https://access.redhat.com/security/data">Security data</a></li><li><a href="https://access.redhat.com/security/glossary">Security glossary</a></li></ul></rh-card>
-              </div>
-            </section>
-
-            <section class="portfolio-video-section wide" aria-labelledby="portfolio-video-title">
-              <div class="portfolio-video-panel">
-                <div><h2 id="portfolio-video-title">Learn about Red Hat’s approach to security and compliance</h2><p>The job is never done. Video duration: 2:21.</p></div>
-                <a class="video-frame" href="https://www.redhat.com/en/solutions/security-approach" aria-label="Watch Red Hat’s approach to security and compliance"><span class="video-play" aria-hidden="true">▶</span></a>
               </div>
             </section>
 
