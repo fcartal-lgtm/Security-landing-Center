@@ -5393,9 +5393,17 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     .cve-focused-content .vulnerability-lightwell-section h2 { margin: 0; font-size: 28px; line-height: 36px; }
     .cve-focused-content .vulnerability-lightwell-section p { margin: 14px 0; max-width: 820px; font-size: 18px; line-height: 27px; }
     .cve-focused-content .vulnerability-lightwell-section .lightwell-brand { gap: 28px; font-size: 50px; }
-    .cve-focused-content .vulnerability-lightwell-section .lightwell-feature-card { grid-template-columns: minmax(0, 1.45fr) minmax(260px, .55fr); }
-    .cve-focused-content .vulnerability-lightwell-section .lightwell-copy { max-width: 920px; }
+    .cve-focused-content .vulnerability-lightwell-section .lightwell-feature-card { grid-template-columns: 830px minmax(0, 1fr); }
+    .cve-focused-content .vulnerability-lightwell-section .lightwell-copy { width: 830px; max-width: 830px; }
     .cve-focused-content .vulnerability-lightwell-section .lightwell-link-arrow { display: inline-block; margin-left: 12px; text-decoration: none; }
+    .cve-focused-content .vulnerability-lightwell-section .lightwell-brand { justify-self: end; width: 296px; height: 62px; line-height: 62px; }
+    .cve-focused-content .vulnerability-lightwell-section .lightwell-mark { flex: 0 0 62px; width: 62px; height: 62px; }
+    .cve-focused-content .vulnerability-lightwell-section .lightwell-mark::after { width: 35px; height: 35px; }
+    @media(max-width:900px) {
+      .cve-focused-content .vulnerability-lightwell-section .lightwell-feature-card { grid-template-columns: 1fr; }
+      .cve-focused-content .vulnerability-lightwell-section .lightwell-copy { width: auto; max-width: 100%; }
+      .cve-focused-content .vulnerability-lightwell-section .lightwell-brand { justify-self: start; }
+    }
 </style>
 </head>
 <body>
