@@ -5271,6 +5271,9 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 .support-data-links .support-data-links{margin:8px 0 0 16px}
 .support-data-links a{font-size:15px;line-height:22px;font-weight:400}
 .support-data-wide{grid-column:1/-1}
+.support-data-category{display:flex;align-items:baseline;gap:12px;margin-top:32px;padding-top:24px;border-top:1px solid var(--rh-color-border-subtle-on-light,#d2d2d2)}
+.support-data-category h4{margin:0;font-size:16px;line-height:24px;font-weight:500}
+.support-data-category a{font-size:15px;line-height:22px}
 .support-docs-references{padding:56px 0 72px}
 .support-docs-section-heading{max-width:720px;margin-bottom:32px}
 .support-docs-section-heading p{margin:14px 0 0;color:var(--rh-color-text-secondary-on-light,#4d4d4d);line-height:1.55}
@@ -5989,43 +5992,44 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
               <section class="support-security-data" aria-labelledby="security-data-title">
                 <div class="support-security-data-header">
                   <h3 id="security-data-title">Security Data</h3>
-                  <p>Red Hat Product Security is committed to providing tools and security data to help security measurement. Red Hat actively participates in projects including the CVE Project, the OASIS CSAF technical committee, and SBOM and VEX forums. The raw data below helps customers and researchers produce metrics for their unique situations and hold Red Hat accountable. Follow the official <a href="https://access.redhat.com/articles/5554431">Red Hat Security Data Changelog</a> for notifications about fixes and new features.</p>
-                  <p>These data resources and their alternative representations in the <a href="https://access.redhat.com/documentation/en-us/red_hat_security_data_api/1.0/html/red_hat_security_data_api/index">Security Data API</a> are licensed under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>. Distributed or modified versions must attribute Red Hat and link to the original content.</p>
+                  <p>Red Hat Product Security is committed to providing tools and security data to help security measurement. A part of this commitment is our active participation in various projects such as the CVE Project, the OASIS CSAF technical committee, or SBOM/VEX forums. We provide the raw data below so customers and researchers can produce their own metrics, for their own unique situations, and hold us accountable. To receive notifications when we fix bugs and add new features, please follow the official <a href="https://access.redhat.com/articles/5554431">Red Hat Security Data Changelog</a>.</p>
+                  <p>The data resources linked on this page as well as their alternative representations available through the <a href="https://access.redhat.com/documentation/en-us/red_hat_security_data_api/1.0/html/red_hat_security_data_api/index">Security Data API</a> are licensed under the <a href="https://access.redhat.com/bounce/?externalURL=https%3A%2F%2Fcreativecommons.org%2Flicenses%2Fby%2F4.0%2F">Creative Commons Attribution 4.0 International License</a>. If you distribute this content or a modified version of it, you must provide attribution to Red Hat and provide a link to the original.</p>
                 </div>
                 <div class="support-data-grid">
                   <rh-card color-palette="lightest">
                     <h4 slot="header">CSAF/VEX Documents</h4>
-                    <p>The Common Security Advisory Framework (CSAF) enables organizations to share security issue information in a consistent format. Red Hat provides security advisories in CSAF using the VEX profile, along with per-CVE VEX documents covering fixed and unfixed products and components.</p>
-                    <ul class="support-data-links"><li><a href="https://redhatproductsecurity.github.io/security-data-guidelines/csaf-vex/">CSAF/VEX guidelines</a></li><li><a href="https://www.redhat.com/en/blog/csaf-vex-documents-now-generally-available">CSAF GA announcement post</a><ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/csaf/v2/advisories/">CSAF advisories</a></li></ul></li><li><a href="https://www.redhat.com/en/blog/red-hat-vex-files-cves-are-now-generally-available">VEX files for CVEs GA announcement post</a><ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/csaf/v2/vex/">CSAF VEX per-CVE files</a></li></ul></li></ul>
+                    <p>The Common Security Advisory Framework (CSAF) standard enables organizations to share information about security issues using a consistent and common format. We provide Red Hat security advisories in CSAF format using the VEX profile as well as per-CVE VEX documents that contains information on both fixed and unfixed products/components.</p>
+                    <ul class="support-data-links"><li><a href="https://access.redhat.com/bounce/?externalURL=https%3A%2F%2Fredhatproductsecurity.github.io%2Fsecurity-data-guidelines%2Fcsaf-vex%2F">CSAF/VEX guidelines</a></li><li><a href="https://www.redhat.com/en/blog/csaf-vex-documents-now-generally-available">CSAF GA announcement post</a><ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/csaf/v2/advisories/">Link to CSAF advisories</a></li></ul></li><li><a href="https://www.redhat.com/en/blog/red-hat-vex-files-cves-are-now-generally-available">VEX files for CVEs GA announcement post</a><ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/csaf/v2/vex/">Link to CSAF VEX per-CVE files</a></li></ul></li></ul>
                   </rh-card>
                   <rh-card color-palette="lightest">
                     <h4 slot="header">OSV Records</h4>
-                    <p><a href="https://openssf.org/blog/2024/11/01/red-hats-collaboration-with-the-openssf-and-osv-dev-yields-results-red-hat-security-data-now-available-in-the-osv-format/">Red Hat and OSV.dev announcement on OpenSSF</a>. CSAF advisory data for RPMs is converted to OSV records and shared with OSV.dev. Customers are expected to consume this data from OSV.dev; the source below is the location used by OSV.dev.</p>
-                    <ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/osv/all.json">Red Hat OSV data</a></li></ul>
+                    <p><a href="https://access.redhat.com/bounce/?externalURL=https%3A%2F%2Fopenssf.org%2Fblog%2F2024%2F11%2F01%2Fred-hats-collaboration-with-the-openssf-and-osv-dev-yields-results-red-hat-security-data-now-available-in-the-osv-format%2F+">Red Hat / OSV.dev announcement on OpenSSF</a>. The CSAF advisory data for RPMs is converted to OSV records and shared with OSV.dev. It is expected that customers will consume this data from OSV.dev not directly from this URL. This is the location OSV.dev consumes the data from.</p>
+                    <ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/osv/all.json">Link to Red Hat OSV data</a></li></ul>
                   </rh-card>
                   <rh-card color-palette="lightest">
                     <h4 slot="header">SBOM Documents</h4>
-                    <p>A Software Bill of Materials (SBOM) is a complete list of components, versions, licensing information, provenance, and other metadata for a product. Red Hat publishes SBOM documents for select products.</p>
-                    <ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/sbom/v1/spdx/">SBOM documents</a></li></ul>
+                    <p>Software Bill of Materials (SBOM) is a complete list of components, their versions, licensing information, provenance, and other metadata for a given product. Red Hat publishes SBOM documents for select products at:</p>
+                    <ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/sbom/v1/spdx/">Link to SBOM documents</a></li></ul>
                   </rh-card>
                   <rh-card color-palette="lightest">
                     <h4 slot="header">OVAL Definitions</h4>
-                    <p><strong>Note:</strong> OVAL/DS v2 files are in maintenance mode and will be deprecated in the future. See the <a href="https://access.redhat.com/OVAL_v2_deprecation_announcement">OVAL v2 announcement</a>.</p>
-                    <p>OVAL definitions are available for vulnerabilities addressed in errata for Red Hat Enterprise Linux and select additional products. A complete system evaluation requires the streams for every installed product.</p>
+                    <p><strong>Note: OVAL/DS v2 files are now in maintenance mode and will be deprecated in the future; see <a href="https://access.redhat.com/OVAL_v2_deprecation_announcement">OVAL v2 announcement</a> for more information.</strong></p>
+                    <p>OVAL definitions are available for vulnerabilities that were addressed in errata for Red Hat Enterprise Linux and select additional products. To completely evaluate your system you will need to evaluate it against the streams for all products installed on that system.</p>
                     <ul class="support-data-links"><li><a href="https://access.redhat.com/articles/221883">OVAL compatibility FAQ</a></li><li><a href="https://security.access.redhat.com/data/oval/v2/">OVAL Streams directory</a></li><li><a href="https://security.access.redhat.com/data/metrics/ds/v2/">SCAP source data stream files</a></li></ul>
                   </rh-card>
                   <rh-card color-palette="lightest" class="support-data-wide">
                     <h4 slot="header">Vulnerability Metadata</h4>
-                    <h5>Repository to CPE Mapping</h5><p>Used for matching <a href="https://www.redhat.com/en/blog/how-accurately-match-oval-security-data-installed-rpms">OVAL security data to installed RPMs</a>. Each repository also includes relative URLs where its content can be downloaded.</p><ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/meta/v1/repository-to-cpe.json">repository-to-cpe.json</a></li></ul>
-                    <h5>RHSA RSS feed</h5><p>An RSS feed listing Red Hat security advisories released in the last three days.</p><ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/meta/v1/rhsa.rss">rhsa.rss</a></li></ul>
-                    <h5>CPE Dictionary</h5><p>CPE is a structured naming scheme for information technology systems, software, and packages. This dictionary maps the CPE names Red Hat uses to product descriptions. Names for products not yet in the official CPE dictionary should be treated as temporary.</p><ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/meta/v1/cpe-dictionary.xml">cpe-dictionary.xml</a></li></ul>
+                    <h5>Repository to CPE Mapping</h5><p>Used for matching <a href="https://www.redhat.com/en/blog/how-accurately-match-oval-security-data-installed-rpms">OVAL security data to installed RPMs</a>. Each repository also includes a set of relative URLs from where the content of the repository can be downloaded.</p><ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/meta/v1/repository-to-cpe.json">repository-to-cpe.json</a></li></ul>
+                    <h5>RHSA RSS feed</h5><p>An RSS feed that contains a list of Red Hat security advisories released in the last three days.</p><ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/meta/v1/rhsa.rss">rhsa.rss</a></li></ul>
+                    <h5>CPE Dictionary</h5><p>CPE is a structured naming scheme for information technology systems, software, and packages. For reference, we provide a dictionary mapping the CPE names we use, to Red Hat product descriptions. Some of these CPE names will be for new products that are not in the official CPE dictionary, and should therefore be treated as temporary CPE names:</p><ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/meta/v1/cpe-dictionary.xml">cpe-dictionary.xml</a></li></ul>
                   </rh-card>
                   <rh-card color-palette="lightest" class="support-data-wide">
                     <h4 slot="header">Security Data Archive</h4>
-                    <p>Retired security data files are available in an archive. Each file is marked with the date it was last updated in YYYYMMDD format.</p>
-                    <ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/archive/">Security Data archive</a></li></ul>
+                    <p>Security data files that have been retired are available in an archive. Each file is marked with a date (YYYYMMDD) when it was last updated:</p>
+                    <ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/archive/">Link to Security Data archive</a></li></ul>
                   </rh-card>
                 </div>
+                <div class="support-data-category"><h4>Category:</h4><a href="https://access.redhat.com/search?q=category%3A%28%22Secure%22%29">Secure</a></div>
               </section>
             </div>
           </section>
