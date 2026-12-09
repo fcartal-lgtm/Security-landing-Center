@@ -5244,12 +5244,10 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 @media(max-width:800px){.support-docs-page{width:calc(100% - 32px)}.support-docs-header{padding:40px 0 36px}.support-docs-header h2{font-size:32px}.support-docs-primary,.support-docs-reference-grid,.support-docs-compliance{grid-template-columns:1fr}.support-docs-compliance{gap:28px;padding-inline:16px}.support-link-list-inline{grid-template-columns:1fr}}
     .portfolio-security-page { color: var(--rh-color-text-primary-on-light, #151515); }
     .portfolio-security-page .wide { width: min(calc(100% - 64px), 1200px); max-width: none; margin-inline: auto; padding-inline: 0; }
-    .portfolio-intro { padding-block: 48px; background: var(--rh-color-surface-lightest, #fff); }
+    .portfolio-intro { display: block; padding-block: 64px; }
     .portfolio-intro-grid { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: start; }
     .portfolio-intro h2 { margin: 8px 0 20px; font-size: clamp(2.25rem, 3.5vw, 3rem); line-height: 1.08; }
-    .portfolio-lead { max-width: 920px; font-size: 1.125rem; line-height: 1.55; margin: 0; }
-    .portfolio-overview-link { margin: 16px 0 0; }
-    .portfolio-overview-link a { font-weight: 600; }
+    .portfolio-lead { max-width: 920px; font-size: 1.25rem; line-height: 1.55; margin: 0; }
     .portfolio-mission h3 { margin: 0 0 12px; font-size: 1.5rem; }
     .portfolio-mission > p { max-width: 920px; margin: 0 0 24px; }
     .portfolio-mission-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 20px; align-items: stretch; }
@@ -5303,7 +5301,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
       .portfolio-mission-grid { grid-template-columns: 1fr; }
       .portfolio-sdl-surface .portfolio-resource-list { grid-template-columns: 1fr; }
       .portfolio-sdl-surface .portfolio-resource-list h3 { grid-column: auto; }
-      .portfolio-intro { padding-block: 40px; }
+      .portfolio-intro { padding-block: 48px; }
       .portfolio-lightwell .lightwell-feature-card { grid-template-columns: 1fr; gap: 20px; }
     }
     @media (max-width: 640px) {
@@ -5867,24 +5865,23 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
           <button type="button" class="internal-tab" hidden>Portfolio Security</button>
 <section class="security-tab-panel">
           <article class="portfolio-security-page" aria-labelledby="product-security-title">
-            <section class="portfolio-intro" aria-labelledby="product-security-title">
+            <rh-surface color-palette="lighter" class="portfolio-intro" aria-labelledby="product-security-title">
               <div class="wide portfolio-intro-grid">
                 <div>
                   <h2 id="product-security-title">Product Security</h2>
                   <p class="portfolio-lead">Red Hat Product Security believes that everyone, everywhere, is entitled to the access and quality information needed to mitigate security and privacy risks. We strive to protect communities of customers, contributors, and partners from digital security threats. We believe open source principles are the best way to achieve this.</p>
-                  <p class="portfolio-overview-link"><a href="https://access.redhat.com/security/overview/">Read the Product Security Overview</a></p>
                 </div>
                 <section class="portfolio-mission" aria-labelledby="portfolio-mission-title">
                   <h3 id="portfolio-mission-title">Our mission is to</h3>
                   <p>Protect customers by empowering Red Hat to design, build, and operate trustworthy solutions, while engaging in open ecosystems. We accomplish this through three major functional areas:</p>
                   <div class="portfolio-mission-grid">
-                    <rh-card><p>Focusing on the requirements phase of the traditional SDL and enabling customers to attain critical certifications to support Red Hat's open hybrid cloud strategy and market success.</p></rh-card>
-                    <rh-card><p>Driving the cycle of continuous security improvements in Red Hat’s productization pipelines. Supporting the systems and teams that store, manipulate, and package products and services to assure the confidentiality, availability, and integrity of Red Hat’s products and services.</p></rh-card>
-                    <rh-card><p>Supporting Red Hat Global Engineering with clear, open, and efficient secure development and vulnerability management practices.</p></rh-card>
+                    <rh-card color-palette="lightest"><p>Focusing on the requirements phase of the traditional SDL and enabling customers to attain critical certifications to support Red Hat's open hybrid cloud strategy and market success.</p></rh-card>
+                    <rh-card color-palette="lightest"><p>Driving the cycle of continuous security improvements in Red Hat’s productization pipelines. Supporting the systems and teams that store, manipulate, and package products and services to assure the confidentiality, availability, and integrity of Red Hat’s products and services.</p></rh-card>
+                    <rh-card color-palette="lightest"><p>Supporting Red Hat Global Engineering with clear, open, and efficient secure development and vulnerability management practices.</p></rh-card>
                   </div>
                 </section>
               </div>
-            </section>
+            </rh-surface>
 
             <section class="portfolio-video-section wide" aria-labelledby="portfolio-video-title">
               <div class="portfolio-video-panel">
