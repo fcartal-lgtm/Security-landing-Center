@@ -5155,10 +5155,10 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 }
 .cve-focused-content .vulnerability-lightspeed-section{
   margin-inline:calc(50% - 50vw);
-  padding:40px 32px 0;
+  padding:24px 32px 0;
   background:var(--rh-color-surface-lightest,#fff);
 }
-.cve-focused-content .vulnerability-lightspeed-section .lightspeed-result-banner{margin:0}
+.cve-focused-content .vulnerability-lightspeed-section .lightspeed-inline-callout{margin:0}
 .cve-focused-content .latest-cve-section{
   margin-inline:calc(50% - 50vw);
   padding-inline:32px;
@@ -5462,6 +5462,13 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                     </div>
                   </div>
                 </div>
+              </section>
+              <section class="vulnerability-lightspeed-section" aria-labelledby="vulnerability-lightspeed-title">
+                <aside class="lightspeed-inline-callout">
+                  <span class="lightspeed-inline-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M5 16h17M17 10l6 6-6 6M9 7l2 4M5 10l4 2M9 25l2-4M5 22l4-2" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                  <div><h6 id="vulnerability-lightspeed-title">Check whether your systems are affected</h6><p>Use Red Hat Lightspeed to compare vulnerabilities with systems registered to your organization. Sign-in is required.</p></div>
+                  <rh-button variant="secondary" type="button" data-external-href="https://console.redhat.com/insights/vulnerability">Check systems in Lightspeed</rh-button>
+                </aside>
               </section>
               <section class="journey-result" id="journey-cve-result" hidden aria-labelledby="journey-result-title" tabindex="-1">
                 <div class="journey-result-intro">
