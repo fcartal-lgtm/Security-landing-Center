@@ -5393,7 +5393,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     .cve-focused-content .vulnerability-lightwell-section h2 { margin: 0; font-size: 28px; line-height: 36px; }
     .cve-focused-content .vulnerability-lightwell-section p { margin: 14px 0; max-width: 820px; font-size: 18px; line-height: 27px; }
     .cve-focused-content .vulnerability-lightwell-section .lightwell-brand { gap: 28px; font-size: 50px; }
-    .cve-focused-content .vulnerability-lightwell-section .lightwell-feature-card { grid-template-columns: 1fr; }
+    .cve-focused-content .vulnerability-lightwell-section .lightwell-feature-card { grid-template-columns: minmax(0, 1.45fr) minmax(260px, .55fr); }
     .cve-focused-content .vulnerability-lightwell-section .lightwell-copy { max-width: 920px; }
     .cve-focused-content .vulnerability-lightwell-section .lightwell-link-arrow { display: inline-block; margin-left: 12px; text-decoration: none; }
 </style>
@@ -5682,6 +5682,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
               <section class="lightwell-feature vulnerability-lightwell-section" aria-labelledby="portfolio-lightwell-title">
                 <rh-surface color-palette="darkest" class="wide lightwell-feature-card">
                   <div class="lightwell-copy"><p class="feature-kicker">Featured product</p><h2 id="portfolio-lightwell-title">Lightwell</h2><p>Move more quickly from vulnerability discovery, to remediation, to proactive protection,<br>with infrastructure built on trust and backed by IBM and Red Hat.</p><a href="https://www.redhat.com/en/solutions/security-approach">Get details on the offering <span class="lightwell-link-arrow" aria-hidden="true">→</span></a></div>
+                  <div class="lightwell-brand" aria-label="Lightwell"><span class="lightwell-mark" aria-hidden="true"></span><span>Lightwell</span></div>
                 </rh-surface>
               </section>
               <section class="security-approach" aria-labelledby="security-approach-title">
