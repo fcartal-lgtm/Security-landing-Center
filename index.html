@@ -5254,6 +5254,23 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 .support-link-list-inline{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 32px;margin-top:28px}
 .support-docs-compliance .support-link-list li{padding-left:0}
 .support-docs-compliance .support-link-list li::before{display:none}
+.support-security-data{margin-inline:calc(50% - 50vw);padding:56px max(32px,calc((100vw - 1200px)/2)) 64px;background:var(--rh-color-surface-lighter,#f2f2f2)}
+.support-security-data-header{max-width:920px;margin-bottom:32px}
+.support-security-data-header h3{margin:0 0 16px;font-size:28px;line-height:36px;font-weight:500}
+.support-security-data-header p{margin:0;color:var(--rh-color-text-secondary-on-light,#4d4d4d);font-size:16px;line-height:24px}
+.support-security-data-header p+p{margin-top:16px}
+.support-security-data a{color:var(--rh-color-interactive-primary-default-on-light,#0066cc);text-decoration:none}
+.support-data-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.support-data-grid rh-card{--rh-card-content-padding:28px;height:100%}
+.support-data-grid rh-card::part(container){box-sizing:border-box;height:100%}
+.support-data-grid h4{margin:0;font-size:20px;line-height:26px;font-weight:500}
+.support-data-grid h5{margin:24px 0 8px;font-size:16px;line-height:24px;font-weight:500}
+.support-data-grid p{margin:0 0 20px;color:var(--rh-color-text-secondary-on-light,#4d4d4d);font-size:15px;line-height:23px}
+.support-data-grid p+p{margin-top:-8px}
+.support-data-links{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.support-data-links .support-data-links{margin:8px 0 0 16px}
+.support-data-links a{font-size:15px;line-height:22px;font-weight:400}
+.support-data-wide{grid-column:1/-1}
 .support-docs-references{padding:56px 0 72px}
 .support-docs-section-heading{max-width:720px;margin-bottom:32px}
 .support-docs-section-heading p{margin:14px 0 0;color:var(--rh-color-text-secondary-on-light,#4d4d4d);line-height:1.55}
@@ -5265,7 +5282,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 .support-reference-group h4 a:hover{text-decoration:underline;text-underline-offset:3px}
 .support-reference-group p{margin:16px 0 0;color:var(--rh-color-text-secondary-on-light,#6a6e73);font-size:14px;line-height:1.5}
 .support-reference-group .support-link-list{margin-top:auto;padding-top:20px}
-@media(max-width:800px){.support-docs-page{width:calc(100% - 32px)}.support-docs-header{padding:40px 0 36px}.support-docs-header h2{font-size:32px}.support-docs-primary,.support-docs-reference-grid,.support-docs-compliance{grid-template-columns:1fr}.support-docs-compliance{gap:28px;padding-inline:16px}.support-link-list-inline{grid-template-columns:1fr}}
+@media(max-width:800px){.support-docs-page{width:calc(100% - 32px)}.support-docs-header{padding:40px 0 36px}.support-docs-header h2{font-size:32px}.support-docs-primary,.support-docs-reference-grid,.support-docs-compliance{grid-template-columns:1fr}.support-docs-compliance{gap:28px;padding-inline:16px}.support-link-list-inline,.support-data-grid{grid-template-columns:1fr}.support-security-data{padding-inline:16px}.support-data-wide{grid-column:auto}}
     .portfolio-security-page { --portfolio-content-width: 1200px; --portfolio-page-gutter: 32px; width: 100%; overflow-x: clip; color: var(--rh-color-text-primary-on-light, #151515); }
     .portfolio-security-page .wide { width: min(calc(100% - (2 * var(--portfolio-page-gutter))), var(--portfolio-content-width)); max-width: none; margin-inline: auto; padding-inline: 0; box-sizing: border-box; }
     .portfolio-security-page > rh-surface { display: block; width: 100%; }
@@ -5967,7 +5984,49 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                 <section class="support-docs-section" aria-labelledby="vulnerability-title"><h3 id="vulnerability-title">Vulnerability</h3><ul class="support-link-list"><li><a href="https://access.redhat.com/security/lifecycle-security-update-policy">Security Update Policy</a></li><li><a href="https://access.redhat.com/articles/red_hat_cna_vulnerability_disclosure_policy">Vulnerability Disclosure Policy</a></li><li><a href="https://access.redhat.com/articles/2968471">Incident response plan</a></li><li><a href="https://access.redhat.com/security/updates/classification/">Severity ratings</a></li><li><a href="https://access.redhat.com/security/vulnerability-management">Vulnerability management</a></li></ul></section>
               </div>
               <section class="support-docs-compliance" aria-labelledby="support-compliance-title"><div><h3 id="support-compliance-title">Compliance</h3></div><div class="support-docs-copy"><p>The Product Security Compliance (PSC) group brings together several functions to accelerate security requirement implementation and compliance framework achievement. PSC participates in the validation phase of the Secure Development Lifecycle (SDLC) to prove successful requirement implementation.</p><p>PSC also coordinates security certification and attestation efforts across Red Hat service and product portfolios. This includes attaining security certifications across the Global Engineering portfolio to support Red Hat in all regions and sales markets.</p><p>PSC conducts critical analysis that informs security decisions across Product Security and Global Engineering by developing tools and solutions that automate security and compliance functions. This work differentiates Red Hat from other open source vendors by including requirements definitions for products and improvements in security metadata.</p><ul class="support-link-list support-link-list-inline"><li><a href="https://access.redhat.com/security/PCI_DSS_guidance">Articles on PCI DSS</a></li><li><a href="https://access.redhat.com/en/compliance">Red Hat Product Compliance Portal</a></li><li><a href="https://www.redhat.com/en/red-hat-eu-cyber-resilience-act">Red Hat and the EU Cyber Resilience Act</a></li><li><a href="https://www.redhat.com/en/solutions/compliance-approach">Compliance and certification</a></li></ul></div></section>
-              <section class="support-docs-references" aria-labelledby="additional-resources-title"><div class="support-docs-section-heading"><h3 id="additional-resources-title">Additional Security Resources</h3></div><ul class="support-link-list"><li><a href="https://access.redhat.com/security/publications">Product Security publications</a></li><li><a href="https://access.redhat.com/product-life-cycles/update_policies">Product Life Cycles</a></li><li><a href="http://www.redhat.com/security/data">Security data</a><ul class="support-link-list"><li><a href="https://security.access.redhat.com/data/">https://security.access.redhat.com/data/</a></li><li><a href="https://access.redhat.com/hydra/rest/securitydata">https://access.redhat.com/hydra/rest/securitydata</a></li></ul></li><li><a href="https://access.redhat.com/security/glossary">Security Glossary</a></li></ul></section>
+              <section class="support-docs-references" aria-labelledby="additional-resources-title"><div class="support-docs-section-heading"><h3 id="additional-resources-title">Additional Security Resources</h3></div><ul class="support-link-list"><li><a href="https://access.redhat.com/security/publications">Product Security publications</a></li><li><a href="https://access.redhat.com/product-life-cycles/update_policies">Product Life Cycles</a></li><li><a href="https://access.redhat.com/security/glossary">Security Glossary</a></li></ul></section>
+
+              <section class="support-security-data" aria-labelledby="security-data-title">
+                <div class="support-security-data-header">
+                  <h3 id="security-data-title">Security Data</h3>
+                  <p>Red Hat Product Security is committed to providing tools and security data to help security measurement. Red Hat actively participates in projects including the CVE Project, the OASIS CSAF technical committee, and SBOM and VEX forums. The raw data below helps customers and researchers produce metrics for their unique situations and hold Red Hat accountable. Follow the official <a href="https://access.redhat.com/articles/5554431">Red Hat Security Data Changelog</a> for notifications about fixes and new features.</p>
+                  <p>These data resources and their alternative representations in the <a href="https://access.redhat.com/documentation/en-us/red_hat_security_data_api/1.0/html/red_hat_security_data_api/index">Security Data API</a> are licensed under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>. Distributed or modified versions must attribute Red Hat and link to the original content.</p>
+                </div>
+                <div class="support-data-grid">
+                  <rh-card color-palette="lightest">
+                    <h4 slot="header">CSAF/VEX Documents</h4>
+                    <p>The Common Security Advisory Framework (CSAF) enables organizations to share security issue information in a consistent format. Red Hat provides security advisories in CSAF using the VEX profile, along with per-CVE VEX documents covering fixed and unfixed products and components.</p>
+                    <ul class="support-data-links"><li><a href="https://redhatproductsecurity.github.io/security-data-guidelines/csaf-vex/">CSAF/VEX guidelines</a></li><li><a href="https://www.redhat.com/en/blog/csaf-vex-documents-now-generally-available">CSAF GA announcement post</a><ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/csaf/v2/advisories/">CSAF advisories</a></li></ul></li><li><a href="https://www.redhat.com/en/blog/red-hat-vex-files-cves-are-now-generally-available">VEX files for CVEs GA announcement post</a><ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/csaf/v2/vex/">CSAF VEX per-CVE files</a></li></ul></li></ul>
+                  </rh-card>
+                  <rh-card color-palette="lightest">
+                    <h4 slot="header">OSV Records</h4>
+                    <p><a href="https://openssf.org/blog/2024/11/01/red-hats-collaboration-with-the-openssf-and-osv-dev-yields-results-red-hat-security-data-now-available-in-the-osv-format/">Red Hat and OSV.dev announcement on OpenSSF</a>. CSAF advisory data for RPMs is converted to OSV records and shared with OSV.dev. Customers are expected to consume this data from OSV.dev; the source below is the location used by OSV.dev.</p>
+                    <ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/osv/all.json">Red Hat OSV data</a></li></ul>
+                  </rh-card>
+                  <rh-card color-palette="lightest">
+                    <h4 slot="header">SBOM Documents</h4>
+                    <p>A Software Bill of Materials (SBOM) is a complete list of components, versions, licensing information, provenance, and other metadata for a product. Red Hat publishes SBOM documents for select products.</p>
+                    <ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/sbom/v1/spdx/">SBOM documents</a></li></ul>
+                  </rh-card>
+                  <rh-card color-palette="lightest">
+                    <h4 slot="header">OVAL Definitions</h4>
+                    <p><strong>Note:</strong> OVAL/DS v2 files are in maintenance mode and will be deprecated in the future. See the <a href="https://access.redhat.com/OVAL_v2_deprecation_announcement">OVAL v2 announcement</a>.</p>
+                    <p>OVAL definitions are available for vulnerabilities addressed in errata for Red Hat Enterprise Linux and select additional products. A complete system evaluation requires the streams for every installed product.</p>
+                    <ul class="support-data-links"><li><a href="https://access.redhat.com/articles/221883">OVAL compatibility FAQ</a></li><li><a href="https://security.access.redhat.com/data/oval/v2/">OVAL Streams directory</a></li><li><a href="https://security.access.redhat.com/data/metrics/ds/v2/">SCAP source data stream files</a></li></ul>
+                  </rh-card>
+                  <rh-card color-palette="lightest" class="support-data-wide">
+                    <h4 slot="header">Vulnerability Metadata</h4>
+                    <h5>Repository to CPE Mapping</h5><p>Used for matching <a href="https://www.redhat.com/en/blog/how-accurately-match-oval-security-data-installed-rpms">OVAL security data to installed RPMs</a>. Each repository also includes relative URLs where its content can be downloaded.</p><ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/meta/v1/repository-to-cpe.json">repository-to-cpe.json</a></li></ul>
+                    <h5>RHSA RSS feed</h5><p>An RSS feed listing Red Hat security advisories released in the last three days.</p><ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/meta/v1/rhsa.rss">rhsa.rss</a></li></ul>
+                    <h5>CPE Dictionary</h5><p>CPE is a structured naming scheme for information technology systems, software, and packages. This dictionary maps the CPE names Red Hat uses to product descriptions. Names for products not yet in the official CPE dictionary should be treated as temporary.</p><ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/meta/v1/cpe-dictionary.xml">cpe-dictionary.xml</a></li></ul>
+                  </rh-card>
+                  <rh-card color-palette="lightest" class="support-data-wide">
+                    <h4 slot="header">Security Data Archive</h4>
+                    <p>Retired security data files are available in an archive. Each file is marked with the date it was last updated in YYYYMMDD format.</p>
+                    <ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/archive/">Security Data archive</a></li></ul>
+                  </rh-card>
+                </div>
+              </section>
             </div>
           </section>
 
