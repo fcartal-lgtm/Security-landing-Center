@@ -5415,11 +5415,14 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     .portfolio-contact-cta:hover { color: #151515; background: #f2f2f2; }
     .portfolio-sdl-surface .portfolio-resource-list { display: block; }
     .portfolio-sdl-surface .portfolio-resource-list h3 { margin: 0 0 16px; padding: 0; font-size: 20px; line-height: 26px; }
-    .portfolio-sdl-surface .portfolio-resource-list > a { position: relative; display: block; margin: 0; padding: 6px 0 6px 16px; color: var(--rh-color-interactive-primary-default-on-light, #0066cc); font-size: 15px; line-height: 22px; font-weight: 400; text-decoration: none; }
-    .portfolio-sdl-surface .portfolio-resource-list > a::before { content: ""; position: absolute; top: 15px; left: 1px; width: 4px; height: 4px; border-radius: 50%; background: var(--rh-color-interactive-primary-default-on-light, #0066cc); }
-    .portfolio-sdl-surface .portfolio-resource-list > a strong { font-weight: 400; }
-    .portfolio-sdl-surface .portfolio-resource-list > a span { display: block; margin-top: 2px; color: var(--rh-color-text-secondary-on-light, #4d4d4d); font-size: 14px; line-height: 21px; }
-    .portfolio-sdl-surface .portfolio-resource-list > a:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+    .portfolio-resource-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; }
+    .portfolio-resource-links a { display: inline-flex; min-height: 24px; align-items: center; color: var(--rh-color-interactive-primary-default-on-light, #0066cc); font-size: 14px; line-height: 1.5; font-weight: 400; text-decoration: underline; text-underline-offset: 3px; }
+    .security-hero-surface,
+    .security-hero-surface::before,
+    .security-hero-surface::after,
+    .security-hero-surface .hero,
+    .security-hero-surface .hero::before,
+    .security-hero-surface .hero::after { border: 0 !important; background-color: #151515; box-shadow: none !important; }
     @media(max-width:640px) {
       .hero { min-height: 0; padding: 36px 0 42px; }
       .hero h1 { font-size: 32px; line-height: 42px; }
@@ -5427,6 +5430,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
       .portfolio-security-page .portfolio-contact { padding: 28px 16px; }
       .portfolio-contact h2 { margin-bottom: 18px; font-size: 24px; line-height: 32px; }
       .portfolio-contact-cta { width: min(100%, 208px); min-height: 48px; font-size: 16px; line-height: 24px; }
+      .portfolio-resource-links { align-items: flex-start; flex-direction: column; gap: 8px; }
     }
 </style>
 </head>
@@ -5446,7 +5450,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     <rh-navigation-primary-item slot="links"><a class="utility-icon-link" href="#" aria-label="Account"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0z"/></svg></a></rh-navigation-primary-item>
   </rh-navigation-primary>
 
-  <rh-surface color-palette="darkest">
+  <rh-surface class="security-hero-surface" color-palette="darkest">
     <header class="hero">
     <div class="container hero-grid">
       <div>
@@ -6009,7 +6013,14 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
               <section class="portfolio-section wide" aria-labelledby="portfolio-sdl-title">
                 <div class="portfolio-split">
                   <div class="portfolio-sdl-copy"><h2 id="portfolio-sdl-title">Build trustworthy software from the start</h2><p>Our industry-aligned Secure Development Lifecycle practices help Red Hat produce trustworthy, high-quality software. We harden code and supply chain infrastructure through scans and testing, and use threat models and weakness patterns to design and build with security as a primary objective.</p><rh-cta variant="primary" href="https://access.redhat.com/kb/red_hat_sdl">Explore the SDL overview</rh-cta></div>
-                  <div class="portfolio-resource-list"><h3>Related practices</h3><a href="https://access.redhat.com/articles/software%20_supply_chain_security_assurance"><strong>Software supply chain assurance</strong><span>How Red Hat protects the systems and processes used to build software.</span></a><a href="https://access.redhat.com/security_testing_sdl_practice"><strong>Secure testing process</strong><span>How security testing supports the Red Hat SDL.</span></a><a href="https://www.redhat.com/en/topics/security/red-hat-sdl"><strong>Secure software development practices</strong></a></div>
+                  <div class="portfolio-resource-list">
+                    <h3>Related practices</h3>
+                    <div class="portfolio-resource-links">
+                      <a href="https://access.redhat.com/articles/software%20_supply_chain_security_assurance">Software supply chain assurance</a>
+                      <a href="https://access.redhat.com/security_testing_sdl_practice">Secure testing process</a>
+                      <a href="https://www.redhat.com/en/topics/security/red-hat-sdl">Secure software development practices</a>
+                    </div>
+                  </div>
                 </div>
               </section>
             </rh-surface>
