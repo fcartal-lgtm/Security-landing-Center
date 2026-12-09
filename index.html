@@ -5308,12 +5308,13 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     .portfolio-principles-grid rh-card { --rh-card-content-padding: 22px; height: 100%; min-height: 220px; }
     .portfolio-principles-grid h3 { margin: 0; font-size: 1.25rem; }
     .portfolio-sdl-surface { display: block; }
-    .portfolio-sdl-surface .portfolio-split { grid-template-columns: 1fr; gap: 32px; }
+    .portfolio-sdl-surface .portfolio-split { grid-template-columns: 1fr; gap: 40px; }
     .portfolio-sdl-surface .portfolio-split > div:first-child { max-width: 920px; }
     .portfolio-sdl-surface .portfolio-resource-list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; }
     .portfolio-sdl-surface .portfolio-resource-list h3 { grid-column: 1 / -1; }
-    .portfolio-sdl-copy > p { margin-bottom: 24px; }
-    .portfolio-sdl-copy rh-cta { display: inline-block; margin-top: 8px; }
+    .portfolio-sdl-copy h2 { margin: 0 0 16px; }
+    .portfolio-sdl-copy > p { max-width: 920px; margin: 0; }
+    .portfolio-sdl-copy rh-cta { display: inline-block; margin-top: 24px; }
     .portfolio-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(340px, .8fr); gap: 64px; align-items: start; }
     .portfolio-split p { line-height: 1.6; }
     .portfolio-resource-list { display: grid; }
@@ -5414,7 +5415,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     .portfolio-contact-cta { display: inline-flex; box-sizing: border-box; width: 208px; min-height: 48px; align-items: center; justify-content: center; border: 1px solid #151515; border-radius: 999px; color: #151515; font-family: "Red Hat Text", Arial, sans-serif; font-size: 16px; line-height: 24px; font-weight: 700; text-decoration: none; }
     .portfolio-contact-cta:hover { color: #151515; background: #f2f2f2; }
     .portfolio-sdl-surface .portfolio-resource-list { display: block; }
-    .portfolio-sdl-surface .portfolio-resource-list h3 { margin: 0 0 16px; padding: 0; font-size: 20px; line-height: 26px; }
+    .portfolio-sdl-surface .portfolio-resource-list h3 { margin: 0 0 20px; padding: 0; font-size: 20px; line-height: 26px; }
     .portfolio-resource-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; }
     .portfolio-resource-links a { display: inline-flex; min-height: 24px; align-items: center; color: var(--rh-color-interactive-primary-default-on-light, #0066cc); font-size: 14px; line-height: 1.5; font-weight: 400; text-decoration: underline; text-underline-offset: 3px; }
     .security-hero-surface,
@@ -6012,7 +6013,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
             <rh-surface color-palette="lighter" class="portfolio-sdl-surface">
               <section class="portfolio-section wide" aria-labelledby="portfolio-sdl-title">
                 <div class="portfolio-split">
-                  <div class="portfolio-sdl-copy"><h2 id="portfolio-sdl-title">Build trustworthy software from the start</h2><p>Our industry-aligned Secure Development Lifecycle practices help Red Hat produce trustworthy, high-quality software. We harden code and supply chain infrastructure through scans and testing, and use threat models and weakness patterns to design and build with security as a primary objective.</p><rh-cta variant="primary" href="https://access.redhat.com/kb/red_hat_sdl">Explore the SDL overview</rh-cta></div>
+                  <div class="portfolio-sdl-copy"><h2 id="portfolio-sdl-title">Build trustworthy software from the start</h2><p>Our industry-aligned Secure Development Lifecycle practices help Red Hat produce trustworthy, high-quality software. We harden code and supply chain infrastructure through scans and testing, and use threat models and weakness patterns to design and build with security as a primary objective.</p><rh-cta href="https://access.redhat.com/kb/red_hat_sdl">Explore the SDL overview</rh-cta></div>
                   <div class="portfolio-resource-list">
                     <h3>Related practices</h3>
                     <div class="portfolio-resource-links">
