@@ -5295,6 +5295,16 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     .portfolio-steps { margin: 0; padding-left: 24px; display: grid; gap: 12px; }
     .portfolio-offerings { gap: 20px; }
     .portfolio-offerings rh-card { --rh-card-content-padding: 22px; min-height: 100%; }
+    .portfolio-pathway { display: block; padding-block: 56px 64px; }
+    .portfolio-pathway h2 { margin: 0 0 12px; }
+    .portfolio-pathway-intro { max-width: 760px; margin: 0 0 32px; }
+    .portfolio-pathway-scroll { overflow-x: auto; }
+    .portfolio-pathway-table { width: 100%; min-width: 1000px; border-collapse: collapse; table-layout: fixed; }
+    .portfolio-pathway-table th, .portfolio-pathway-table td { padding: 20px 16px; border-bottom: 1px solid var(--rh-color-border-subtle-on-light, #d2d2d2); text-align: left; vertical-align: top; }
+    .portfolio-pathway-table th { padding-top: 0; font-size: 1rem; font-weight: 500; }
+    .portfolio-pathway-table a { display: inline; font-size: 1.125rem; line-height: 1.4; }
+    .portfolio-pathway-table th:first-child, .portfolio-pathway-table td:first-child { padding-left: 0; }
+    .portfolio-pathway-table th:last-child, .portfolio-pathway-table td:last-child { padding-right: 0; }
     @media (max-width: 900px) {
       .portfolio-intro-grid, .portfolio-section-heading, .portfolio-split, .portfolio-video-panel { grid-template-columns: 1fr; gap: 28px; }
       .portfolio-principles-grid { grid-template-columns: 1fr; }
@@ -5936,6 +5946,24 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
               <div class="portfolio-section-heading"><div><p class="section-kicker">Security in our product offerings</p><h2 id="portfolio-offerings-title">Security across Red Hat products</h2></div><p>Built-in security capabilities help teams protect infrastructure, applications, and automation.</p></div>
               <div class="offerings portfolio-offerings"><rh-card class="offering"><h3 slot="header">Red Hat Enterprise Linux</h3><p>Security and compliance capabilities for a trusted enterprise Linux foundation.</p><rh-cta slot="footer" href="https://access.redhat.com/products/red-hat-enterprise-linux/">Explore RHEL security</rh-cta></rh-card><rh-card class="offering"><h3 slot="header">Red Hat OpenShift</h3><p>Integrated platform controls and policies for enterprise Kubernetes environments.</p><rh-cta slot="footer" href="https://www.redhat.com/en/technologies/cloud-computing/openshift">Explore OpenShift security</rh-cta></rh-card><rh-card class="offering"><h3 slot="header">Red Hat Ansible Automation Platform</h3><p>Security automation that helps reduce misconfiguration and manual risk.</p><rh-cta slot="footer" href="https://www.redhat.com/en/technologies/management/ansible">Explore security automation</rh-cta></rh-card></div>
             </section>
+            <rh-surface color-palette="lighter" class="portfolio-pathway" aria-labelledby="portfolio-pathway-title">
+              <div class="wide">
+                <h2 id="portfolio-pathway-title">Security across the product pathway</h2>
+                <p class="portfolio-pathway-intro">Explore Red Hat products and services that support security from design and build through operation, management, and adaptation.</p>
+                <div class="portfolio-pathway-scroll" role="region" aria-label="Red Hat security products by product pathway stage" tabindex="0">
+                  <table class="portfolio-pathway-table">
+                    <thead><tr><th scope="col">Design</th><th scope="col">Build</th><th scope="col">Run</th><th scope="col">Manage</th><th scope="col">Adapt</th></tr></thead>
+                    <tbody>
+                      <tr><td><a href="https://www.redhat.com/en/services/consulting">Red Hat Consulting</a></td><td><a href="https://www.redhat.com/en/technologies/cloud-computing/openshift">Red Hat OpenShift Container Platform</a></td><td><a href="https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux">Red Hat Enterprise Linux</a></td><td><a href="https://www.redhat.com/en/technologies/management/advanced-cluster-management">Red Hat Advanced Cluster Management for Kubernetes</a></td><td><a href="https://www.redhat.com/en/lightspeed">Red Hat Lightspeed (formerly Insights)</a></td></tr>
+                      <tr><td><a href="https://www.redhat.com/en/services">Red Hat Services</a></td><td><a href="https://www.redhat.com/en/products/application-foundations">Red Hat Application Services</a></td><td><a href="https://www.redhat.com/en/technologies/cloud-computing/openshift/what-was-coreos">Red Hat Enterprise Linux CoreOS</a></td><td><a href="https://www.redhat.com/en/technologies/management/ansible">Red Hat Ansible Automation Platform</a></td><td><a href="https://access.redhat.com/security/updates/advisory">Red Hat Security Advisories</a></td></tr>
+                      <tr><td><a href="https://www.redhat.com/en/services/training-and-certification">Red Hat Training</a></td><td><a href="https://www.redhat.com/en/technologies/jboss-middleware/3scale">Red Hat 3scale API Management</a></td><td><a href="https://www.redhat.com/en/technologies/cloud-computing/openstack-services-on-openshift">Red Hat OpenStack Services on OpenShift</a></td><td><a href="https://www.redhat.com/en/technologies/management/satellite">Red Hat Satellite</a></td><td></td></tr>
+                      <tr><td></td><td></td><td><a href="https://www.redhat.com/en/products">Red Hat Storage</a></td><td><a href="https://www.redhat.com/en/technologies/cloud-computing/certificate-system">Red Hat Certificate System</a></td><td></td></tr>
+                      <tr><td></td><td></td><td></td><td><a href="https://www.redhat.com/en/technologies/cloud-computing/directory-server">Red Hat Directory Server</a></td><td></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </rh-surface>
           </article>
           <article class="approach-page" aria-labelledby="approach-title" hidden>
             <header class="approach-hero"><div class="wide approach-hero-grid"><div><p class="approach-eyebrow">Security</p><h2 id="approach-title">Red Hat product security</h2><p>Red Hat believes that everyone, everywhere, is entitled to quality information needed to mitigate security and privacy risks, as well as the access to do so. We strive to protect communities of customers, contributors, and partners from digital security threats. We believe open source principles are the best way to achieve this.</p></div><div class="security-art" aria-hidden="true"><svg viewBox="0 0 400 310"><g fill="#eee"><circle cx="200" cy="150" r="105"/><circle cx="110" cy="175" r="55"/><circle cx="285" cy="170" r="68"/></g><path fill="#fff" stroke="#ee0000" stroke-width="12" d="M200 75l75 25v70c0 55-33 92-75 111-42-19-75-56-75-111v-70z"/><path fill="#d2d2d2" d="M200 88v177c35-18 61-49 61-94v-61z"/><g fill="#ee0000" font-family="monospace" font-size="20" font-weight="700"><text x="65" y="115">1 0 1</text><text x="280" y="115">0 1</text><text x="72" y="245">0 1 0</text></g></svg></div></div></header>
