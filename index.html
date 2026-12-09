@@ -5295,9 +5295,14 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     .portfolio-info-grid h2, .portfolio-info-grid h3 { margin: 0 0 20px; }
     .portfolio-link-list { margin: 0; padding-left: 22px; display: grid; gap: 12px; }
     .portfolio-info-card { --rh-card-content-padding: 28px; }
-    .portfolio-open-source-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
-    .portfolio-open-source-grid rh-card { --rh-card-content-padding: 28px; min-height: 180px; text-align: center; }
-    .portfolio-open-source-grid h3 { margin: 0; font-size: 1.25rem; line-height: 1.35; }
+    .portfolio-open-source-heading { margin-bottom: 32px; text-align: center; }
+    .portfolio-open-source-heading h2 { margin: 0; }
+    .portfolio-open-source-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 20px; align-items: stretch; }
+    .portfolio-open-source-grid rh-card { --rh-card-content-padding: 28px; height: 100%; min-height: 220px; }
+    .portfolio-open-source-grid rh-card::part(container) { height: 100%; box-sizing: border-box; }
+    .portfolio-open-source-card-header { display: grid; justify-items: center; gap: 20px; text-align: center; }
+    .portfolio-open-source-card-header h3 { margin: 0; font-size: 1.25rem; line-height: 1.35; }
+    .portfolio-open-source-index { display: grid; width: 48px; height: 48px; place-items: center; border-radius: 50%; color: var(--rh-color-brand-red, #ee0000); background: var(--rh-color-surface-lighter, #f2f2f2); font-weight: 700; }
     .portfolio-open-source-cta { display: flex; justify-content: center; margin-top: 28px; }
     .portfolio-contact { padding-block: 64px; text-align: center; }
     .portfolio-contact h2 { margin: 0 0 24px; }
@@ -5335,6 +5340,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
       .portfolio-link-grid { grid-template-columns: 1fr; }
       .portfolio-info-grid, .portfolio-principles-grid, .portfolio-open-source-grid { grid-template-columns: 1fr; }
       .portfolio-product-lockup { height: 76px; }
+      .portfolio-open-source-grid rh-card { min-height: 0; }
       .portfolio-section { padding-block: 40px; }
       .portfolio-video-section { padding-block: 32px 20px; }
       .portfolio-video-panel { padding: 24px; }
@@ -5953,7 +5959,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
             </section>
 
             <section class="portfolio-section portfolio-compact-section" aria-labelledby="portfolio-open-source-title">
-              <div class="wide"><div class="portfolio-section-heading"><div><h2 id="portfolio-open-source-title">Security in open source software</h2></div></div><div class="portfolio-open-source-grid"><rh-card color-palette="lightest"><h3 slot="header">Upstream community leadership</h3></rh-card><rh-card color-palette="lightest"><h3 slot="header">Review, track, and select packages for release</h3></rh-card><rh-card color-palette="lightest"><h3 slot="header">Static code analysis</h3></rh-card><rh-card color-palette="lightest"><h3 slot="header">Security hardening and quality assurance testing</h3></rh-card><rh-card color-palette="lightest"><h3 slot="header">Secure distribution of digitally signed packages</h3></rh-card><rh-card color-palette="lightest"><h3 slot="header">Continuous security updates</h3></rh-card></div><div class="portfolio-open-source-cta"><rh-cta href="https://www.redhat.com/en/topics/linux/what-is-selinux">How security hardening works in Red Hat Enterprise Linux</rh-cta></div></div>
+              <div class="wide"><div class="portfolio-open-source-heading"><h2 id="portfolio-open-source-title">Security in open source software</h2></div><div class="portfolio-open-source-grid"><rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><span class="portfolio-open-source-index">01</span><h3>Upstream community leadership</h3></div></rh-card><rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><span class="portfolio-open-source-index">02</span><h3>Review, track, and select packages for release</h3></div></rh-card><rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><span class="portfolio-open-source-index">03</span><h3>Static code analysis</h3></div></rh-card><rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><span class="portfolio-open-source-index">04</span><h3>Security hardening and quality assurance testing</h3></div></rh-card><rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><span class="portfolio-open-source-index">05</span><h3>Secure distribution of digitally signed packages</h3></div></rh-card><rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><span class="portfolio-open-source-index">06</span><h3>Continuous security updates</h3></div></rh-card></div><div class="portfolio-open-source-cta"><rh-cta href="https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html/security_hardening/index">How security hardening works in Red Hat Enterprise Linux</rh-cta></div></div>
             </section>
 
             <rh-surface color-palette="lighter">
