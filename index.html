@@ -4199,8 +4199,9 @@
     .advisory-choice-meta { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr) minmax(0, 1fr); gap: 12px 20px; width: 100%; min-width: 0; }
     .advisory-choice-meta span { min-width: 0; font-size: var(--rh-font-size-body-text-sm, .875rem); line-height: 1.5; }
     .advisory-choice-meta strong { display: block; overflow-wrap: anywhere; color: var(--rh-color-text-primary-on-light, #151515); font-size: inherit; font-weight: 600; }
-    rh-disclosure.advisory-architecture-disclosure { display: block; margin-top: var(--rh-space-xs, 4px); }
-    .advisory-architecture-list { margin: 0; font-size: var(--rh-font-size-body-text-sm, .875rem); line-height: 1.5; }
+    rh-tooltip.advisory-architecture-tooltip { display: inline-block; max-width: 100%; --rh-tooltip-max-width: 24rem; }
+    .advisory-architecture-trigger { appearance: none; display: inline; max-width: 100%; margin: 0; padding: 0; border: 0; border-bottom: 1px dotted currentColor; background: transparent; color: inherit; font: inherit; font-weight: 600; line-height: inherit; text-align: left; cursor: help; }
+    .advisory-architecture-trigger:focus-visible { outline: 2px solid var(--rh-color-interactive-primary-default-on-light, #0066cc); outline-offset: 3px; }
     .lightspeed-inline-callout { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 16px; align-items: center; margin-top: 12px; padding: 16px 18px; border: 1px solid var(--rhds-border); border-radius: var(--rhds-radius); background: var(--rhds-surface-subtle); color: var(--rh-color-text-primary-on-light, #151515); }
     .lightspeed-inline-icon { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--rhds-border); border-radius: 50%; color: var(--rh-color-icon-subtle, #4d4d4d); background: var(--rhds-surface); }
     .lightspeed-inline-icon svg { width: 20px; height: 20px; }
@@ -5584,7 +5585,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                       </rh-card>
                       <rh-card class="advisory-choice" color-palette="lightest">
                         <div slot="header"><h6>RHSA-2026:100687</h6><p>Critical edk2 security update</p></div>
-                        <div class="advisory-choice-meta"><span>Product<strong>RHEL 10</strong></span><span>Architectures<strong>x86_64, aarch64, ppc64le</strong><rh-disclosure class="advisory-architecture-disclosure" variant="borderless" summary="View all 4 architectures"><p class="advisory-architecture-list">x86_64, aarch64, ppc64le, s390x</p></rh-disclosure></span><span>Fix availability<strong>Available · November 18, 2026</strong></span></div>
+                        <div class="advisory-choice-meta"><span>Product<strong>RHEL 10</strong></span><span>Architectures<rh-tooltip class="advisory-architecture-tooltip" position="top" content="All architectures: x86_64, aarch64, ppc64le, s390x"><button class="advisory-architecture-trigger" type="button" aria-label="Show all architectures: x86_64, aarch64, ppc64le, s390x">x86_64, aarch64, ppc64le…</button></rh-tooltip></span><span>Fix availability<strong>Available · November 18, 2026</strong></span></div>
                       <rh-button slot="footer" variant="secondary" type="button" data-external-href="https://access.redhat.com/errata/RHSA-2026:100687">Open advisory</rh-button>
                       </rh-card>
                     </div>
