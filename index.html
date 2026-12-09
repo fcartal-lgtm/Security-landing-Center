@@ -5242,8 +5242,11 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 .support-reference-group p{margin:16px 0 0;color:var(--rh-color-text-secondary-on-light,#6a6e73);font-size:14px;line-height:1.5}
 .support-reference-group .support-link-list{margin-top:auto;padding-top:20px}
 @media(max-width:800px){.support-docs-page{width:calc(100% - 32px)}.support-docs-header{padding:40px 0 36px}.support-docs-header h2{font-size:32px}.support-docs-primary,.support-docs-reference-grid,.support-docs-compliance{grid-template-columns:1fr}.support-docs-compliance{gap:28px;padding-inline:16px}.support-link-list-inline{grid-template-columns:1fr}}
-    .portfolio-security-page { color: var(--rh-color-text-primary-on-light, #151515); }
-    .portfolio-security-page .wide { width: min(calc(100% - 64px), 1200px); max-width: none; margin-inline: auto; padding-inline: 0; }
+    .portfolio-security-page { --portfolio-content-width: 1200px; --portfolio-page-gutter: 32px; width: 100%; overflow-x: clip; color: var(--rh-color-text-primary-on-light, #151515); }
+    .portfolio-security-page .wide { width: min(calc(100% - (2 * var(--portfolio-page-gutter))), var(--portfolio-content-width)); max-width: none; margin-inline: auto; padding-inline: 0; box-sizing: border-box; }
+    .portfolio-security-page > rh-surface { display: block; width: 100%; }
+    .portfolio-video-section, .portfolio-section, .portfolio-contact, .portfolio-video-panel, .portfolio-lightwell .lightwell-feature-card { box-sizing: border-box; }
+    .portfolio-video-panel, .portfolio-lightwell .lightwell-feature-card { width: 100%; }
     .portfolio-intro { display: block; padding-block: 64px; }
     .portfolio-intro-grid { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: start; }
     .portfolio-intro h2 { margin: 8px 0 20px; font-size: clamp(2.25rem, 3.5vw, 3rem); line-height: 1.08; }
@@ -5335,7 +5338,8 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
       .portfolio-lightwell .lightwell-brand { justify-content: flex-start; }
     }
     @media (max-width: 640px) {
-      .portfolio-security-page .wide { width: calc(100% - 32px); }
+      .portfolio-security-page { --portfolio-page-gutter: 16px; }
+      .portfolio-security-page .wide { width: calc(100% - (2 * var(--portfolio-page-gutter))); }
       .portfolio-intro h2 { font-size: 2.25rem; }
       .portfolio-lead { font-size: 1.0625rem; }
       .portfolio-link-grid { grid-template-columns: 1fr; }
