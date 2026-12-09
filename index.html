@@ -5247,6 +5247,8 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     .portfolio-security-page > rh-surface { display: block; width: 100%; }
     .portfolio-video-section, .portfolio-section, .portfolio-contact, .portfolio-video-panel, .portfolio-lightwell .lightwell-feature-card { box-sizing: border-box; }
     .portfolio-video-panel, .portfolio-lightwell .lightwell-feature-card { width: 100%; }
+    .portfolio-video-section { inline-size: min(calc(100% - (2 * var(--portfolio-page-gutter))), var(--portfolio-content-width)); max-inline-size: none; margin-inline: auto; }
+    .portfolio-video-panel { inline-size: 100%; max-inline-size: none; margin-inline: 0; }
     .portfolio-intro { display: block; padding-block: 72px 64px; }
     .portfolio-intro-grid { display: grid; grid-template-columns: 1fr; gap: 48px; align-items: start; }
     .portfolio-intro-heading { max-width: 960px; }
