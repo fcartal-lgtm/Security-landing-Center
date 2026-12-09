@@ -4190,10 +4190,10 @@
     .connected-advisories > p { margin: 0 0 16px; font-size: 16px; line-height: 24px; }
     .advisory-choice-list { display: grid; gap: 12px; }
     rh-card.advisory-choice { display: block; }
-    rh-card.advisory-choice::part(container) { box-sizing: border-box; display: grid; grid-template-columns: minmax(240px,.7fr) minmax(0,1.3fr) auto; gap: 20px; align-items: center; width: 100%; min-height: 134px; padding: 32px; border-color: var(--rhds-border); border-left: 1px solid var(--rhds-border); box-shadow: none; }
+    rh-card.advisory-choice::part(container) { box-sizing: border-box; display: grid; grid-template-columns: minmax(0,7fr) minmax(0,13fr) 140px; gap: 20px; align-items: center; width: 100%; min-height: 134px; padding: 32px; border-color: var(--rhds-border); border-left: 1px solid var(--rhds-border); box-shadow: none; }
     rh-card.advisory-choice::part(header),
     rh-card.advisory-choice::part(body),
-    rh-card.advisory-choice::part(footer) { margin: 0; padding: 0; }
+    rh-card.advisory-choice::part(footer) { min-width: 0; margin: 0; padding: 0; }
     rh-card.advisory-choice h6 { margin: 0 0 6px; font-size: var(--rh-font-size-body-text-md, 1rem); font-weight: 500; line-height: 1.5; }
     rh-card.advisory-choice p { margin: 0; color: var(--rh-color-text-primary-on-light, #151515); font-size: var(--rh-font-size-body-text-sm, .875rem); line-height: 1.5; }
     .advisory-choice-meta { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr) minmax(0, 1fr); gap: 12px 20px; width: 100%; min-width: 0; }
