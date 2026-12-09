@@ -5408,6 +5408,23 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
       .cve-focused-content .vulnerability-lightwell-section .lightwell-copy { width: auto; max-width: 100%; }
       .cve-focused-content .vulnerability-lightwell-section .lightwell-brand { justify-self: start; }
     }
+    /* Figma 5655:14565 — exact Security Center header typography and rhythm. */
+    .hero { box-sizing: border-box; min-height: 212px; padding: 48px 0; }
+    .hero h1 { max-width: none; margin: 0; font-family: "Red Hat Display", "Red Hat Text", Arial, sans-serif; font-size: 40px; line-height: 52px; font-weight: 500; letter-spacing: 0; }
+    .hero .hero-copy { max-width: 711px; margin-top: 16px; font-family: "Red Hat Text", Arial, sans-serif; font-size: 16px; line-height: 24px; font-weight: 400; }
+    /* Match the closing security-approach CTA treatment. */
+    .portfolio-security-page .portfolio-contact { width: 100%; max-width: none; padding: 90px 32px 32px; text-align: center; }
+    .portfolio-contact h2 { margin: 0 0 64px; font-family: "Red Hat Display", "Red Hat Text", Arial, sans-serif; font-size: 56px; line-height: 67px; font-weight: 400; letter-spacing: 0; }
+    .portfolio-contact-cta { display: inline-flex; box-sizing: border-box; width: 424px; min-height: 120px; align-items: center; justify-content: center; border: 2px solid #151515; border-radius: 999px; color: #151515; font-family: "Red Hat Display", "Red Hat Text", Arial, sans-serif; font-size: 32px; line-height: 40px; font-weight: 700; text-decoration: none; }
+    .portfolio-contact-cta:hover { color: #151515; background: #f2f2f2; }
+    @media(max-width:640px) {
+      .hero { min-height: 0; padding: 36px 0 42px; }
+      .hero h1 { font-size: 32px; line-height: 42px; }
+      .hero .hero-copy { font-size: 16px; line-height: 24px; }
+      .portfolio-security-page .portfolio-contact { padding: 48px 16px 32px; }
+      .portfolio-contact h2 { margin-bottom: 40px; font-size: 40px; line-height: 48px; }
+      .portfolio-contact-cta { width: min(100%, 360px); min-height: 88px; font-size: 24px; line-height: 32px; }
+    }
 </style>
 </head>
 <body>
@@ -6023,7 +6040,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                 </div>
               </div>
             </rh-surface>
-            <section class="portfolio-contact wide" aria-labelledby="portfolio-contact-title"><h2 id="portfolio-contact-title">Learn more about Red Hat’s approach to security</h2><rh-cta variant="secondary" href="https://www.redhat.com/en/contact">Talk to a Red Hatter</rh-cta></section>
+            <section class="portfolio-contact wide" aria-labelledby="portfolio-contact-title"><h2 id="portfolio-contact-title">Learn more about Red Hat's approach to security</h2><a class="portfolio-contact-cta" href="https://www.redhat.com/en/contact">Talk to a Red Hatter</a></section>
           </article>
           <article class="approach-page" aria-labelledby="approach-title" hidden>
             <header class="approach-hero"><div class="wide approach-hero-grid"><div><p class="approach-eyebrow">Security</p><h2 id="approach-title">Red Hat product security</h2><p>Red Hat believes that everyone, everywhere, is entitled to quality information needed to mitigate security and privacy risks, as well as the access to do so. We strive to protect communities of customers, contributors, and partners from digital security threats. We believe open source principles are the best way to achieve this.</p></div><div class="security-art" aria-hidden="true"><svg viewBox="0 0 400 310"><g fill="#eee"><circle cx="200" cy="150" r="105"/><circle cx="110" cy="175" r="55"/><circle cx="285" cy="170" r="68"/></g><path fill="#fff" stroke="#ee0000" stroke-width="12" d="M200 75l75 25v70c0 55-33 92-75 111-42-19-75-56-75-111v-70z"/><path fill="#d2d2d2" d="M200 88v177c35-18 61-49 61-94v-61z"/><g fill="#ee0000" font-family="monospace" font-size="20" font-weight="700"><text x="65" y="115">1 0 1</text><text x="280" y="115">0 1</text><text x="72" y="245">0 1 0</text></g></svg></div></div></header>
