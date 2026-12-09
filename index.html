@@ -5271,7 +5271,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     .portfolio-section-heading { display: block; margin-bottom: 28px; }
     .portfolio-section-heading h2, .portfolio-split h2 { margin: 6px 0 0; font-size: 2rem; line-height: 1.2; }
     .portfolio-section-heading > p { max-width: 820px; margin: 12px 0 0; color: var(--rh-color-text-secondary-on-light, #4d4d4d); }
-    .portfolio-principles-grid, .portfolio-link-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 20px; align-items: stretch; }
+    .portfolio-principles-grid, .portfolio-link-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 20px; align-items: stretch; }
     .portfolio-principles-grid rh-card { --rh-card-content-padding: 22px; height: 100%; min-height: 220px; }
     .portfolio-principles-grid h3 { margin: 0; font-size: 1.25rem; }
     .portfolio-sdl-surface { display: block; }
@@ -5291,6 +5291,16 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     .portfolio-link-card { --rh-card-content-padding: 22px; height: 100%; min-height: 240px; }
     .portfolio-link-card h3, .portfolio-offerings h3 { margin: 0; font-size: 1.25rem; line-height: 1.3; }
     .portfolio-link-card p { margin: 0; color: var(--rh-color-text-secondary-on-light, #4d4d4d); }
+    .portfolio-info-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; align-items: start; }
+    .portfolio-info-grid h2, .portfolio-info-grid h3 { margin: 0 0 20px; }
+    .portfolio-link-list { margin: 0; padding-left: 22px; display: grid; gap: 12px; }
+    .portfolio-info-card { --rh-card-content-padding: 28px; }
+    .portfolio-open-source-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .portfolio-open-source-grid rh-card { --rh-card-content-padding: 28px; min-height: 180px; text-align: center; }
+    .portfolio-open-source-grid h3 { margin: 0; font-size: 1.25rem; line-height: 1.35; }
+    .portfolio-open-source-cta { display: flex; justify-content: center; margin-top: 28px; }
+    .portfolio-contact { padding-block: 64px; text-align: center; }
+    .portfolio-contact h2 { margin: 0 0 24px; }
     .portfolio-compact-section { background: var(--rh-color-surface-lighter, #f2f2f2); }
     .portfolio-steps { margin: 0; padding-left: 24px; display: grid; gap: 12px; }
     .portfolio-offerings { gap: 20px; }
@@ -5307,7 +5317,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     .portfolio-pathway-table th:last-child, .portfolio-pathway-table td:last-child { padding-right: 0; }
     @media (max-width: 900px) {
       .portfolio-intro-grid, .portfolio-section-heading, .portfolio-split, .portfolio-video-panel { grid-template-columns: 1fr; gap: 28px; }
-      .portfolio-principles-grid { grid-template-columns: 1fr; }
+      .portfolio-principles-grid, .portfolio-open-source-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .portfolio-mission-grid { grid-template-columns: 1fr; }
       .portfolio-sdl-surface .portfolio-resource-list { grid-template-columns: 1fr; }
       .portfolio-sdl-surface .portfolio-resource-list h3 { grid-column: auto; }
@@ -5319,6 +5329,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
       .portfolio-intro h2 { font-size: 2.25rem; }
       .portfolio-lead { font-size: 1.0625rem; }
       .portfolio-link-grid { grid-template-columns: 1fr; }
+      .portfolio-info-grid, .portfolio-principles-grid, .portfolio-open-source-grid { grid-template-columns: 1fr; }
       .portfolio-section { padding-block: 40px; }
       .portfolio-video-section { padding-block: 32px 20px; }
       .portfolio-video-panel { padding: 24px; }
@@ -5893,13 +5904,6 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
               </div>
             </rh-surface>
 
-            <section class="portfolio-video-section wide" aria-labelledby="portfolio-video-title">
-              <div class="portfolio-video-panel">
-                <div><p class="section-kicker">Featured video</p><h2 id="portfolio-video-title">Red Hat’s approach to security and compliance</h2><p>Learn how Red Hat applies security across open source communities, product development, and the hybrid cloud.</p></div>
-                <a class="video-frame" href="https://www.redhat.com/en/solutions/security-approach" aria-label="Watch Red Hat’s security and compliance video on redhat.com"><span class="video-play" aria-hidden="true">▶</span></a>
-              </div>
-            </section>
-
             <section class="lightwell-feature portfolio-lightwell" aria-labelledby="portfolio-lightwell-title">
               <rh-surface color-palette="darkest" class="wide lightwell-feature-card">
                 <div class="lightwell-brand" aria-label="Lightwell"><span class="lightwell-mark" aria-hidden="true"></span><span>Lightwell</span></div>
@@ -5908,11 +5912,15 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
             </section>
 
             <section class="portfolio-section wide" aria-labelledby="portfolio-principles-title">
-              <div class="portfolio-section-heading"><div><p class="section-kicker">Internal security principles</p><h2 id="portfolio-principles-title">Red Hat’s security principles</h2></div><p>Open source security principles guide how Red Hat designs, builds, and supports products.</p></div>
+              <div class="portfolio-section-heading"><div><h2 id="portfolio-principles-title">Red Hat’s security principles</h2></div><p>Our open source security principles are baked into our products, services, and support.</p></div>
               <div class="portfolio-principles-grid">
-                <rh-card><h3 slot="header">Design for resilience</h3><p>Defense in depth, separation of duty, and least privilege reduce the impact of a single failure.</p></rh-card>
-                <rh-card><h3 slot="header">Secure by design and default</h3><p>Security is built into product decisions, with reasonable controls enabled from the start.</p></rh-card>
-                <rh-card><h3 slot="header">Be transparent and threat informed</h3><p>Security information should be open when reasonable, and defenses should reflect real threats.</p></rh-card>
+                <rh-card><h3 slot="header">Defense in depth</h3><p>Failure or compromise of a single layer or component of a system should not compromise the system as a whole.</p></rh-card>
+                <rh-card><h3 slot="header">Separation of duty</h3><p>No one person, entity, or system identity should have full control or access to all elements of a policy, process, or system.</p></rh-card>
+                <rh-card><h3 slot="header">Secure by design</h3><p>Security is not an add-on, afterthought, or checklist.</p></rh-card>
+                <rh-card><h3 slot="header">Secure by default</h3><p>The default system configuration should have all reasonable security controls enabled and services not needed for basic operation disabled.</p></rh-card>
+                <rh-card><h3 slot="header">Least privilege</h3><p>Individuals, system identities, roles, entities, or execution contexts should include only the access to resources required to complete the assigned task.</p></rh-card>
+                <rh-card><h3 slot="header">Transparency</h3><p>Security issues and data, including designs, algorithms, and source code, should be freely available when reasonable.</p></rh-card>
+                <rh-card><h3 slot="header">Understand the threat</h3><p>Effective defense considers the actual threat so it can be mitigated or defended against with the appropriate response.</p></rh-card>
               </div>
             </section>
 
@@ -5926,25 +5934,26 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
             </rh-surface>
 
             <section class="portfolio-section wide" aria-labelledby="portfolio-work-title">
-              <div class="portfolio-section-heading"><div><p class="section-kicker">Security across the portfolio</p><h2 id="portfolio-work-title">What we do</h2></div><p>Explore the programs and practices that connect product security, compliance, incident response, and hybrid cloud security.</p></div>
-              <div class="portfolio-link-grid">
-                <rh-card class="portfolio-link-card"><h3 slot="header">Cyber resilience</h3><p>Red Hat and the EU Cyber Resilience Act</p><rh-cta slot="footer" href="https://www.redhat.com/en/red-hat-eu-cyber-resilience-act">Learn more</rh-cta></rh-card>
-                <rh-card class="portfolio-link-card"><h3 slot="header">Compliance and certification</h3><p>Product assurance across industries and regions</p><rh-cta slot="footer" href="https://www.redhat.com/en/solutions/compliance-approach">Learn more</rh-cta></rh-card>
-                <rh-card class="portfolio-link-card"><h3 slot="header">Vulnerability management</h3><p>Response, disclosure, and remediation practices</p><rh-cta slot="footer" href="https://access.redhat.com/security/vulnerability-management">Learn more</rh-cta></rh-card>
-                <rh-card class="portfolio-link-card"><h3 slot="header">Hybrid cloud security</h3><p>Security across infrastructure, platforms, and applications</p><rh-cta slot="footer" href="https://www.redhat.com/en/solutions/security-and-compliance-approach">Learn more</rh-cta></rh-card>
-                <rh-card class="portfolio-link-card"><h3 slot="header">Secure software development</h3><p>Practices that integrate security throughout the software development lifecycle</p><rh-cta slot="footer" href="https://www.redhat.com/en/topics/security/red-hat-sdl">Learn more</rh-cta></rh-card>
-                <rh-card class="portfolio-link-card"><h3 slot="header">Product pathway security</h3><p>Security across the design, build, run, manage, and adapt stages</p><rh-cta slot="footer" href="https://www.redhat.com/en/solutions/product-pathway-security">Learn more</rh-cta></rh-card>
-                <rh-card class="portfolio-link-card"><h3 slot="header">OpenShift security</h3><p>Platform security capabilities for applications and enterprise Kubernetes</p><rh-cta slot="footer" href="https://www.redhat.com/en/technologies/cloud-computing/openshift/security">Learn more</rh-cta></rh-card>
+              <div class="portfolio-info-grid">
+                <div><h2 id="portfolio-work-title">What we do</h2><ul class="portfolio-link-list"><li><a href="https://www.redhat.com/en/red-hat-eu-cyber-resilience-act">Red Hat and the EU Cyber Resilience Act</a></li><li><a href="https://www.redhat.com/en/solutions/compliance-approach">Compliance and certification</a></li><li><a href="https://access.redhat.com/security/vulnerability-management">Incident response</a></li><li><a href="https://www.redhat.com/en/solutions/security-and-compliance-approach">Hybrid cloud security</a></li><li><a href="https://www.redhat.com/en/topics/security/red-hat-sdl">Secure software development practices</a></li><li><a href="https://www.redhat.com/en/solutions/product-pathway-security">Security in the Red Hat product pathway</a></li><li><a href="https://www.redhat.com/en/technologies/cloud-computing/openshift/security">Enhance security with Red Hat OpenShift</a></li></ul></div>
+                <rh-card color-palette="lighter" class="portfolio-info-card"><h3 slot="header">Additional information</h3><ul class="portfolio-link-list"><li><a href="https://access.redhat.com/security/publications">Product Security publications</a></li><li><a href="https://www.redhat.com/en/blog/channel/security">Security blogs</a></li><li><a href="https://access.redhat.com/security/data">Security data</a></li><li><a href="https://access.redhat.com/security/glossary">Security glossary</a></li></ul></rh-card>
+              </div>
+            </section>
+
+            <section class="portfolio-video-section wide" aria-labelledby="portfolio-video-title">
+              <div class="portfolio-video-panel">
+                <div><h2 id="portfolio-video-title">Learn about Red Hat’s approach to security and compliance</h2><p>The job is never done. Video duration: 2:21.</p></div>
+                <a class="video-frame" href="https://www.redhat.com/en/solutions/security-approach" aria-label="Watch Red Hat’s approach to security and compliance"><span class="video-play" aria-hidden="true">▶</span></a>
               </div>
             </section>
 
             <section class="portfolio-section portfolio-compact-section" aria-labelledby="portfolio-open-source-title">
-              <div class="wide portfolio-split"><div><p class="section-kicker">Stewardship of open source principles</p><h2 id="portfolio-open-source-title">Security in open source software</h2><p>Red Hat works with upstream communities, reviews and selects packages, applies security hardening, validates quality, signs software, and delivers continuous security updates.</p></div><ol class="portfolio-steps"><li>Upstream community leadership</li><li>Package review and selection</li><li>Code analysis and testing</li><li>Security hardening and quality assurance</li><li>Signed distribution and continuous updates</li></ol></div>
+              <div class="wide"><div class="portfolio-section-heading"><div><h2 id="portfolio-open-source-title">Security in open source software</h2></div></div><div class="portfolio-open-source-grid"><rh-card color-palette="lightest"><h3 slot="header">Upstream community leadership</h3></rh-card><rh-card color-palette="lightest"><h3 slot="header">Review, track, and select packages for release</h3></rh-card><rh-card color-palette="lightest"><h3 slot="header">Static code analysis</h3></rh-card><rh-card color-palette="lightest"><h3 slot="header">Security hardening and quality assurance testing</h3></rh-card><rh-card color-palette="lightest"><h3 slot="header">Secure distribution of digitally signed packages</h3></rh-card><rh-card color-palette="lightest"><h3 slot="header">Continuous security updates</h3></rh-card></div><div class="portfolio-open-source-cta"><rh-cta href="https://www.redhat.com/en/topics/linux/what-is-selinux">How security hardening works in Red Hat Enterprise Linux</rh-cta></div></div>
             </section>
 
             <section class="portfolio-section wide" aria-labelledby="portfolio-offerings-title">
-              <div class="portfolio-section-heading"><div><p class="section-kicker">Security in our product offerings</p><h2 id="portfolio-offerings-title">Security across Red Hat products</h2></div><p>Built-in security capabilities help teams protect infrastructure, applications, and automation.</p></div>
-              <div class="offerings portfolio-offerings"><rh-card class="offering"><h3 slot="header">Red Hat Enterprise Linux</h3><p>Security and compliance capabilities for a trusted enterprise Linux foundation.</p><rh-cta slot="footer" href="https://access.redhat.com/products/red-hat-enterprise-linux/">Explore RHEL security</rh-cta></rh-card><rh-card class="offering"><h3 slot="header">Red Hat OpenShift</h3><p>Integrated platform controls and policies for enterprise Kubernetes environments.</p><rh-cta slot="footer" href="https://www.redhat.com/en/technologies/cloud-computing/openshift">Explore OpenShift security</rh-cta></rh-card><rh-card class="offering"><h3 slot="header">Red Hat Ansible Automation Platform</h3><p>Security automation that helps reduce misconfiguration and manual risk.</p><rh-cta slot="footer" href="https://www.redhat.com/en/technologies/management/ansible">Explore security automation</rh-cta></rh-card></div>
+              <div class="portfolio-section-heading"><div><h2 id="portfolio-offerings-title">Security in Red Hat offerings</h2></div></div>
+              <div class="offerings portfolio-offerings"><rh-card class="offering"><h3 slot="header">Red Hat Enterprise Linux</h3><p>The leading enterprise Linux operating system, certified on hundreds of clouds and with thousands of vendors. Built-in tools help ensure compliance and increase security.</p><rh-cta slot="footer" href="https://access.redhat.com/products/red-hat-enterprise-linux/">Learn more</rh-cta></rh-card><rh-card class="offering"><h3 slot="header">Red Hat OpenShift</h3><p>An enterprise-ready Kubernetes container platform with full-stack automated operations for hybrid cloud and multicloud deployments. Built-in capabilities support security policies and controls.</p><rh-cta slot="footer" href="https://www.redhat.com/en/technologies/cloud-computing/openshift">Learn more</rh-cta></rh-card><rh-card class="offering"><h3 slot="header">Red Hat Ansible Automation Platform</h3><p>A platform for implementing consistent enterprise-wide automation. Reduce risk from misconfigurations and manual errors while integrating security operations into the process.</p><rh-cta slot="footer" href="https://www.redhat.com/en/technologies/management/ansible">Learn more</rh-cta></rh-card></div>
             </section>
             <rh-surface color-palette="lighter" class="portfolio-pathway" aria-labelledby="portfolio-pathway-title">
               <div class="wide">
@@ -5964,6 +5973,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                 </div>
               </div>
             </rh-surface>
+            <section class="portfolio-contact wide" aria-labelledby="portfolio-contact-title"><h2 id="portfolio-contact-title">Learn more about Red Hat’s approach to security</h2><rh-cta variant="secondary" href="https://www.redhat.com/en/contact">Talk to a Red Hatter</rh-cta></section>
           </article>
           <article class="approach-page" aria-labelledby="approach-title" hidden>
             <header class="approach-hero"><div class="wide approach-hero-grid"><div><p class="approach-eyebrow">Security</p><h2 id="approach-title">Red Hat product security</h2><p>Red Hat believes that everyone, everywhere, is entitled to quality information needed to mitigate security and privacy risks, as well as the access to do so. We strive to protect communities of customers, contributors, and partners from digital security threats. We believe open source principles are the best way to achieve this.</p></div><div class="security-art" aria-hidden="true"><svg viewBox="0 0 400 310"><g fill="#eee"><circle cx="200" cy="150" r="105"/><circle cx="110" cy="175" r="55"/><circle cx="285" cy="170" r="68"/></g><path fill="#fff" stroke="#ee0000" stroke-width="12" d="M200 75l75 25v70c0 55-33 92-75 111-42-19-75-56-75-111v-70z"/><path fill="#d2d2d2" d="M200 88v177c35-18 61-49 61-94v-61z"/><g fill="#ee0000" font-family="monospace" font-size="20" font-weight="700"><text x="65" y="115">1 0 1</text><text x="280" y="115">0 1</text><text x="72" y="245">0 1 0</text></g></svg></div></div></header>
