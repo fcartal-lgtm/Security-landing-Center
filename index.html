@@ -5303,8 +5303,12 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     .portfolio-contact h2 { margin: 0 0 24px; }
     .portfolio-compact-section { background: var(--rh-color-surface-lighter, #f2f2f2); }
     .portfolio-steps { margin: 0; padding-left: 24px; display: grid; gap: 12px; }
-    .portfolio-offerings { gap: 20px; }
-    .portfolio-offerings rh-card { --rh-card-content-padding: 22px; min-height: 100%; }
+    .portfolio-offerings { gap: 24px; }
+    .portfolio-offerings rh-card { --rh-card-content-padding: 32px; min-height: 430px; height: 100%; }
+    .portfolio-offerings-heading { text-align: center; margin-bottom: 40px; }
+    .portfolio-product-lockup { display: block; width: auto; max-width: 230px; height: 92px; object-fit: contain; object-position: left center; }
+    .portfolio-offerings rh-card p { margin: 8px 0 0; font-size: 1.125rem; line-height: 1.55; }
+    .portfolio-offerings rh-cta { padding-top: 28px; }
     .portfolio-pathway { display: block; padding-block: 56px 64px; }
     .portfolio-pathway h2 { margin: 0 0 12px; }
     .portfolio-pathway-intro { max-width: 760px; margin: 0 0 32px; }
@@ -5330,6 +5334,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
       .portfolio-lead { font-size: 1.0625rem; }
       .portfolio-link-grid { grid-template-columns: 1fr; }
       .portfolio-info-grid, .portfolio-principles-grid, .portfolio-open-source-grid { grid-template-columns: 1fr; }
+      .portfolio-product-lockup { height: 76px; }
       .portfolio-section { padding-block: 40px; }
       .portfolio-video-section { padding-block: 32px 20px; }
       .portfolio-video-panel { padding: 24px; }
@@ -5936,7 +5941,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
             <section class="portfolio-section wide" aria-labelledby="portfolio-work-title">
               <div class="portfolio-info-grid">
                 <div><h2 id="portfolio-work-title">What we do</h2><ul class="portfolio-link-list"><li><a href="https://www.redhat.com/en/red-hat-eu-cyber-resilience-act">Red Hat and the EU Cyber Resilience Act</a></li><li><a href="https://www.redhat.com/en/solutions/compliance-approach">Compliance and certification</a></li><li><a href="https://access.redhat.com/security/vulnerability-management">Incident response</a></li><li><a href="https://www.redhat.com/en/solutions/security-and-compliance-approach">Hybrid cloud security</a></li><li><a href="https://www.redhat.com/en/topics/security/red-hat-sdl">Secure software development practices</a></li><li><a href="https://www.redhat.com/en/solutions/product-pathway-security">Security in the Red Hat product pathway</a></li><li><a href="https://www.redhat.com/en/technologies/cloud-computing/openshift/security">Enhance security with Red Hat OpenShift</a></li></ul></div>
-                <rh-card color-palette="lighter" class="portfolio-info-card"><h3 slot="header">Additional information</h3><ul class="portfolio-link-list"><li><a href="https://access.redhat.com/security/publications">Product Security publications</a></li><li><a href="https://www.redhat.com/en/blog/channel/security">Security blogs</a></li><li><a href="https://access.redhat.com/security/data">Security data</a></li><li><a href="https://access.redhat.com/security/glossary">Security glossary</a></li></ul></rh-card>
+                <rh-card color-palette="lighter" class="portfolio-info-card"><h3 slot="header">Additional information</h3><ul class="portfolio-link-list"><li>Latest publications<ul class="portfolio-link-list"><li><a href="https://www.forbes.com/councils/forbestechcouncil/people/vincentdanen/">Forbes Technology Council articles</a></li><li><a href="https://openssf.org/blog/2024/11/01/red-hats-collaboration-with-the-openssf-and-osv-dev-yields-results-red-hat-security-data-now-available-in-the-osv-format/">Red Hat’s collaboration with the OpenSSF and OSV.dev yields results</a></li></ul></li><li><a href="https://access.redhat.com/security/publications">Product Security publications</a></li><li><a href="https://www.redhat.com/en/blog/channel/security">Security blogs</a></li><li><a href="https://access.redhat.com/security/data">Security data</a></li><li><a href="https://access.redhat.com/security/glossary">Security glossary</a></li></ul></rh-card>
               </div>
             </section>
 
@@ -5951,10 +5956,12 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
               <div class="wide"><div class="portfolio-section-heading"><div><h2 id="portfolio-open-source-title">Security in open source software</h2></div></div><div class="portfolio-open-source-grid"><rh-card color-palette="lightest"><h3 slot="header">Upstream community leadership</h3></rh-card><rh-card color-palette="lightest"><h3 slot="header">Review, track, and select packages for release</h3></rh-card><rh-card color-palette="lightest"><h3 slot="header">Static code analysis</h3></rh-card><rh-card color-palette="lightest"><h3 slot="header">Security hardening and quality assurance testing</h3></rh-card><rh-card color-palette="lightest"><h3 slot="header">Secure distribution of digitally signed packages</h3></rh-card><rh-card color-palette="lightest"><h3 slot="header">Continuous security updates</h3></rh-card></div><div class="portfolio-open-source-cta"><rh-cta href="https://www.redhat.com/en/topics/linux/what-is-selinux">How security hardening works in Red Hat Enterprise Linux</rh-cta></div></div>
             </section>
 
-            <section class="portfolio-section wide" aria-labelledby="portfolio-offerings-title">
-              <div class="portfolio-section-heading"><div><h2 id="portfolio-offerings-title">Security in Red Hat offerings</h2></div></div>
-              <div class="offerings portfolio-offerings"><rh-card class="offering"><h3 slot="header">Red Hat Enterprise Linux</h3><p>The leading enterprise Linux operating system, certified on hundreds of clouds and with thousands of vendors. Built-in tools help ensure compliance and increase security.</p><rh-cta slot="footer" href="https://access.redhat.com/products/red-hat-enterprise-linux/">Learn more</rh-cta></rh-card><rh-card class="offering"><h3 slot="header">Red Hat OpenShift</h3><p>An enterprise-ready Kubernetes container platform with full-stack automated operations for hybrid cloud and multicloud deployments. Built-in capabilities support security policies and controls.</p><rh-cta slot="footer" href="https://www.redhat.com/en/technologies/cloud-computing/openshift">Learn more</rh-cta></rh-card><rh-card class="offering"><h3 slot="header">Red Hat Ansible Automation Platform</h3><p>A platform for implementing consistent enterprise-wide automation. Reduce risk from misconfigurations and manual errors while integrating security operations into the process.</p><rh-cta slot="footer" href="https://www.redhat.com/en/technologies/management/ansible">Learn more</rh-cta></rh-card></div>
-            </section>
+            <rh-surface color-palette="lighter">
+              <section class="portfolio-section wide" aria-labelledby="portfolio-offerings-title">
+                <div class="portfolio-offerings-heading"><h2 id="portfolio-offerings-title">Security in Red Hat offerings</h2></div>
+                <div class="offerings portfolio-offerings"><rh-card color-palette="lightest" class="offering"><img slot="header" class="portfolio-product-lockup" src="https://static.redhat.com/libs/redhat/brand-assets/2/products/red-hat-enterprise-linux--stacked.svg" alt="Red Hat Enterprise Linux"><p>The leading enterprise Linux operating system, certified on hundreds of clouds and with thousands of vendors. Built-in tools help you ensure compliance and increase security.</p><rh-cta slot="footer" href="https://access.redhat.com/products/red-hat-enterprise-linux/">Learn more</rh-cta></rh-card><rh-card color-palette="lightest" class="offering"><img slot="header" class="portfolio-product-lockup" src="https://static.redhat.com/libs/redhat/brand-assets/2/products/red-hat-openshift.svg" alt="Red Hat OpenShift"><p>An enterprise-ready Kubernetes container platform with full-stack automated operations to manage hybrid cloud and multicloud deployments. Increase container security with built-in capabilities for policies and controls.</p><rh-cta slot="footer" href="https://www.redhat.com/en/technologies/cloud-computing/openshift">Learn more</rh-cta></rh-card><rh-card color-palette="lightest" class="offering"><img slot="header" class="portfolio-product-lockup" src="https://static.redhat.com/libs/redhat/brand-assets/2/products/red-hat-ansible-automation-platform.svg" alt="Red Hat Ansible Automation Platform"><p>A platform for implementing consistent enterprise-wide automation, no matter where you are in your automation journey. Reduce risks caused by misconfigurations and manual errors while integrating security into the process.</p><rh-cta slot="footer" href="https://www.redhat.com/en/technologies/management/ansible">Learn more</rh-cta></rh-card></div>
+              </section>
+            </rh-surface>
             <rh-surface color-palette="lighter" class="portfolio-pathway" aria-labelledby="portfolio-pathway-title">
               <div class="wide">
                 <h2 id="portfolio-pathway-title">Security across the product pathway</h2>
