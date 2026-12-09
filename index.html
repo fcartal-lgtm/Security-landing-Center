@@ -4963,7 +4963,7 @@ rh-card.offering::part(container){height:100%}
 }
 .cve-focused-content .latest-cve-header h4{
   font-size:32px;
-  line-height:1.2;
+  line-height:42px;
   letter-spacing:-.01em;
   font-weight:500;
 }
@@ -5075,8 +5075,8 @@ rh-navigation-primary.security-navigation:not(:defined) a{display:block;padding:
 .vulnerability-resource-section{padding:40px 32px;background:#f2f2f2}
 .vulnerability-resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-border-subtle-on-light,#d2d2d2);background:#fff}
-.vulnerability-resource-card h4{margin:0;font-size:20px;line-height:1.25;font-weight:500}
-.vulnerability-resource-card p{font-size:15px;line-height:1.5;color:var(--rh-color-text-primary-on-light,#151515)}
+.vulnerability-resource-card h4{margin:0;font-size:24px;line-height:31px;font-weight:500}
+.vulnerability-resource-card p{font-size:16px;line-height:24px;color:var(--rh-color-text-primary-on-light,#151515)}
 .vulnerability-resource-card a[slot="footer"]{font-weight:700;text-decoration:none}
 /* Vulnerabilities tab: align the rendered body with Figma frame 5207:666. */
 .cve-focused-content .search-workspace{
@@ -5087,7 +5087,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 }
 .cve-focused-content .search-workspace h4{
   font-size:32px;
-  line-height:1.2;
+  line-height:42px;
   font-weight:500;
   letter-spacing:-.01em;
 }
@@ -5211,6 +5211,9 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
   padding-inline: 32px;
   border-bottom: 0 !important;
 }
+.cve-focused-content .journey-result-intro{max-width:900px;margin-bottom:32px}
+.cve-focused-content .journey-result-intro h4{margin:0 0 8px;font-size:40px;line-height:52px;font-weight:500;letter-spacing:-.01em}
+.cve-focused-content .journey-result-intro p{margin:0;font-size:16px;line-height:24px}
 
 @media (max-width: 760px) {
   .cve-focused-content .journey-result {
@@ -5219,11 +5222,11 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 }
 .lightwell-feature{padding:44px 0;background:#fff}
 .lightwell-feature-card{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(260px,.55fr);gap:48px;align-items:center;padding:38px 48px;border:1px solid #6a6e73;border-radius:16px;background:#151515;color:#fff}
-.lightwell-feature-card .feature-kicker{margin:0 0 22px;font-size:16px;color:#d2d2d2}
-.lightwell-feature-card h2{margin:0;font-size:34px;line-height:1.15;font-weight:500}
-.lightwell-feature-card p{max-width:760px;margin:22px 0 28px;font-size:19px;line-height:1.5;color:#fff}
-.lightwell-feature-card a{color:#92c5f9;font-size:17px;font-weight:700;text-decoration:none}
-.lightwell-brand{display:flex;align-items:center;justify-content:center;gap:24px;font-size:54px;font-weight:300;letter-spacing:.01em}
+.lightwell-feature-card .feature-kicker{margin:0 0 22px;font-size:16px;line-height:24px;color:#fff}
+.lightwell-feature-card h2{margin:0;font-size:28px;line-height:36px;font-weight:500}
+.lightwell-feature-card p{max-width:820px;margin:22px 0 28px;font-size:18px;line-height:27px;color:#fff}
+.lightwell-feature-card a{color:#92c5f9;font-size:18px;line-height:27px;font-weight:500;text-decoration:underline;text-underline-offset:4px}
+.lightwell-brand{display:flex;align-items:center;justify-content:center;gap:28px;font-size:50px;font-weight:500;letter-spacing:.01em}
 .lightwell-mark{position:relative;width:74px;height:74px;background:linear-gradient(135deg,#f2f2f2 0 49%,transparent 50%)}
 .lightwell-mark::after{content:"";position:absolute;right:0;bottom:0;width:42px;height:42px;background:linear-gradient(45deg,#fff 0 48%,#ee0000 52% 100%)}
 @media(max-width:900px){.vulnerability-resource-grid{grid-template-columns:1fr}.lightwell-feature-card{grid-template-columns:1fr}.lightwell-brand{justify-content:flex-start}}
@@ -5666,7 +5669,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
               </section>
               <section class="lightwell-feature portfolio-lightwell vulnerability-lightwell-section" aria-labelledby="portfolio-lightwell-title">
                 <rh-surface color-palette="darkest" class="wide lightwell-feature-card">
-                  <div class="lightwell-copy"><p class="feature-kicker">Featured offering</p><h2 id="portfolio-lightwell-title">Move from vulnerability discovery to remediation</h2><p>Lightwell helps teams move toward proactive protection with infrastructure built on trust and backed by IBM and Red Hat.</p><rh-cta variant="secondary" href="https://www.redhat.com/en/solutions/security-approach">Learn about Lightwell</rh-cta></div>
+                  <div class="lightwell-copy"><p class="feature-kicker">Featured product</p><h2 id="portfolio-lightwell-title">Lightwell</h2><p>Move more quickly from vulnerability discovery, to remediation, to proactive protection,<br>with infrastructure built on trust and backed by IBM and Red Hat.</p><rh-cta variant="secondary" href="https://www.redhat.com/en/solutions/security-approach">Get details on the offering</rh-cta></div>
                   <div class="lightwell-brand" aria-label="Lightwell"><span class="lightwell-mark" aria-hidden="true"></span><span>Lightwell</span></div>
                 </rh-surface>
               </section>
