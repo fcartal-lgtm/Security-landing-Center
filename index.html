@@ -5111,6 +5111,9 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
   line-height:1.5;
 }
 .cve-focused-content .search-workspace p a{font-size:inherit;text-decoration:none}
+.cve-lightspeed-alert{display:block;margin:24px 0 32px}
+.cve-lightspeed-alert h3[slot="header"]{margin:0;font-size:18px;line-height:24px;font-weight:500}
+.cve-lightspeed-alert p{margin:0;line-height:1.5}
 .cve-focused-content .search-module{
   width:min(100%,852px);
   margin:34px auto 0;
@@ -5662,6 +5665,11 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                   <h4 id="journey-result-title">CVE-2026-97631 search results</h4>
                   <p>Found one CVE record and two advisories for supported RHEL 10 systems.</p>
                 </div>
+                <rh-alert class="cve-lightspeed-alert" state="info" variant="inline">
+                  <h3 slot="header">Check whether your systems are affected</h3>
+                  <p>Use Red Hat Lightspeed to compare CVE-2026-97631 with systems registered to your organization. Sign-in is required.</p>
+                  <rh-button slot="actions" data-action="open-lightspeed" type="button" data-external-href="https://console.redhat.com/insights/vulnerability/cves/CVE-2026-97631">Check systems in Lightspeed</rh-button>
+                </rh-alert>
                 <rh-card class="connected-result-panel">
                   <div class="connected-cve-heading" slot="header">
                     <div class="journey-result-severity"><span class="journey-result-severity-label">Red Hat severity</span><span class="severity severity-critical">Critical</span></div>
