@@ -5247,7 +5247,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 @media(max-width:620px){.vulnerability-resource-section{padding:48px 16px 56px}.vulnerability-lightwell-section .lightwell-feature-card{height:auto;min-height:0}.lightwell-feature-card{padding:28px 24px}.lightwell-feature-card h2{font-size:28px}.lightwell-feature-card p{font-size:17px}.lightwell-brand{font-size:38px}}
 @media(max-width:900px){.approach-page .wide{width:calc(100% - 48px)}.approach-hero-grid{grid-template-columns:1fr}.what-grid,.video-panel{grid-template-columns:1fr}.principles,.steps,.offerings{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.approach-page .wide{width:calc(100% - 32px)}.approach-hero{padding:48px 0}.approach-hero h2{font-size:32px}.approach-section{padding:42px 0}.principles,.steps,.offerings{grid-template-columns:1fr}.approach-cta{align-items:flex-start;flex-direction:column}.approach-cta h2{font-size:28px}}
-.support-docs-page{--support-page-gutter:16px;width:100%;margin:0;color:var(--rh-color-text-primary-on-light,#151515)}
+.support-docs-page{--support-page-gutter:0px;width:100%;margin:0;color:var(--rh-color-text-primary-on-light,#151515)}
 .support-docs-header{width:calc(100% - (2 * var(--support-page-gutter)));max-width:none;margin-inline:auto;padding:48px 0 40px}
 .support-docs-header .eyebrow{margin:0 0 12px;color:var(--rh-color-text-secondary-on-light,#4d4d4d);font-size:14px;font-weight:500;letter-spacing:.04em;text-transform:uppercase}
 .support-docs-header h2{margin:0;font-size:40px;line-height:1.15;font-weight:500}
@@ -5312,7 +5312,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 .support-reference-group p{margin:16px 0 0;color:var(--rh-color-text-secondary-on-light,#6a6e73);font-size:14px;line-height:1.5}
 .support-reference-group .support-link-list{margin-top:auto;padding-top:20px}
 @media(max-width:800px){.support-docs-page{--support-page-gutter:16px;width:100%}.support-docs-header{padding:40px 0 36px}.support-docs-header h2{font-size:32px}.support-docs-primary,.support-docs-reference-grid,.support-docs-compliance{grid-template-columns:1fr}.support-docs-compliance{gap:28px;padding-inline:16px}.support-link-list-inline,.support-data-grid{grid-template-columns:1fr}.support-security-data,.support-docs-references{padding-inline:16px}.support-data-wide{grid-column:auto}}
-    .portfolio-security-page { --portfolio-content-width: 100%; --portfolio-page-gutter: 16px; --portfolio-section-space: 48px; width: 100%; margin-top: 0; overflow-x: clip; color: var(--rh-color-text-primary-on-light, #151515); }
+    .portfolio-security-page { --portfolio-content-width: 100%; --portfolio-page-gutter: 0px; --portfolio-section-space: 48px; width: 100%; margin-top: 0; overflow-x: clip; color: var(--rh-color-text-primary-on-light, #151515); }
     .portfolio-security-page .wide { width: min(calc(100% - (2 * var(--portfolio-page-gutter))), var(--portfolio-content-width)); max-width: none; margin-inline: auto; padding-inline: 0; box-sizing: border-box; }
     .portfolio-security-page > rh-surface { display: block; width: 100%; }
     .portfolio-security-page > rh-surface.portfolio-aligned-surface { width: calc(100% - (2 * var(--portfolio-page-gutter))); margin-inline: auto; }
@@ -5507,6 +5507,14 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
       .portfolio-contact-cta { width: min(100%, 208px); min-height: 48px; font-size: 16px; line-height: 24px; }
       .portfolio-resource-links { align-items: flex-start; flex-direction: column; gap: 8px; }
     }
+    /* Shared outer grid: RHDS tab panels already provide the 32px desktop inset. */
+    .cve-focused-content .search-workspace,
+    .cve-focused-content .vulnerability-lightspeed-section,
+    .cve-focused-content .latest-cve-section,
+    .cve-focused-content .journey-result,
+    .cve-focused-content .vulnerability-resource-section,
+    .cve-focused-content .vulnerability-lightwell-section { margin-inline: 0; }
+    .compliance-browser { width: 100%; }
 </style>
 </head>
 <body>
