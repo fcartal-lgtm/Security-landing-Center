@@ -5509,24 +5509,13 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     /* One outer alignment rule: every tab page begins 32px from each viewport edge. */
     :is(.security-tab-panel, rh-tab-panel) > .cve-focused-content,
     :is(.security-tab-panel, rh-tab-panel) > .errata-page,
-    :is(.security-tab-panel, rh-tab-panel) > .compliance-page,
-    :is(.security-tab-panel, rh-tab-panel) > .support-docs-page,
-    :is(.security-tab-panel, rh-tab-panel) > .portfolio-security-page {
+    :is(.security-tab-panel, rh-tab-panel) > .compliance-page {
       box-sizing: border-box;
       width: calc(100vw - 64px);
       max-width: none;
       margin-left: calc(50% - 50vw + 32px);
       margin-right: 0;
     }
-    .portfolio-security-page { --portfolio-content-width: 100%; --portfolio-page-gutter: 0px; }
-    .portfolio-security-page .wide,
-    .portfolio-security-page > rh-surface { width: 100%; }
-    .support-docs-header,
-    .support-docs-primary { width: 100%; }
-    .support-docs-compliance,
-    .support-security-data,
-    .support-docs-references { box-sizing: border-box; width: 100%; margin-inline: 0; }
-    .support-security-data { padding-inline: 0; }
     .cve-focused-content .search-workspace,
     .cve-focused-content .vulnerability-lightspeed-section,
     .cve-focused-content .latest-cve-section,
@@ -5537,13 +5526,11 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     .cve-focused-content .vulnerability-lightwell-section { padding-inline: 0; }
     .compliance-browser { width: 100%; }
     /* Gray section content follows its own inset without changing components inside. */
-    .portfolio-security-page > rh-surface[color-palette="lighter"],
     .compliance-hero {
       box-sizing: border-box;
       padding-inline: 32px;
     }
     @media(max-width:640px) {
-      .portfolio-security-page > rh-surface[color-palette="lighter"],
       .compliance-hero { padding-inline: 24px; }
     }
 </style>
