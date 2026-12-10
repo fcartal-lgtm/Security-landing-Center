@@ -5383,12 +5383,10 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     .portfolio-offerings-heading h2,
     .portfolio-pathway h2 { margin: 0; font-size: 1.75rem; line-height: 2.25rem; font-weight: 500; }
     .portfolio-open-source-layout { display: grid; grid-template-columns: minmax(0, .9fr) minmax(440px, 1.1fr); gap: 40px; align-items: start; }
-    .portfolio-open-source-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
-    .portfolio-open-source-grid rh-card { --rh-card-header-padding: 24px; --rh-card-content-padding: 24px; height: 100%; min-height: 112px; }
-    .portfolio-open-source-grid rh-card::part(container) { height: 100%; box-sizing: border-box; }
-    .portfolio-open-source-grid rh-card::part(header) { height: 100%; box-sizing: border-box; }
-    .portfolio-open-source-card-header { display: flex; min-height: 64px; align-items: center; justify-content: center; text-align: center; }
-    .portfolio-open-source-card-header h3 { margin: 0; font-size: .9375rem; line-height: 1.35; }
+    .portfolio-open-source-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 32px; margin: 0; padding: 0; list-style: none; }
+    .portfolio-open-source-item { display: flex; min-height: 48px; align-items: center; gap: 14px; padding-block: 8px; }
+    .portfolio-open-source-item::before { content: ""; flex: 0 0 8px; width: 8px; height: 8px; background: var(--rh-color-brand-red-on-light, #ee0000); }
+    .portfolio-open-source-item h3 { margin: 0; font-size: 1rem; line-height: 1.5; font-weight: 500; }
     .portfolio-open-source-media { display: block; width: 100%; aspect-ratio: 2.19 / 1; object-fit: cover; align-self: start; background: #043b49; }
     .portfolio-open-source-cta { display: flex; justify-content: flex-start; margin-top: 20px; }
     .portfolio-contact { padding-block: var(--portfolio-section-space); text-align: center; }
@@ -5448,7 +5446,6 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
       .portfolio-link-grid { grid-template-columns: 1fr; }
       .portfolio-info-grid, .portfolio-principles-grid, .portfolio-open-source-grid { grid-template-columns: 1fr; }
       .portfolio-product-lockup { height: 76px; }
-      .portfolio-open-source-grid rh-card { min-height: 0; }
       .portfolio-section { padding-block: 40px; }
       .portfolio-video-section { padding-block: 32px 20px; }
       .portfolio-video-panel { padding: 0; }
@@ -6194,14 +6191,14 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                 <div class="portfolio-open-source-heading"><h2 id="portfolio-open-source-title">Security in open source software</h2></div>
                 <div class="portfolio-open-source-layout">
                   <div>
-                    <div class="portfolio-open-source-grid">
-                      <rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><h3>Upstream community leadership</h3></div></rh-card>
-                      <rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><h3>Review and select packages</h3></div></rh-card>
-                      <rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><h3>Static code analysis</h3></div></rh-card>
-                      <rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><h3>Security hardening and testing</h3></div></rh-card>
-                      <rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><h3>Secure package distribution</h3></div></rh-card>
-                      <rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><h3>Continuous security updates</h3></div></rh-card>
-                    </div>
+                    <ul class="portfolio-open-source-grid">
+                      <li class="portfolio-open-source-item"><h3>Upstream community leadership</h3></li>
+                      <li class="portfolio-open-source-item"><h3>Review and select packages</h3></li>
+                      <li class="portfolio-open-source-item"><h3>Static code analysis</h3></li>
+                      <li class="portfolio-open-source-item"><h3>Security hardening and testing</h3></li>
+                      <li class="portfolio-open-source-item"><h3>Secure package distribution</h3></li>
+                      <li class="portfolio-open-source-item"><h3>Continuous security updates</h3></li>
+                    </ul>
                     <div class="portfolio-open-source-cta"><rh-cta href="https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html/security_hardening/index">How security hardening works in Red Hat Enterprise Linux</rh-cta></div>
                   </div>
                   <img class="portfolio-open-source-media" src="assets/security-response-process.png" alt="Red Hat security response process from identifying a vulnerability through releasing advisories and patches">
