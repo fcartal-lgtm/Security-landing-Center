@@ -5078,38 +5078,41 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 /* Vulnerabilities tab: align the rendered body with Figma frame 5207:666. */
 .cve-focused-content .search-workspace{
   margin-inline:calc(50% - 50vw + 32px);
-  padding:42px 32px 32px;
+  padding:42px 32px 40px;
   border-bottom:0;
   background:var(--rh-color-surface-lighter,#f2f2f2);
+  text-align:center;
 }
 .cve-focused-content .search-workspace h4{
-  font-size:32px;
-  line-height:42px;
+  font-size:40px;
+  line-height:52px;
   font-weight:500;
   letter-spacing:-.01em;
 }
+.cve-focused-content .search-workspace > div:first-child{width:100%}
 .cve-focused-content .search-workspace p{
-  max-width:660px;
-  margin-top:22px;
-  font-size:16px;
+  max-width:none;
+  margin-top:16px;
+  font-size:18px;
   line-height:1.5;
 }
+.cve-focused-content .search-workspace p a{font-size:inherit;text-decoration:none}
 .cve-focused-content .search-module{
-  width:min(100%,852px);
-  margin-top:34px;
-  padding:30px 24px 24px;
+  width:100%;
+  margin-top:40px;
+  padding:32px;
   border:0;
   border-radius:0;
   box-shadow:none;
 }
 .cve-focused-content .search-module-row{
-  grid-template-columns:minmax(260px,1fr) 200px auto;
-  gap:16px;
+  grid-template-columns:minmax(260px,1fr) auto;
+  gap:24px;
 }
 .cve-focused-content .search-module input,
 .cve-focused-content .product-select-trigger{
-  min-height:38px;
-  height:38px;
+  min-height:52px;
+  height:52px;
   padding-inline:12px;
   border-color:var(--rh-color-border-subtle-on-light,#8a8d90);
   border-width:1px;
@@ -5126,8 +5129,8 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
   text-overflow:ellipsis;
 }
 .cve-focused-content .search-module-row rh-button::part(button){
-  min-height:38px;
-  height:38px;
+  min-height:52px;
+  height:52px;
   padding-inline:18px;
 }
 .cve-focused-content .product-select-menu{
@@ -5135,16 +5138,16 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
   top:calc(100% + 2px);
 }
 .cve-focused-content .search-secondary-actions{
-  margin-top:18px;
+  margin-top:24px;
   padding-top:0;
   border-top:0;
 }
-.cve-focused-content .search-secondary-links{gap:28px}
+.cve-focused-content .search-secondary-links{gap:48px}
 .cve-focused-content .search-secondary-links a{
   display:inline-flex;
   align-items:center;
   min-height:24px;
-  font-size:14px;
+  font-size:16px;
   font-weight:400;
   line-height:1.5;
   text-decoration:none;
@@ -5514,32 +5517,16 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
               </div>
               <section class="search-workspace">
                 <div>
-                  <h4>Red Hat CVE Database</h4>
-                  <p>Search by CVE ID and optionally narrow results by product.</p>
+                  <h4>Find a CVE by number</h4>
+                  <p>You can also filter the <a href="https://access.redhat.com/security/security-updates/cve">CVE database</a> by product, severity, date or more.</p>
                   <div class="search-module">
                     <div class="search-module-row">
-                      <input id="cve-search" aria-label="Search by CVE ID" placeholder="Search CVE-2026-97631..." />
-                      <select aria-label="Filter CVEs by product">
-                        <option value="">All products</option>
-                        <option value="rhel">Red Hat Enterprise Linux</option>
-                        <option value="openshift">Red Hat OpenShift</option>
-                        <option value="ansible">Red Hat Ansible Automation Platform</option>
-                        <option value="acm">Red Hat Advanced Cluster Management for Kubernetes</option>
-                        <option value="acs">Red Hat Advanced Cluster Security for Kubernetes</option>
-                        <option value="ceph">Red Hat Ceph Storage</option>
-                        <option value="eap">JBoss Enterprise Application Platform</option>
-                        <option value="hardened-images">Red Hat Hardened Images</option>
-                        <option value="openjdk">Red Hat builds of OpenJDK</option>
-                        <option value="openstack">Red Hat OpenStack Platform</option>
-                        <option value="quay">Red Hat Quay</option>
-                        <option value="satellite">Red Hat Satellite</option>
-                      </select>
+                      <input id="cve-search" aria-label="Search by CVE or RHSA ID" placeholder="Search CVE-2026-97631 or RHSA-2026:96240..." />
                       <rh-button type="button">Search CVEs</rh-button>
                     </div>
                     <div class="search-secondary-actions">
                       <div class="search-secondary-links">
-                        <a href="https://access.redhat.com/security/security-updates/security-advisories">Security advisories</a>
-                        <a href="https://access.redhat.com/security/security-updates/cve">CVE database</a>
+                        <a href="https://access.redhat.com/security/security-updates/security-advisories">Security Advisories</a>
                         <a href="https://access.redhat.com/security/vulnerabilities">Security bulletins</a>
                       </div>
                     </div>
