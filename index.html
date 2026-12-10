@@ -5533,20 +5533,24 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     @media(max-width:640px) {
       .compliance-hero { padding-inline: 24px; }
     }
-    /* Align only gray section surfaces; preserve each tab's existing content layout. */
-    .portfolio-security-page > rh-surface[color-palette="lighter"],
-    .support-docs-compliance,
-    .support-docs-references {
+    /* Use the same outer page wrapper as the Vulnerabilities tab. */
+    .portfolio-security-page {
       box-sizing: border-box;
       width: calc(100vw - 64px);
       max-width: none;
       margin-left: calc(50% - 50vw + 32px);
       margin-right: 0;
+    }
+    /* Align only Product Security gray surfaces; preserve all inner layouts. */
+    .portfolio-security-page > rh-surface[color-palette="lighter"] {
+      box-sizing: border-box;
+      width: 100%;
+      max-width: none;
+      margin-inline: 0;
       padding-inline: 32px;
     }
     /* Shared typography for page and major section titles, excluding card headings. */
     .portfolio-intro h2,
-    .support-docs-header h2,
     .compliance-hero h1 {
       font-family: "Red Hat Display", "Red Hat Text", Arial, sans-serif;
       font-size: 40px;
@@ -5559,10 +5563,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     .portfolio-open-source-heading h2,
     .portfolio-policy-section > h2,
     .portfolio-offerings-feature h2,
-    .portfolio-contact h2,
-    .support-docs-compliance h3,
-    .support-security-data-header h3,
-    .support-docs-references h3 {
+    .portfolio-contact h2 {
       font-family: "Red Hat Display", "Red Hat Text", Arial, sans-serif;
       font-size: 28px;
       line-height: 36px;
@@ -5570,21 +5571,16 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
       letter-spacing: 0;
     }
     @media(max-width:640px) {
-      .portfolio-security-page > rh-surface[color-palette="lighter"],
-      .support-docs-compliance,
-      .support-docs-references { padding-inline: 24px; }
+      .portfolio-security-page { width: calc(100vw - 32px); margin-left: calc(50% - 50vw + 16px); }
+      .portfolio-security-page > rh-surface[color-palette="lighter"] { padding-inline: 24px; }
       .portfolio-intro h2,
-      .support-docs-header h2,
       .compliance-hero h1 { font-size: 32px; line-height: 40px; }
       .portfolio-section-heading h2,
       .portfolio-sdl-copy h2,
       .portfolio-open-source-heading h2,
       .portfolio-policy-section > h2,
       .portfolio-offerings-feature h2,
-      .portfolio-contact h2,
-      .support-docs-compliance h3,
-      .support-security-data-header h3,
-      .support-docs-references h3 { font-size: 24px; line-height: 32px; }
+      .portfolio-contact h2 { font-size: 24px; line-height: 32px; }
     }
 </style>
 </head>
