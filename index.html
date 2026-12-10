@@ -5337,6 +5337,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     .portfolio-video-panel .portfolio-video-meta { margin: 0; color: var(--rh-color-text-secondary-on-light, #4d4d4d); font-size: .875rem; line-height: 1.45; }
     .portfolio-video-panel .video-frame { width: 100%; min-height: 0; }
     .portfolio-video-panel a.video-frame { text-decoration: none; }
+    .portfolio-video-panel .video-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
     .portfolio-lightwell { padding-block: 44px; background: #fff; }
     .portfolio-lightwell + .portfolio-section { padding-top: 32px; }
     .portfolio-lightwell .lightwell-feature-card { grid-template-columns: minmax(0, 1.45fr) minmax(260px, .55fr); gap: 48px; min-height: 0; padding: 38px 48px; border: 1px solid #6a6e73; border-radius: 16px; background: #151515; }
@@ -6143,7 +6144,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                 </section>
                 <section class="portfolio-video-section" aria-labelledby="portfolio-video-title">
                   <div class="portfolio-video-panel">
-                    <a class="video-frame" href="https://www.redhat.com/en/solutions/security-approach" aria-label="Watch Red Hat’s approach to security and compliance"><span class="video-play" aria-hidden="true">▶</span></a>
+                    <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/sBZLkyAMaLg" title="Red Hat’s approach to security and compliance" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
                     <div class="portfolio-video-copy"><p class="portfolio-video-kicker">Featured video</p><h3 id="portfolio-video-title">Red Hat’s approach to security and compliance</h3><p class="portfolio-video-meta">The job is never done. Video duration: 2:21.</p></div>
                   </div>
                 </section>
