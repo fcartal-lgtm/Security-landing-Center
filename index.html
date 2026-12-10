@@ -5393,7 +5393,8 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     .portfolio-open-source-cta { display: flex; justify-content: flex-start; margin-top: 20px; }
     .portfolio-contact { padding-block: var(--portfolio-section-space); text-align: center; }
     .portfolio-contact h2 { margin: 0 0 24px; }
-    .portfolio-compact-section { background: var(--rh-color-surface-lighter, #f2f2f2); }
+    .portfolio-open-source-surface { display: block; background: var(--rh-color-surface-lighter, #f2f2f2); }
+    .portfolio-compact-section { background: transparent; }
     .portfolio-steps { margin: 0; padding-left: 24px; display: grid; gap: 12px; }
     .portfolio-offerings { gap: 24px; }
     .portfolio-offerings rh-card { --rh-card-content-padding: 32px; min-height: 430px; height: 100%; }
@@ -6111,7 +6112,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
               </section>
             </rh-surface>
 
-            <rh-surface color-palette="lighter">
+            <rh-surface color-palette="lighter" class="portfolio-open-source-surface">
             <section class="portfolio-section portfolio-compact-section" aria-labelledby="portfolio-open-source-title">
               <div class="wide">
                 <div class="portfolio-open-source-heading"><h2 id="portfolio-open-source-title">Security in open source software</h2></div>
