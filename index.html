@@ -5368,17 +5368,19 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     .portfolio-info-grid h2, .portfolio-info-grid h3 { margin: 0 0 20px; }
     .portfolio-link-list { margin: 0; padding-left: 22px; display: grid; gap: 12px; }
     .portfolio-info-card { --rh-card-content-padding: 28px; }
-    .portfolio-open-source-heading { margin-bottom: 20px; text-align: center; }
+    .portfolio-open-source-heading { margin-bottom: 20px; text-align: left; }
     .portfolio-open-source-heading h2,
     .portfolio-offerings-heading h2,
     .portfolio-pathway h2 { margin: 0; font-size: 1.75rem; line-height: 2.25rem; font-weight: 500; }
-    .portfolio-open-source-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 20px; align-items: stretch; }
-    .portfolio-open-source-grid rh-card { --rh-card-content-padding: 18px; height: 100%; min-height: 112px; }
+    .portfolio-open-source-layout { display: grid; grid-template-columns: minmax(0, .9fr) minmax(440px, 1.1fr); gap: 40px; align-items: center; }
+    .portfolio-open-source-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: stretch; }
+    .portfolio-open-source-grid rh-card { --rh-card-content-padding: 14px; height: 100%; min-height: 84px; }
     .portfolio-open-source-grid rh-card::part(container) { height: 100%; box-sizing: border-box; }
-    .portfolio-open-source-card-header { display: grid; justify-items: center; gap: 10px; text-align: center; }
-    .portfolio-open-source-card-header h3 { margin: 0; font-size: 1.0625rem; line-height: 1.3; }
-    rh-tag.portfolio-open-source-index { justify-self: center; }
-    .portfolio-open-source-cta { display: flex; justify-content: center; margin-top: 28px; }
+    .portfolio-open-source-card-header { display: grid; justify-items: start; gap: 8px; text-align: left; }
+    .portfolio-open-source-card-header h3 { margin: 0; font-size: .9375rem; line-height: 1.35; }
+    rh-tag.portfolio-open-source-index { justify-self: start; }
+    .portfolio-open-source-media { display: block; width: 100%; aspect-ratio: 2.19 / 1; object-fit: cover; background: #043b49; }
+    .portfolio-open-source-cta { display: flex; justify-content: flex-start; margin-top: 20px; }
     .portfolio-contact { padding-block: 64px; text-align: center; }
     .portfolio-contact h2 { margin: 0 0 24px; }
     .portfolio-compact-section { background: var(--rh-color-surface-lightest, #fff); }
@@ -5390,6 +5392,16 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     .portfolio-offerings rh-card:nth-child(3) .portfolio-product-lockup { width: 400px; }
     .portfolio-offerings rh-card p { margin: 8px 0 0; font-size: 1.125rem; line-height: 1.55; }
     .portfolio-offerings rh-cta { padding-top: 28px; }
+    .portfolio-offerings-feature { display: grid; grid-template-columns: minmax(0, .85fr) minmax(420px, 1.15fr); gap: 48px; align-items: center; }
+    .portfolio-offerings-feature h2 { max-width: 480px; margin: 0; font-size: 1.75rem; line-height: 1.25; font-weight: 500; }
+    .portfolio-offerings-illustration { display: block; width: 100%; max-height: 360px; object-fit: contain; background: #fff; }
+    .portfolio-policy-section { padding-block: 44px; }
+    .portfolio-policy-section > h2 { margin: 0 0 24px; font-size: 1.75rem; line-height: 1.25; font-weight: 500; }
+    .portfolio-policy-tabs { --rh-tabs-link-padding-block-start: 12px; --rh-tabs-link-padding-block-end: 12px; --rh-tabs-link-padding-inline-start: 18px; --rh-tabs-link-padding-inline-end: 18px; }
+    .portfolio-policy-panel { padding-block: 24px 8px; }
+    .portfolio-policy-panel h3 { margin: 0 0 12px; font-size: 1.375rem; line-height: 1.3; font-weight: 500; }
+    .portfolio-policy-panel p { max-width: 900px; margin: 0 0 16px; color: var(--rh-color-text-secondary-on-light, #4d4d4d); line-height: 1.55; }
+    .portfolio-policy-panel ul { display: grid; gap: 8px; margin: 0; padding-left: 22px; }
     .portfolio-pathway { display: block; padding-block: 56px 64px; }
     .portfolio-pathway h2 { margin-bottom: 12px; }
     .portfolio-pathway-intro { max-width: 760px; margin: 0 0 32px; }
@@ -5408,6 +5420,8 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
       .portfolio-intro-heading { grid-column: auto; }
       .portfolio-intro .portfolio-video-section { max-width: 520px; align-self: start; }
       .portfolio-principles-grid, .portfolio-open-source-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .portfolio-open-source-layout, .portfolio-offerings-feature { grid-template-columns: 1fr; }
+      .portfolio-open-source-media, .portfolio-offerings-illustration { max-width: 680px; }
       .portfolio-mission-grid { grid-template-columns: 1fr; }
       .portfolio-sdl-surface .portfolio-resource-list { grid-template-columns: 1fr; }
       .portfolio-sdl-surface .portfolio-resource-list h3 { grid-column: auto; }
@@ -5515,11 +5529,11 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     <section id="resource-links" class="section category-section hub-section">
       <div class="container">
         <div class="security-tab-strip" role="tablist" aria-label="Security Center domains">
-          <button type="button" role="tab" aria-selected="true" aria-label="Portfolio Security" data-tab-index="0">Portfolio Security</button>
+          <button type="button" role="tab" aria-selected="true" aria-label="Product Security" data-tab-index="0">Product Security</button>
           <button type="button" role="tab" aria-selected="false" aria-label="Vulnerabilities" data-tab-index="1">Vulnerabilities</button>
           <button type="button" role="tab" aria-selected="false" aria-label="Errata" data-tab-index="2">Errata</button>
           <button type="button" role="tab" aria-selected="false" aria-label="Compliance, Governance, and Privacy" data-tab-index="3">Compliance</button>
-          <button type="button" role="tab" aria-selected="false" aria-label="Security resources" data-tab-index="4">Security resources</button>
+          <button type="button" role="tab" aria-selected="false" aria-label="Security Resources" data-tab-index="4">Security Resources</button>
         </div>
         <div class="security-category-tabs">
           <button type="button" class="internal-tab" hidden active>Vulnerabilities &amp; Incident Management</button>
@@ -5985,10 +5999,10 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
             </div>
           </section>
 
-          <button type="button" class="internal-tab" hidden>Security resources</button>
+          <button type="button" class="internal-tab" hidden>Security Resources</button>
           <section class="security-tab-panel">
             <div class="support-docs-page">
-              <header class="support-docs-header"><h2>Security resources</h2><p>Find Red Hat vulnerability policies, compliance guidance, lifecycle information, and security data.</p></header>
+              <header class="support-docs-header"><h2>Security Resources</h2><p>Find Red Hat vulnerability policies, compliance guidance, lifecycle information, and security data.</p></header>
               <div class="support-docs-primary" aria-label="Security resource categories">
                 <rh-card class="support-docs-section" color-palette="lightest" aria-labelledby="vulnerability-title"><h3 slot="header" id="vulnerability-title">Vulnerability</h3><ul class="support-link-list"><li><a href="https://access.redhat.com/security/lifecycle-security-update-policy">Security Update Policy</a></li><li><a href="https://access.redhat.com/articles/red_hat_cna_vulnerability_disclosure_policy">Vulnerability Disclosure Policy</a></li><li><a href="https://access.redhat.com/articles/2968471">Incident response plan</a></li><li><a href="https://access.redhat.com/security/updates/classification/">Severity ratings</a></li><li><a href="https://access.redhat.com/security/vulnerability-management">Vulnerability management</a></li></ul></rh-card>
                 <rh-card class="support-docs-section" color-palette="lightest" aria-labelledby="vulnerability-metadata-title"><h3 slot="header" id="vulnerability-metadata-title">Vulnerability Metadata</h3><ul class="support-metadata-list"><li><h4>Repository to CPE Mapping</h4><p>Match OVAL security data to installed RPMs.</p><a href="https://security.access.redhat.com/data/meta/v1/repository-to-cpe.json">repository-to-cpe.json</a></li><li><h4>RHSA RSS feed</h4><p>Review Red Hat security advisories released in the last three days.</p><a href="https://security.access.redhat.com/data/meta/v1/rhsa.rss">rhsa.rss</a></li><li><h4>CPE Dictionary</h4><p>Reference the CPE names used for Red Hat products.</p><a href="https://security.access.redhat.com/data/meta/v1/cpe-dictionary.xml">cpe-dictionary.xml</a></li></ul></rh-card>
@@ -5997,7 +6011,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
               <section class="support-security-data" aria-labelledby="security-data-title">
                 <div class="support-security-data-header">
                   <h3 id="security-data-title">Security Data</h3>
-                  <p>Red Hat Product Security is committed to providing tools and security data to help security measurement. A part of this commitment is our active participation in various projects such as the CVE Project, the OASIS CSAF technical committee, or SBOM/VEX forums. We provide the raw data below so customers and researchers can produce their own metrics, for their own unique situations, and hold us accountable. You can also read about <a href="https://openssf.org/blog/2024/11/01/red-hats-collaboration-with-the-openssf-and-osv-dev-yields-results-red-hat-security-data-now-available-in-the-osv-format/">Red Hat’s collaboration with the OpenSSF and OSV.dev</a>. To receive notifications when we fix bugs and add new features, please follow the official <a href="https://access.redhat.com/articles/5554431">Red Hat Security Data Changelog</a>.</p>
+                  <p>Red Hat Product Security is committed to providing tools and security data to help security measurement. A part of this commitment is our active participation in various projects such as the CVE Project, the OASIS CSAF technical committee, or SBOM/VEX forums. We provide the raw data below so customers and researchers can produce their own metrics, for their own unique situations, and hold us accountable. You can also read about <a href="https://openssf.org/blog/2024/11/01/red-hats-collaboration-with-the-openssf-and-osv-dev-yields-results-red-hat-security-data-now-available-in-the-osv-format/">Red Hat’s collaboration with the OpenSSF and OSV.dev</a>. Retired security data files are available in the <a href="https://security.access.redhat.com/data/archive/">Security Data archive</a>, with each file marked by its last-updated date (YYYYMMDD). To receive notifications when we fix bugs and add new features, please follow the official <a href="https://access.redhat.com/articles/5554431">Red Hat Security Data Changelog</a>.</p>
                   <p>The data resources linked on this page as well as their alternative representations available through the <a href="https://access.redhat.com/documentation/en-us/red_hat_security_data_api/1.0/html/red_hat_security_data_api/index">Security Data API</a> are licensed under the <a href="https://access.redhat.com/bounce/?externalURL=https%3A%2F%2Fcreativecommons.org%2Flicenses%2Fby%2F4.0%2F">Creative Commons Attribution 4.0 International License</a>. If you distribute this content or a modified version of it, you must provide attribution to Red Hat and provide a link to the original.</p>
                 </div>
                 <div class="support-data-grid">
@@ -6022,11 +6036,6 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                     <p>OVAL definitions are available for vulnerabilities that were addressed in errata for Red Hat Enterprise Linux and select additional products. To completely evaluate your system you will need to evaluate it against the streams for all products installed on that system.</p>
                     <ul class="support-data-links"><li><a href="https://access.redhat.com/articles/221883">OVAL compatibility FAQ</a></li><li><a href="https://security.access.redhat.com/data/oval/v2/">OVAL Streams directory</a></li><li><a href="https://security.access.redhat.com/data/metrics/ds/v2/">SCAP source data stream files</a></li></ul>
                   </rh-card>
-                  <rh-card color-palette="lightest" class="support-data-wide">
-                    <h4 slot="header">Security Data Archive</h4>
-                    <p>Security data files that have been retired are available in an archive. Each file is marked with a date (YYYYMMDD) when it was last updated:</p>
-                    <ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/archive/">Link to Security Data archive</a></li></ul>
-                  </rh-card>
                 </div>
                 <div class="support-data-category"><h4>Category:</h4><a href="https://access.redhat.com/search?q=category%3A%28%22Secure%22%29">Secure</a></div>
               </section>
@@ -6034,13 +6043,13 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
             </div>
           </section>
 
-          <button type="button" class="internal-tab" hidden>Portfolio Security</button>
+          <button type="button" class="internal-tab" hidden>Product Security</button>
 <section class="security-tab-panel">
           <article class="portfolio-security-page" aria-labelledby="product-security-title">
             <rh-surface color-palette="lighter" class="portfolio-intro" aria-labelledby="product-security-title">
               <div class="wide portfolio-intro-grid">
                 <div class="portfolio-intro-heading">
-                  <h2 id="product-security-title">Portfolio Security</h2>
+                  <h2 id="product-security-title">Product Security</h2>
                   <p class="portfolio-lead">Red Hat Product Security is committed to ensuring that everyone, everywhere, can access the quality information needed to mitigate security and privacy risks. We strive to protect communities of customers, contributors, and partners from digital security threats. We believe open source principles are the best way to achieve this.</p>
                 </div>
                 <section class="portfolio-mission" aria-labelledby="portfolio-mission-title">
@@ -6091,13 +6100,38 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
             </rh-surface>
 
             <section class="portfolio-section portfolio-compact-section" aria-labelledby="portfolio-open-source-title">
-              <div class="wide"><div class="portfolio-open-source-heading"><h2 id="portfolio-open-source-title">Security in open source software</h2></div><div class="portfolio-open-source-grid"><rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><rh-tag class="portfolio-open-source-index" color="gray" variant="outline" size="compact">Step 1</rh-tag><h3>Upstream community leadership</h3></div></rh-card><rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><rh-tag class="portfolio-open-source-index" color="gray" variant="outline" size="compact">Step 2</rh-tag><h3>Review, track, and select packages for release</h3></div></rh-card><rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><rh-tag class="portfolio-open-source-index" color="gray" variant="outline" size="compact">Step 3</rh-tag><h3>Static code analysis</h3></div></rh-card><rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><rh-tag class="portfolio-open-source-index" color="gray" variant="outline" size="compact">Step 4</rh-tag><h3>Security hardening and quality assurance testing</h3></div></rh-card><rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><rh-tag class="portfolio-open-source-index" color="gray" variant="outline" size="compact">Step 5</rh-tag><h3>Secure distribution of digitally signed packages</h3></div></rh-card><rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><rh-tag class="portfolio-open-source-index" color="gray" variant="outline" size="compact">Step 6</rh-tag><h3>Continuous security updates</h3></div></rh-card></div><div class="portfolio-open-source-cta"><rh-cta href="https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html/security_hardening/index">How security hardening works in Red Hat Enterprise Linux</rh-cta></div></div>
+              <div class="wide">
+                <div class="portfolio-open-source-heading"><h2 id="portfolio-open-source-title">Security in open source software</h2></div>
+                <div class="portfolio-open-source-layout">
+                  <div>
+                    <div class="portfolio-open-source-grid"><rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><rh-tag class="portfolio-open-source-index" color="gray" variant="outline" size="compact">Step 1</rh-tag><h3>Upstream community leadership</h3></div></rh-card><rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><rh-tag class="portfolio-open-source-index" color="gray" variant="outline" size="compact">Step 2</rh-tag><h3>Review and select packages</h3></div></rh-card><rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><rh-tag class="portfolio-open-source-index" color="gray" variant="outline" size="compact">Step 3</rh-tag><h3>Static code analysis</h3></div></rh-card><rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><rh-tag class="portfolio-open-source-index" color="gray" variant="outline" size="compact">Step 4</rh-tag><h3>Security hardening and testing</h3></div></rh-card><rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><rh-tag class="portfolio-open-source-index" color="gray" variant="outline" size="compact">Step 5</rh-tag><h3>Secure package distribution</h3></div></rh-card><rh-card color-palette="lightest"><div slot="header" class="portfolio-open-source-card-header"><rh-tag class="portfolio-open-source-index" color="gray" variant="outline" size="compact">Step 6</rh-tag><h3>Continuous security updates</h3></div></rh-card></div>
+                    <div class="portfolio-open-source-cta"><rh-cta href="https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html/security_hardening/index">How security hardening works in Red Hat Enterprise Linux</rh-cta></div>
+                  </div>
+                  <img class="portfolio-open-source-media" src="assets/security-response-process.png" alt="Red Hat security response process from identifying a vulnerability through releasing advisories and patches">
+                </div>
+              </div>
+            </section>
+
+            <section class="portfolio-policy-section wide" aria-labelledby="portfolio-policy-title">
+              <h2 id="portfolio-policy-title">Security Support Policies</h2>
+              <rh-tabs class="portfolio-policy-tabs" active-index="2">
+                <rh-tab slot="tab">Standards of Service</rh-tab>
+                <rh-tab slot="tab">Confidentiality</rh-tab>
+                <rh-tab slot="tab" active>How We Address Security Flaws</rh-tab>
+                <rh-tab slot="tab">Dealing with Complaints</rh-tab>
+                <rh-tab-panel><div class="portfolio-policy-panel"><h3>Working with You, for You</h3><p>Red Hat Product Security reads and responds to all email communication within three working days, keeps reporters informed, helps identify other organizations that may need to be contacted, and directs non-security inquiries to the appropriate team.</p></div></rh-tab-panel>
+                <rh-tab-panel><div class="portfolio-policy-panel"><h3>Treating Your Communication in Confidence</h3><p>Non-public information shared with Red Hat Product Security is kept confidential within Red Hat unless otherwise agreed. Secure communication channels are available, and information is not shared with third parties without permission.</p></div></rh-tab-panel>
+                <rh-tab-panel><div class="portfolio-policy-panel"><h3>Ensuring your Red Hat Products are Secure</h3><p>The heart of Red Hat’s security response capabilities is a carefully designed and thoroughly validated process for managing vulnerabilities. At Red Hat, stable code is backed by a strong security team.</p><p>Red Hat Product Security ensures Red Hat products are secured by:</p><ul><li>Identifying security issues</li><li>Assessing the severity</li><li>Creating updates</li><li>Notifying customers</li><li>Distributing updates</li></ul></div></rh-tab-panel>
+                <rh-tab-panel><div class="portfolio-policy-panel"><h3>Give us Your Feedback</h3><p>These policies allow customers to hold Red Hat accountable for its performance. Feedback about standards of service and performance can be shared with <a href="https://access.redhat.com/security/team/contact/">Red Hat Product Security</a>.</p></div></rh-tab-panel>
+              </rh-tabs>
             </section>
 
             <rh-surface color-palette="lighter">
               <section class="portfolio-section wide" aria-labelledby="portfolio-offerings-title">
-                <div class="portfolio-offerings-heading"><h2 id="portfolio-offerings-title">Security in Red Hat offerings</h2></div>
-                <div class="offerings portfolio-offerings"><rh-card color-palette="lightest" class="offering"><img slot="header" class="portfolio-product-lockup" src="https://static.redhat.com/libs/redhat/brand-assets/2/products/red-hat-enterprise-linux--stacked.svg" alt="Red Hat Enterprise Linux"><p>The leading enterprise Linux operating system, certified on hundreds of clouds and with thousands of vendors. Built-in tools help you ensure compliance and increase security.</p><rh-cta slot="footer" href="https://access.redhat.com/products/red-hat-enterprise-linux/">Learn more</rh-cta></rh-card><rh-card color-palette="lightest" class="offering"><img slot="header" class="portfolio-product-lockup" src="https://static.redhat.com/libs/redhat/brand-assets/2/products/red-hat-openshift.svg" alt="Red Hat OpenShift"><p>An enterprise-ready Kubernetes container platform with full-stack automated operations to manage hybrid cloud and multicloud deployments. Increase container security with built-in capabilities for policies and controls.</p><rh-cta slot="footer" href="https://www.redhat.com/en/technologies/cloud-computing/openshift">Learn more</rh-cta></rh-card><rh-card color-palette="lightest" class="offering"><img slot="header" class="portfolio-product-lockup" src="https://static.redhat.com/libs/redhat/brand-assets/2/products/red-hat-ansible-automation-platform.svg" alt="Red Hat Ansible Automation Platform"><p>A platform for implementing consistent enterprise-wide automation, no matter where you are in your automation journey. Reduce risks caused by misconfigurations and manual errors while integrating security into the process.</p><rh-cta slot="footer" href="https://www.redhat.com/en/technologies/management/ansible">Learn more</rh-cta></rh-card></div>
+                <div class="portfolio-offerings-feature">
+                  <h2 id="portfolio-offerings-title">Learn more about Red Hat portfolio security</h2>
+                  <img class="portfolio-offerings-illustration" src="assets/portfolio-security-illustration.png" alt="Shield and warning symbol representing Red Hat portfolio security">
+                </div>
               </section>
             </rh-surface>
             <section class="portfolio-contact wide" aria-labelledby="portfolio-contact-title"><h2 id="portfolio-contact-title">Learn more about Red Hat's approach to security</h2><a class="portfolio-contact-cta" href="https://www.redhat.com/en/contact">Talk to a Red Hatter</a></section>
@@ -6137,8 +6171,8 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
       const fallbackTabStrip = document.querySelector('.security-tab-strip');
       if (fallbackTabs) {
         const internalTabs = Array.from(fallbackTabs.querySelectorAll(':scope > .internal-tab'));
-        const knowledgeTab = internalTabs.find((tab) => tab.textContent.includes('Security Research') || tab.textContent.includes('Support & Documentation') || tab.textContent.includes('Security resources'));
-        const productsTab = internalTabs.find((tab) => tab.textContent.includes('Portfolio Security'));
+        const knowledgeTab = internalTabs.find((tab) => tab.textContent.includes('Security Research') || tab.textContent.includes('Support & Documentation') || tab.textContent.includes('Security Resources'));
+        const productsTab = internalTabs.find((tab) => tab.textContent.includes('Product Security'));
         if (knowledgeTab && productsTab) {
           const productsPanel = productsTab.nextElementSibling;
           fallbackTabs.insertBefore(productsTab, internalTabs[0]);
