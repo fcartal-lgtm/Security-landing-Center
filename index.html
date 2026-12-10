@@ -5533,6 +5533,16 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     .cve-focused-content .vulnerability-resource-section,
     .cve-focused-content .vulnerability-lightwell-section { margin-inline: 0; }
     .compliance-browser { width: 100%; }
+    /* Gray section content follows its own inset without changing components inside. */
+    .portfolio-security-page > rh-surface[color-palette="lighter"],
+    .compliance-hero {
+      box-sizing: border-box;
+      padding-inline: 32px;
+    }
+    @media(max-width:640px) {
+      .portfolio-security-page > rh-surface[color-palette="lighter"],
+      .compliance-hero { padding-inline: 24px; }
+    }
 </style>
 </head>
 <body>
