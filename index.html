@@ -6106,6 +6106,12 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                     <ul class="support-data-links"><li><a href="https://access.redhat.com/bounce/?externalURL=https%3A%2F%2Fredhatproductsecurity.github.io%2Fsecurity-data-guidelines%2Fcsaf-vex%2F">CSAF/VEX guidelines</a></li><li><a href="https://www.redhat.com/en/blog/csaf-vex-documents-now-generally-available">CSAF GA announcement post</a><ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/csaf/v2/advisories/">Link to CSAF advisories</a></li></ul></li><li><a href="https://www.redhat.com/en/blog/red-hat-vex-files-cves-are-now-generally-available">VEX files for CVEs GA announcement post</a><ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/csaf/v2/vex/">Link to CSAF VEX per-CVE files</a></li></ul></li></ul>
                   </rh-card>
                   <rh-card color-palette="lightest">
+                    <h4 slot="header">OVAL Definitions</h4>
+                    <p><strong>Note: OVAL/DS v2 files are now in maintenance mode and will be deprecated in the future; see <a href="https://access.redhat.com/OVAL_v2_deprecation_announcement">OVAL v2 announcement</a> for more information.</strong></p>
+                    <p>OVAL definitions are available for vulnerabilities that were addressed in errata for Red Hat Enterprise Linux and select additional products. To completely evaluate your system you will need to evaluate it against the streams for all products installed on that system.</p>
+                    <ul class="support-data-links"><li><a href="https://access.redhat.com/articles/221883">OVAL compatibility FAQ</a></li><li><a href="https://security.access.redhat.com/data/oval/v2/">OVAL Streams directory</a></li><li><a href="https://security.access.redhat.com/data/metrics/ds/v2/">SCAP source data stream files</a></li></ul>
+                  </rh-card>
+                  <rh-card color-palette="lightest">
                     <h4 slot="header">OSV Records</h4>
                     <p><a href="https://access.redhat.com/bounce/?externalURL=https%3A%2F%2Fopenssf.org%2Fblog%2F2024%2F11%2F01%2Fred-hats-collaboration-with-the-openssf-and-osv-dev-yields-results-red-hat-security-data-now-available-in-the-osv-format%2F+">Red Hat / OSV.dev announcement on OpenSSF</a>. The CSAF advisory data for RPMs is converted to OSV records and shared with OSV.dev. It is expected that customers will consume this data from OSV.dev not directly from this URL. This is the location OSV.dev consumes the data from.</p>
                     <ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/osv/all.json">Link to Red Hat OSV data</a></li></ul>
@@ -6114,12 +6120,6 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                     <h4 slot="header">SBOM Documents</h4>
                     <p>Software Bill of Materials (SBOM) is a complete list of components, their versions, licensing information, provenance, and other metadata for a given product. Red Hat publishes SBOM documents for select products at:</p>
                     <ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/sbom/v1/spdx/">Link to SBOM documents</a></li></ul>
-                  </rh-card>
-                  <rh-card color-palette="lightest">
-                    <h4 slot="header">OVAL Definitions</h4>
-                    <p><strong>Note: OVAL/DS v2 files are now in maintenance mode and will be deprecated in the future; see <a href="https://access.redhat.com/OVAL_v2_deprecation_announcement">OVAL v2 announcement</a> for more information.</strong></p>
-                    <p>OVAL definitions are available for vulnerabilities that were addressed in errata for Red Hat Enterprise Linux and select additional products. To completely evaluate your system you will need to evaluate it against the streams for all products installed on that system.</p>
-                    <ul class="support-data-links"><li><a href="https://access.redhat.com/articles/221883">OVAL compatibility FAQ</a></li><li><a href="https://security.access.redhat.com/data/oval/v2/">OVAL Streams directory</a></li><li><a href="https://security.access.redhat.com/data/metrics/ds/v2/">SCAP source data stream files</a></li></ul>
                   </rh-card>
                 </div>
               </section>
