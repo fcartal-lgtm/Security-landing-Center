@@ -5095,6 +5095,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
   width:100%;
   margin-inline:auto;
   text-align:center;
+  font-family:"Red Hat Display","Red Hat Text",Arial,sans-serif;
   font-size:32px;
   line-height:42px;
   font-weight:500;
@@ -5378,11 +5379,12 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     .portfolio-offerings-heading h2,
     .portfolio-pathway h2 { margin: 0; font-size: 1.75rem; line-height: 2.25rem; font-weight: 500; }
     .portfolio-open-source-layout { display: grid; grid-template-columns: minmax(0, .9fr) minmax(440px, 1.1fr); gap: 40px; align-items: start; }
-    .portfolio-open-source-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 40px; margin: 0; padding: 0; list-style: none; }
-    .portfolio-open-source-item { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: 12px; padding-block: 4px; }
-    .portfolio-open-source-item rh-tag { margin-top: 2px; }
+    .portfolio-open-source-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .portfolio-open-source-item { --rh-card-header-padding: 20px 20px 0; --rh-card-content-padding: 12px 20px 20px; min-height: 176px; height: 100%; }
+    .portfolio-open-source-item::part(container) { box-sizing: border-box; height: 100%; }
+    .portfolio-open-source-item-heading { display: flex; align-items: center; gap: 12px; }
     .portfolio-open-source-item h3 { margin: 0; font-size: 1rem; line-height: 1.5; font-weight: 500; }
-    .portfolio-open-source-item p { margin: 4px 0 0; color: var(--rh-color-text-secondary-on-light, #4d4d4d); font-size: .875rem; line-height: 1.5; }
+    .portfolio-open-source-item p { margin: 0; color: var(--rh-color-text-secondary-on-light, #4d4d4d); font-size: .875rem; line-height: 1.5; }
     .portfolio-open-source-media { display: block; width: 100%; aspect-ratio: 2.19 / 1; object-fit: cover; align-self: start; background: #043b49; }
     .portfolio-contact { padding-block: var(--portfolio-section-space); text-align: center; }
     .portfolio-contact h2 { margin: 0 0 24px; }
@@ -6187,15 +6189,13 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
               <div class="wide">
                 <div class="portfolio-open-source-heading"><h2 id="portfolio-open-source-title">Security in open source software</h2></div>
                 <div class="portfolio-open-source-layout">
-                  <div>
-                    <ul class="portfolio-open-source-grid">
-                      <li class="portfolio-open-source-item"><rh-tag color="gray" variant="outline" size="compact">Step 1</rh-tag><div><h3>Upstream community leadership</h3><p>Work with open source communities to identify and resolve security issues early.</p></div></li>
-                      <li class="portfolio-open-source-item"><rh-tag color="gray" variant="outline" size="compact">Step 2</rh-tag><div><h3>Review and select packages</h3><p>Evaluate packages for provenance, maintenance, quality, and security risk.</p></div></li>
-                      <li class="portfolio-open-source-item"><rh-tag color="gray" variant="outline" size="compact">Step 3</rh-tag><div><h3>Static code analysis</h3><p>Scan source code for weaknesses before it is integrated into a product.</p></div></li>
-                      <li class="portfolio-open-source-item"><rh-tag color="gray" variant="outline" size="compact">Step 4</rh-tag><div><h3>Security hardening and testing</h3><p>Apply protective controls and validate the software through security testing.</p></div></li>
-                      <li class="portfolio-open-source-item"><rh-tag color="gray" variant="outline" size="compact">Step 5</rh-tag><div><h3>Secure package distribution</h3><p>Sign and distribute trusted packages through protected delivery channels.</p></div></li>
-                      <li class="portfolio-open-source-item"><rh-tag color="gray" variant="outline" size="compact">Step 6</rh-tag><div><h3>Continuous security updates</h3><p>Monitor for vulnerabilities and deliver fixes throughout the product lifecycle.</p></div></li>
-                    </ul>
+                  <div class="portfolio-open-source-grid">
+                    <rh-card class="portfolio-open-source-item" color-palette="lightest"><div slot="header" class="portfolio-open-source-item-heading"><rh-tag color="gray" variant="outline" size="compact">Step 1</rh-tag><h3>Upstream community leadership</h3></div><p>Work with open source communities to identify and resolve security issues early.</p></rh-card>
+                    <rh-card class="portfolio-open-source-item" color-palette="lightest"><div slot="header" class="portfolio-open-source-item-heading"><rh-tag color="gray" variant="outline" size="compact">Step 2</rh-tag><h3>Review and select packages</h3></div><p>Evaluate packages for provenance, maintenance, quality, and security risk.</p></rh-card>
+                    <rh-card class="portfolio-open-source-item" color-palette="lightest"><div slot="header" class="portfolio-open-source-item-heading"><rh-tag color="gray" variant="outline" size="compact">Step 3</rh-tag><h3>Static code analysis</h3></div><p>Scan source code for weaknesses before it is integrated into a product.</p></rh-card>
+                    <rh-card class="portfolio-open-source-item" color-palette="lightest"><div slot="header" class="portfolio-open-source-item-heading"><rh-tag color="gray" variant="outline" size="compact">Step 4</rh-tag><h3>Security hardening and testing</h3></div><p>Apply protective controls and validate the software through security testing.</p></rh-card>
+                    <rh-card class="portfolio-open-source-item" color-palette="lightest"><div slot="header" class="portfolio-open-source-item-heading"><rh-tag color="gray" variant="outline" size="compact">Step 5</rh-tag><h3>Secure package distribution</h3></div><p>Sign and distribute trusted packages through protected delivery channels.</p></rh-card>
+                    <rh-card class="portfolio-open-source-item" color-palette="lightest"><div slot="header" class="portfolio-open-source-item-heading"><rh-tag color="gray" variant="outline" size="compact">Step 6</rh-tag><h3>Continuous security updates</h3></div><p>Monitor for vulnerabilities and deliver fixes throughout the product lifecycle.</p></rh-card>
                   </div>
                   <img class="portfolio-open-source-media" src="assets/security-response-process.png" alt="Red Hat security response process from identifying a vulnerability through releasing advisories and patches">
                 </div>
