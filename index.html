@@ -5542,6 +5542,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
       max-width: none;
       margin-left: calc(50% - 50vw + 32px);
       margin-right: 0;
+      padding-inline: 32px;
     }
     /* Shared typography for page and major section titles, excluding card headings. */
     .portfolio-intro h2,
@@ -5569,6 +5570,9 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
       letter-spacing: 0;
     }
     @media(max-width:640px) {
+      .portfolio-security-page > rh-surface[color-palette="lighter"],
+      .support-docs-compliance,
+      .support-docs-references { padding-inline: 24px; }
       .portfolio-intro h2,
       .support-docs-header h2,
       .compliance-hero h1 { font-size: 32px; line-height: 40px; }
