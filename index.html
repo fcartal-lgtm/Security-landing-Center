@@ -5399,9 +5399,10 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     .portfolio-offerings rh-card p { margin: 8px 0 0; font-size: 1.125rem; line-height: 1.55; }
     .portfolio-offerings rh-cta { padding-top: 28px; }
     .portfolio-offerings-feature { display: grid; grid-template-columns: minmax(280px, .9fr) minmax(360px, 1.1fr); gap: 56px; align-items: center; }
-    a.portfolio-offerings-feature { color: inherit; text-decoration: none; }
-    a.portfolio-offerings-feature:focus-visible { outline: 2px solid var(--rh-color-interactive-primary-focus-on-light, #0066cc); outline-offset: 6px; }
-    a.portfolio-offerings-feature:hover h2 { color: var(--rh-color-interactive-primary-default-on-light, #0066cc); }
+    .portfolio-offerings-copy { display: grid; gap: 8px; }
+    .portfolio-offerings-link { width: fit-content; color: var(--rh-color-interactive-primary-default-on-light, #0066cc); font-family: "Red Hat Display", "Red Hat Text", Arial, sans-serif; font-size: 1.75rem; line-height: 1.25; font-weight: 500; text-decoration: none; }
+    .portfolio-offerings-link:hover { color: var(--rh-color-interactive-primary-hover-on-light, #004080); }
+    .portfolio-offerings-link:focus-visible { outline: 2px solid var(--rh-color-interactive-primary-focus-on-light, #0066cc); outline-offset: 4px; }
     .portfolio-offerings-feature h2 { max-width: 440px; margin: 0; font-size: 1.75rem; line-height: 1.25; font-weight: 500; }
     .portfolio-offerings-illustration { display: block; width: min(100%, 560px); max-height: 280px; justify-self: end; object-fit: contain; background: transparent; mix-blend-mode: multiply; }
     .portfolio-policy-section { padding-block: var(--portfolio-section-space); }
@@ -6221,10 +6222,10 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 
             <rh-surface color-palette="lighter">
               <section class="portfolio-section wide" aria-labelledby="portfolio-offerings-title">
-                <a class="portfolio-offerings-feature" href="https://www.redhat.com/en/solutions/security-and-compliance-approach">
-                  <h2 id="portfolio-offerings-title">Learn More about<br>Red Hat Portfolio Security</h2>
+                <div class="portfolio-offerings-feature">
+                  <div class="portfolio-offerings-copy"><h2 id="portfolio-offerings-title">Learn More about</h2><a class="portfolio-offerings-link" href="https://www.redhat.com/en/solutions/security-and-compliance-approach">Red Hat Portfolio Security</a></div>
                   <img class="portfolio-offerings-illustration" src="assets/portfolio-security-illustration.png" alt="Shield and warning symbol representing Red Hat portfolio security">
-                </a>
+                </div>
               </section>
             </rh-surface>
             <section class="portfolio-contact wide" aria-labelledby="portfolio-contact-title"><h2 id="portfolio-contact-title">Learn more about Red Hat's approach to security</h2><a class="portfolio-contact-cta" href="https://www.redhat.com/en/contact">Talk to a Red Hatter</a></section>
