@@ -4854,10 +4854,18 @@
 .compliance-pagination>span+span{margin-right:8px}
 .compliance-results-status{margin:-16px 0 24px;font-size:14px;line-height:21px}
 .compliance-card-grid{column-gap:24px;row-gap:32px}
-rh-card.compliance-result-card{min-height:193px;height:193px}
-rh-card.compliance-result-card h2{font-size:18px;line-height:27px;padding-right:28px}
-rh-card.compliance-result-card p{font-size:16px;line-height:24px;margin-top:6px;color:#151515}
-.compliance-meta-button{top:16px;right:14px;width:28px;height:28px}
+rh-card.compliance-result-card{
+  min-height:184px;
+  height:184px;
+  --rh-card-heading-font-size:18px;
+  --rh-card-heading-font-weight:500;
+}
+rh-card.compliance-result-card::part(container){display:block}
+rh-card.compliance-result-card::part(header){margin:24px 32px 0;padding:0}
+rh-card.compliance-result-card::part(body){margin:12px 32px 24px;padding:0}
+rh-card.compliance-result-card h2{font-size:18px;line-height:24px;padding-right:28px}
+rh-card.compliance-result-card p{font-size:14px;line-height:21px;margin:0;color:#3c3f42}
+.compliance-meta-button{top:20px;right:20px;width:24px;height:24px}
 @media(max-width:700px){.compliance-hero{min-height:0;padding:38px 20px 240px;background-size:auto 230px;background-position:center bottom}.compliance-hero h1{font-size:30px}.compliance-browser{margin-top:36px}}
 
 /* Advisory fidelity polish */
