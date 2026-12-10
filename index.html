@@ -5098,21 +5098,21 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 }
 .cve-focused-content .search-workspace p a{font-size:inherit;text-decoration:none}
 .cve-focused-content .search-module{
-  width:100%;
-  margin-top:40px;
-  padding:32px;
+  width:min(100%,852px);
+  margin:34px auto 0;
+  padding:30px 24px 24px;
   border:0;
   border-radius:0;
   box-shadow:none;
 }
 .cve-focused-content .search-module-row{
   grid-template-columns:minmax(260px,1fr) auto;
-  gap:24px;
+  gap:16px;
 }
 .cve-focused-content .search-module input,
 .cve-focused-content .product-select-trigger{
-  min-height:52px;
-  height:52px;
+  min-height:38px;
+  height:38px;
   padding-inline:12px;
   border-color:var(--rh-color-border-subtle-on-light,#8a8d90);
   border-width:1px;
@@ -5129,8 +5129,8 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
   text-overflow:ellipsis;
 }
 .cve-focused-content .search-module-row rh-button::part(button){
-  min-height:52px;
-  height:52px;
+  min-height:38px;
+  height:38px;
   padding-inline:18px;
 }
 .cve-focused-content .product-select-menu{
@@ -5138,16 +5138,16 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
   top:calc(100% + 2px);
 }
 .cve-focused-content .search-secondary-actions{
-  margin-top:24px;
+  margin-top:18px;
   padding-top:0;
   border-top:0;
 }
-.cve-focused-content .search-secondary-links{gap:48px}
+.cve-focused-content .search-secondary-links{gap:28px}
 .cve-focused-content .search-secondary-links a{
   display:inline-flex;
   align-items:center;
   min-height:24px;
-  font-size:16px;
+  font-size:14px;
   font-weight:400;
   line-height:1.5;
   text-decoration:none;
