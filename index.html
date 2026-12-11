@@ -4222,18 +4222,16 @@
     }
     .lightspeed-result-icon { display: grid; width: 48px; height: 48px; place-items: center; border: 2px solid #d2d2d2; border-radius: 12px; }
     .lightspeed-result-icon svg { width: 27px; height: 27px; }
-    .lightspeed-result-content h5 { margin: 0 0 8px; color: #fff; font-size: 24px; line-height: 32px; }
+    .lightspeed-result-content h2 { margin: 0 0 8px; color: #fff; font-family: "Red Hat Display", "Red Hat Text", Arial, sans-serif; font-size: 24px; line-height: 32px; font-weight: 500; }
     .lightspeed-result-content p { max-width: 760px; margin: 0 0 16px; color: #fff; font-size: 16px; line-height: 24px; }
     .lightspeed-result-content a { color: #fff; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
     .lightspeed-result-content small { display: block; margin-top: 5px; color: #d2d2d2; font-size: 14px; }
-    .lightspeed-result-banner rh-button { white-space: nowrap; }
-    .lightspeed-result-banner rh-button::part(button) { border-color: #ee0000; background: #ee0000; color: #fff; }
-    .lightspeed-result-banner rh-button:hover::part(button) { border-color: #a60000; background: #a60000; }
+    .lightspeed-offering-link { color: var(--rh-color-interactive-primary-default-on-dark, #73bcf7); font-size: 16px; line-height: 24px; text-decoration: none; }
+    .lightspeed-offering-link:hover { color: var(--rh-color-interactive-primary-hover-on-dark, #bee1f4); }
     .lightspeed-marketing-lockup { display: block; width: min(100%, 300px); height: auto; justify-self: end; object-fit: contain; }
 
     @media (max-width: 760px) {
       .lightspeed-result-banner { grid-template-columns: 1fr; min-height: 0; padding: 24px; }
-      .lightspeed-result-banner rh-button { justify-self: start; white-space: normal; }
       .lightspeed-marketing-lockup { justify-self: start; width: min(100%, 260px); }
     }
     .update-selection-panel { padding: 24px; border-left: 4px solid var(--rh-color-brand-red-on-light, #ee0000); background: var(--rhds-surface-subtle); }
@@ -5467,7 +5465,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
     /* Compact Figma treatment for the Vulnerabilities banner. */
     .cve-focused-content .vulnerability-lightwell-section { padding-block: 24px; }
     .cve-focused-content .vulnerability-lightwell-section .feature-kicker { margin: 0 0 8px; font-size: 14px; line-height: 20px; }
-    .cve-focused-content .vulnerability-lightwell-section h2 { margin: 0; font-size: 24px; line-height: 32px; }
+.cve-focused-content .vulnerability-lightwell-section h2 { margin: 0; font-family: "Red Hat Display", "Red Hat Text", Arial, sans-serif; font-size: 24px; line-height: 32px; font-weight: 500; }
     .cve-focused-content .vulnerability-lightwell-section p { margin: 8px 0; max-width: 760px; font-size: 16px; line-height: 24px; }
     .cve-focused-content .vulnerability-lightwell-section a { font-size: 16px; line-height: 24px; }
     .cve-focused-content .vulnerability-lightwell-section .lightwell-brand { gap: 20px; font-size: 40px; }
@@ -5655,7 +5653,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
               </section>
               <section class="vulnerability-lightspeed-section" aria-labelledby="vulnerability-lightspeed-title">
                 <aside class="lightspeed-result-banner">
-                  <div class="lightspeed-result-content"><h5 id="vulnerability-lightspeed-title">Red Hat Lightspeed</h5><p>Red Hat® Lightspeed, <a href="https://www.redhat.com/en/blog/red-hat-insights-now-red-hat-lightspeed">formerly known as Red Hat Insights</a>, is an end-to-end system management tool that predicts risks across Red Hat platforms, recommends actions, and tracks costs.</p><rh-button type="button" data-external-href="https://www.redhat.com/en/lightspeed">Get details on the offering</rh-button></div>
+                  <div class="lightspeed-result-content"><h2 id="vulnerability-lightspeed-title">Red Hat Lightspeed</h2><p>Red Hat® Lightspeed, <a href="https://www.redhat.com/en/blog/red-hat-insights-now-red-hat-lightspeed">formerly known as Red Hat Insights</a>, is an end-to-end system management tool that predicts risks across Red Hat platforms, recommends actions, and tracks costs.</p><a class="lightspeed-offering-link" href="https://www.redhat.com/en/lightspeed">Get details on the offering</a></div>
                   <img class="lightspeed-marketing-lockup" src="assets/red-hat-lightspeed-lockup.png" alt="Red Hat Lightspeed">
                 </aside>
               </section>
