@@ -5256,9 +5256,9 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
 .support-docs-header .eyebrow{margin:0 0 12px;color:var(--rh-color-text-secondary-on-light,#4d4d4d);font-size:14px;font-weight:500;letter-spacing:.04em;text-transform:uppercase}
 .support-docs-header h2{margin:0;font-size:40px;line-height:1.15;font-weight:500}
 .support-docs-header>p:last-child{margin:16px 0 0;color:var(--rh-color-text-secondary-on-light,#4d4d4d);font-size:16px;line-height:24px}
-.support-docs-primary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start;padding:0 0 48px}
-.support-docs-section{--rh-card-content-padding:24px;height:auto}
-.support-docs-section::part(container){box-sizing:border-box;height:auto}
+.support-docs-primary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:stretch;padding:0 0 48px}
+.support-docs-section{--rh-card-content-padding:24px;height:100%}
+.support-docs-section::part(container){box-sizing:border-box;height:100%}
 .support-docs-section>.support-link-list{margin-top:0}
 .support-docs-section h3,.support-docs-compliance h3,.support-docs-references h3{margin:0;font-size:24px;line-height:1.25;font-weight:500}
 .support-docs-section h4{margin:18px 0 6px;font-size:16px;line-height:1.4;font-weight:500}
@@ -5835,6 +5835,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                     <h4 slot="header">Notifications</h4>
                     <p>Receive email notifications for security updates, bug fixes, and enhancements, also known as errata.</p>
                     <p>Errata notifications are controlled based on your method of subscription management.</p>
+                    <a slot="footer" href="https://www.redhat.com/wapps/ugc/protected/notif.html">Notification preferences</a>
                   </rh-card>
                   <rh-card class="vulnerability-resource-card">
                     <h4 slot="header">Report a new vulnerability</h4>
@@ -5852,7 +5853,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
               </section>
               <section class="lightwell-feature vulnerability-lightwell-section" aria-labelledby="portfolio-lightwell-title">
                 <rh-surface color-palette="darkest" class="wide lightwell-feature-card">
-                  <div class="lightwell-copy"><p class="feature-kicker">Featured product</p><h2 id="portfolio-lightwell-title">Lightwell</h2><p>Move more quickly from vulnerability discovery, to remediation, to proactive protection,<br>with infrastructure built on trust and backed by IBM and Red Hat.</p><a href="https://www.redhat.com/en/lightwell">Get details on the offering</a></div>
+                  <div class="lightwell-copy"><h2 id="portfolio-lightwell-title">Lightwell</h2><p>Move more quickly from vulnerability discovery, to remediation, to proactive protection,<br>with infrastructure built on trust and backed by IBM and Red Hat.</p><a href="https://www.redhat.com/en/lightwell">Get details on the offering</a></div>
                   <div class="lightwell-brand" aria-label="Lightwell"><img class="lightwell-mark" src="assets/lightwell-mark.svg" alt="" aria-hidden="true"><span>Lightwell</span></div>
                 </rh-surface>
               </section>
@@ -6094,9 +6095,9 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
               <header class="support-docs-header"><h2>Security Resources</h2><p>Find Red Hat vulnerability policies, compliance guidance, lifecycle information, and security data.</p></header>
               <div class="support-docs-primary" aria-label="Security resource categories">
                 <rh-card class="support-docs-section" color-palette="lightest" aria-labelledby="vulnerability-title"><h3 slot="header" id="vulnerability-title">Vulnerability</h3><ul class="support-link-list"><li><a href="https://access.redhat.com/security/lifecycle-security-update-policy">Security Update Policy</a></li><li><a href="https://access.redhat.com/articles/red_hat_cna_vulnerability_disclosure_policy">Vulnerability Disclosure Policy</a></li><li><a href="https://access.redhat.com/security/vulnerability-management?extIdCarryOver=true&amp;intcmp=701f20000012ngPAAQ&amp;percmp=RHCTG0260000490184&amp;sc_cid=7013a000002q6eLAAQ">Incident response plan</a></li><li><a href="https://access.redhat.com/security/updates/classification/">Severity ratings</a></li><li><a href="https://access.redhat.com/security/vulnerability-management">Vulnerability management</a></li></ul></rh-card>
-                <rh-card class="support-docs-section" color-palette="lightest" aria-labelledby="vulnerability-metadata-title"><h3 slot="header" id="vulnerability-metadata-title">Vulnerability Metadata</h3><ul class="support-metadata-list"><li><h4>Repository to CPE Mapping</h4><p>Match OVAL security data to installed RPMs.</p><a href="https://security.access.redhat.com/data/meta/v1/repository-to-cpe.json">repository-to-cpe.json</a></li><li><h4>RHSA RSS feed</h4><p>Review Red Hat security advisories released in the last three days.</p><a href="https://security.access.redhat.com/data/meta/v1/rhsa.rss">rhsa.rss</a></li><li><h4>CPE Dictionary</h4><p>Reference the CPE names used for Red Hat products.</p><a href="https://security.access.redhat.com/data/meta/v1/cpe-dictionary.xml">cpe-dictionary.xml</a></li></ul></rh-card>
+                <rh-card class="support-docs-section" color-palette="lightest" aria-labelledby="vulnerability-metadata-title"><h3 slot="header" id="vulnerability-metadata-title">Vulnerability Metadata</h3><ul class="support-link-list support-metadata-list"><li><h4><a href="https://security.access.redhat.com/data/meta/v1/repository-to-cpe.json">Repository to CPE Mapping</a></h4><p>Match OVAL security data to installed RPMs.</p></li><li><h4><a href="https://security.access.redhat.com/data/meta/v1/rhsa.rss">RHSA RSS feed</a></h4><p>Review Red Hat security advisories released in the last three days.</p></li><li><h4><a href="https://security.access.redhat.com/data/meta/v1/cpe-dictionary.xml">CPE Dictionary</a></h4><p>Reference the CPE names used for Red Hat products.</p></li></ul></rh-card>
               </div>
-              <section class="support-docs-compliance" aria-labelledby="support-compliance-title"><div><h3 id="support-compliance-title">Compliance</h3></div><div class="support-docs-copy"><p>The Product Security Compliance (PSC) group brings together several functions to accelerate security requirement implementation and compliance framework achievement. PSC participates in the validation phase of the Secure Development Lifecycle (SDLC) to prove successful requirement implementation.</p><p>PSC also coordinates security certification and attestation efforts across Red Hat service and product portfolios. This includes attaining security certifications across the Global Engineering portfolio to support Red Hat in all regions and sales markets.</p><p>PSC conducts critical analysis that informs security decisions across Product Security and Global Engineering by developing tools and solutions that automate security and compliance functions. This work differentiates Red Hat from other open source vendors by including requirements definitions for products and improvements in security metadata.</p><ul class="support-link-list support-link-list-inline"><li><a href="https://access.redhat.com/security/PCI_DSS_guidance">Articles on PCI DSS</a></li><li><a href="https://access.redhat.com/en/compliance">Red Hat Product Compliance Portal</a></li><li><a href="https://www.redhat.com/en/red-hat-eu-cyber-resilience-act">Red Hat and the EU Cyber Resilience Act</a></li><li><a href="https://www.redhat.com/en/solutions/compliance-approach">Compliance and certification</a></li></ul></div></section>
+              <section class="support-docs-compliance" aria-labelledby="support-compliance-title"><div><h3 id="support-compliance-title">Compliance</h3></div><div class="support-docs-copy"><p>The Product Security Compliance (PSC) group brings together several functions to accelerate security requirement implementation and compliance framework achievement. PSC participates in the validation phase of the Secure Development Lifecycle (SDLC) to prove successful requirement implementation.</p><p>PSC also coordinates security certification and attestation efforts across Red Hat service and product portfolios. This includes attaining security certifications across the Global Engineering portfolio to support Red Hat in all regions and sales markets.</p><p>PSC conducts critical analysis that informs security decisions across Product Security and Global Engineering by developing tools and solutions that automate security and compliance functions. This work differentiates Red Hat from other open source vendors by including requirements definitions for products and improvements in security metadata.</p><ul class="support-link-list support-link-list-inline"><li><a href="https://access.redhat.com/security/PCI_DSS_guidance">PCI DSS Compliance</a></li><li><a href="https://www.redhat.com/en/red-hat-eu-cyber-resilience-act">Red Hat and the EU Cyber Resilience Act</a></li><li><a href="https://www.redhat.com/en/solutions/compliance-approach">Compliance and certification</a></li></ul></div></section>
               <section class="support-security-data" aria-labelledby="security-data-title">
                 <div class="support-security-data-header">
                   <h3 id="security-data-title">Security Data</h3>
@@ -6107,7 +6108,7 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                   <rh-card color-palette="lightest">
                     <h4 slot="header">CSAF/VEX Documents</h4>
                     <p>The Common Security Advisory Framework (CSAF) standard enables organizations to share information about security issues using a consistent and common format. We provide Red Hat security advisories in CSAF format using the VEX profile as well as per-CVE VEX documents that contains information on both fixed and unfixed products/components.</p>
-                    <ul class="support-data-links"><li><a href="https://access.redhat.com/bounce/?externalURL=https%3A%2F%2Fredhatproductsecurity.github.io%2Fsecurity-data-guidelines%2Fcsaf-vex%2F">CSAF/VEX guidelines</a></li><li><a href="https://www.redhat.com/en/blog/csaf-vex-documents-now-generally-available">CSAF GA announcement post</a><ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/csaf/v2/advisories/">Link to CSAF advisories</a></li></ul></li><li><a href="https://www.redhat.com/en/blog/red-hat-vex-files-cves-are-now-generally-available">VEX files for CVEs GA announcement post</a><ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/csaf/v2/vex/">Link to CSAF VEX per-CVE files</a></li></ul></li></ul>
+                    <ul class="support-data-links"><li><a href="https://access.redhat.com/bounce/?externalURL=https%3A%2F%2Fredhatproductsecurity.github.io%2Fsecurity-data-guidelines%2Fcsaf-vex%2F">CSAF/VEX guidelines</a></li><li><a href="https://security.access.redhat.com/data/csaf/v2/advisories/">CSAF advisories</a></li><li><a href="https://security.access.redhat.com/data/csaf/v2/vex/">CSAF VEX per-CVE files</a></li></ul>
                   </rh-card>
                   <rh-card color-palette="lightest">
                     <h4 slot="header">OVAL Definitions</h4>
@@ -6118,16 +6119,16 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                   <rh-card color-palette="lightest">
                     <h4 slot="header">OSV Records</h4>
                     <p><a href="https://access.redhat.com/bounce/?externalURL=https%3A%2F%2Fopenssf.org%2Fblog%2F2024%2F11%2F01%2Fred-hats-collaboration-with-the-openssf-and-osv-dev-yields-results-red-hat-security-data-now-available-in-the-osv-format%2F+">Red Hat / OSV.dev announcement on OpenSSF</a>. The CSAF advisory data for RPMs is converted to OSV records and shared with OSV.dev. It is expected that customers will consume this data from OSV.dev not directly from this URL. This is the location OSV.dev consumes the data from.</p>
-                    <ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/osv/all.json">Link to Red Hat OSV data</a></li></ul>
+                    <ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/osv/all.json">Red Hat OSV data</a></li></ul>
                   </rh-card>
                   <rh-card color-palette="lightest">
                     <h4 slot="header">SBOM Documents</h4>
                     <p>Software Bill of Materials (SBOM) is a complete list of components, their versions, licensing information, provenance, and other metadata for a given product. Red Hat publishes SBOM documents for select products at:</p>
-                    <ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/sbom/v1/spdx/">Link to SBOM documents</a></li></ul>
+                    <ul class="support-data-links"><li><a href="https://security.access.redhat.com/data/sbom/v1/spdx/">SBOM documents</a></li></ul>
                   </rh-card>
                 </div>
               </section>
-              <section class="support-docs-references" aria-labelledby="additional-resources-title"><div class="support-docs-section-heading"><h3 id="additional-resources-title">Additional Resources</h3></div><ul class="support-link-list"><li><a href="https://access.redhat.com/product-life-cycles/update_policies">Product Life Cycles</a></li><li><a href="https://access.redhat.com/security/glossary">Security Glossary</a></li><li><a href="https://www.redhat.com/en/blog/channel/security">Security Blogs</a></li><li><a href="https://www.forbes.com/councils/forbestechcouncil/people/vincentdanen/">Forbes Technology Council articles</a></li></ul></section>
+              <section class="support-docs-references" aria-labelledby="additional-resources-title"><div class="support-docs-section-heading"><h3 id="additional-resources-title">Additional Resources</h3></div><ul class="support-link-list"><li><a href="https://access.redhat.com/product-life-cycles/update_policies">Product Life Cycles</a></li><li><a href="https://access.redhat.com/security/glossary">Security Glossary</a></li><li><a href="https://www.redhat.com/en/blog/channel/security">Security Blogs</a></li></ul></section>
             </div>
           </section>
 
@@ -6180,7 +6181,6 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                   <div class="portfolio-resource-list">
                     <h3>Related practices</h3>
                     <div class="portfolio-resource-links">
-                      <a href="https://access.redhat.com/articles/software%20_supply_chain_security_assurance">Software supply chain assurance</a>
                       <a href="https://access.redhat.com/security_testing_sdl_practice">Secure testing process</a>
                       <a href="https://www.redhat.com/en/topics/security/red-hat-sdl">Secure software development practices</a>
                     </div>
@@ -6232,7 +6232,6 @@ rh-card.vulnerability-resource-card{height:100%;border:1px solid var(--rh-color-
                 </div>
               </section>
             </rh-surface>
-            <section class="portfolio-contact wide" aria-labelledby="portfolio-contact-title"><h2 id="portfolio-contact-title">Learn more about Red Hat's approach to security</h2><a class="portfolio-contact-cta" href="https://www.redhat.com/en/contact">Talk to a Red Hatter</a></section>
           </article>
           <article class="approach-page" aria-labelledby="approach-title" hidden>
             <header class="approach-hero"><div class="wide approach-hero-grid"><div><p class="approach-eyebrow">Security</p><h2 id="approach-title">Red Hat product security</h2><p>Red Hat believes that everyone, everywhere, is entitled to quality information needed to mitigate security and privacy risks, as well as the access to do so. We strive to protect communities of customers, contributors, and partners from digital security threats. We believe open source principles are the best way to achieve this.</p></div><div class="security-art" aria-hidden="true"><svg viewBox="0 0 400 310"><g fill="#eee"><circle cx="200" cy="150" r="105"/><circle cx="110" cy="175" r="55"/><circle cx="285" cy="170" r="68"/></g><path fill="#fff" stroke="#ee0000" stroke-width="12" d="M200 75l75 25v70c0 55-33 92-75 111-42-19-75-56-75-111v-70z"/><path fill="#d2d2d2" d="M200 88v177c35-18 61-49 61-94v-61z"/><g fill="#ee0000" font-family="monospace" font-size="20" font-weight="700"><text x="65" y="115">1 0 1</text><text x="280" y="115">0 1</text><text x="72" y="245">0 1 0</text></g></svg></div></div></header>
